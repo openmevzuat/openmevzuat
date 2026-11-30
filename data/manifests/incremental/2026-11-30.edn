@@ -1,0 +1,12 @@
+{:snapshot/date "2026-11-30",
+ :snapshot/generated-at #inst "2026-11-30T16:20:34.676-00:00",
+ :generator/name "openmevzuat",
+ :generator/version "0.1.0",
+ :documents
+ [{:document/id "law/7598",
+   :document/title "TÜRK KIZILAY KANUNU",
+   :document/path "data/canonical/laws/7598-turk-kizilay-kanunu",
+   :metadata/path "data/metadata/laws/7598-turk-kizilay-kanunu.edn",
+   :document/sha256
+   "2d767dfb9c041892ecda904a4567957b2c6b32dcaf945eb79047c617ff416348"}],
+ :snapshot/scope :incremental}

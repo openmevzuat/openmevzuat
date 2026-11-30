@@ -3,9 +3,9 @@
  :catalog/source-url "https://www.mevzuat.gov.tr/#kanunlar",
  :catalog/api-url
  "https://www.mevzuat.gov.tr/Anasayfa/MevzuatDatatable",
- :catalog/fetched-at #inst "2026-10-27T10:07:03.332-00:00",
- :catalog/records-total 917,
- :catalog/documents-total 917,
+ :catalog/fetched-at #inst "2026-11-30T16:20:25.107-00:00",
+ :catalog/records-total 918,
+ :catalog/documents-total 918,
  :catalog/duplicate-numbers
  ["7"
   "477"
@@ -12528,4 +12528,17 @@
    :mevzuat/tertip "5",
    :resmi-gazete/date "27.10.2026",
    :resmi-gazete/issue "33413",
-   :law/adoption-date "22.10.2026"}]}
+   :law/adoption-date "22.10.2026"}
+  {:document/id "law/7598",
+   :document/type :law,
+   :document/number "7598",
+   :document/title "TÜRK KIZILAY KANUNU",
+   :source/id :mevzuat-gov-tr,
+   :source/url "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7598.pdf",
+   :source/catalog-url
+   "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7598&MevzuatTur=1&MevzuatTertip=5",
+   :mevzuat/tur 1,
+   :mevzuat/tertip "5",
+   :resmi-gazete/date "28.11.2026",
+   :resmi-gazete/issue "33444",
+   :law/adoption-date "18.11.2026"}]}
