@@ -1,0 +1,80 @@
+{:document/id "law/7598",
+ :document/type :law,
+ :document/number "7598",
+ :document/title "TÜRK KIZILAY KANUNU",
+ :document/slug "7598-turk-kizilay-kanunu",
+ :document/path "data/canonical/laws/7598-turk-kizilay-kanunu",
+ :document/sha256
+ "2d767dfb9c041892ecda904a4567957b2c6b32dcaf945eb79047c617ff416348",
+ :source/name "Mevzuat Bilgi Sistemi",
+ :source/url "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7598.pdf",
+ :source/fetched-at #inst "2026-11-30T16:20:35.967-00:00",
+ :openmevzuat/baseline-date "2026-11-30",
+ :openmevzuat/generated-at #inst "2026-11-30T16:20:34.676-00:00",
+ :content/language "tr",
+ :content/format :markdown,
+ :content/granularity :article,
+ :articles
+ [{:article/id "law/7598/article/1",
+   :article/type :normal,
+   :article/no "1",
+   :article/title "Amaç ve kapsam",
+   :article/path "articles/madde-001.md",
+   :article/sha256
+   "f94fe1424ab26a96af53840a71afa3f21b79287e51d4038d41e6181a68898436"}
+  {:article/id "law/7598/article/2",
+   :article/type :normal,
+   :article/no "2",
+   :article/title "Tanımlar",
+   :article/path "articles/madde-002.md",
+   :article/sha256
+   "0d326f69b37fa54924c52e198cacfd07f4b24ef346f3a92c782b2d6a5a090360"}
+  {:article/id "law/7598/article/3",
+   :article/type :normal,
+   :article/no "3",
+   :article/title "Görev ve yetki",
+   :article/path "articles/madde-003.md",
+   :article/sha256
+   "fba1d6348d917edc4797c831dd31affea0ac57bad7c30fb42b6ea556fabece7f"}
+  {:article/id "law/7598/article/4",
+   :article/type :normal,
+   :article/no "4",
+   :article/title "Hak ve muafiyetler",
+   :article/path "articles/madde-004.md",
+   :article/sha256
+   "23313b81acbd1f62d1426d8809a0033859bb3884d9985083ffb67e4a48ef71e1"}
+  {:article/id "law/7598/article/5",
+   :article/type :normal,
+   :article/no "5",
+   :article/title "Tüzük",
+   :article/path "articles/madde-005.md",
+   :article/sha256
+   "dcb57f8f4435b281fad90a4d8c82bb68ff4ed1f0104d63da77d6d3765be81733"}
+  {:article/id "law/7598/article/6",
+   :article/type :normal,
+   :article/no "6",
+   :article/title "Hüküm bulunmayan haller",
+   :article/path "articles/madde-006.md",
+   :article/sha256
+   "3f3c05f3517498a5383936639ca50c301ea9138144dd6d2b0e16824beb8f1669"}
+  {:article/id "law/7598/article/7",
+   :article/type :normal,
+   :article/no "7",
+   :article/title "Değiştirilen hükümler",
+   :article/path "articles/madde-007.md",
+   :article/sha256
+   "1bc60f704d88bc48de3f020761e49ed8585876ccaf648f9270243d720b0a48b7"}
+  {:article/id "law/7598/article/8",
+   :article/type :normal,
+   :article/no "8",
+   :article/title "Yürürlük",
+   :article/path "articles/madde-008.md",
+   :article/sha256
+   "6f6286aae4eb41a3b64b6b8a4d19b73d38609480143e2a460b63b2f00e202a25"}
+  {:article/id "law/7598/article/9",
+   :article/type :normal,
+   :article/no "9",
+   :article/title "Yürütme",
+   :article/path "articles/madde-009.md",
+   :article/sha256
+   "15c3eed1066127c5e4d793e6fc4b7f02fdd8f4727d7a704ebde2e58152eecd2c"}]}
