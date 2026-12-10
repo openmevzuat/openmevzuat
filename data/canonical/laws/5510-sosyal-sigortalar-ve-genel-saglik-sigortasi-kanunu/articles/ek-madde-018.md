@@ -3,7 +3,7 @@
 (Ek: 11/5/2018-7143/23 md.)
 Kurumca bu Kanun ve ilgili mevzuat uyarınca gelir ve aylık ödemesi yapılanlara,
 bayramın içinde bulunduğu ayda gelir ve aylık alma şartıyla, Ramazan Bayramı ve Kurban
-Bayramında 4.000’er TL tutarında bayram ikramiyesi ödenir.197198199200201
+Bayramında 4.000’er TL tutarında bayram ikramiyesi ödenir.198199200201202
 Birinci fıkrada belirtilen ödemenin yapılmasında;
 a) İş kazaları ve meslek hastalıkları sigortasından sürekli iş göremezlik geliri almakta
 olanlara, gelir bağlanmasına esas olan sürekli iş göremezlik derecesi oranı,
@@ -23,18 +23,18 @@ Bu madde kapsamında yapılan ödemelerden kesinti yapılamaz ve bu ödemeler
 haczedilemez.
 Yersiz yapıldığı anlaşılan ödemeler, ilgilinin varsa almakta olduğu gelir veya
 aylıklarından %25 oranında kesilmek suretiyle, yoksa genel hükümlere göre geri alınır.
+
+198 25/3/2020 tarihli ve 7226 sayılı Kanunun 46 ncı maddesiyle bu fıkrada yer alan “ödemenin yapılacağı
+tarihte” ibaresi “bayramın içinde bulunduğu ayda” şeklinde değiştirilmiştir.
+199 29/4/2021 tarihli ve 7318 sayılı Kanunun 14 üncü maddesiyle, bu fıkrada yer alan “1.000” ibaresi “1.100”
+şeklinde değiştirilmiştir.
+200 30/3/2023 tarihli ve 7447 sayılı Kanunun 11 inci maddesiyle, bu fıkrada yer alan “1.100’er TL” ibaresi
+“2.000’er TL” şeklinde değiştirilmiştir.
+201 2/3/2024 tarihli ve 7499 sayılı Kanunun 39 uncu maddesiyle bu fıkrada yer alan “2.000’er TL” ibaresi
+“3.000’er TL” şeklinde değiştirilmiştir.
+202 27/3/2025 tarihli ve 7546 sayılı Kanunun 8 inci maddesiyle bu fıkrada yer alan “3.000’er TL” ibaresi
+“4.000’er TL” şeklinde değiştirilmiştir.
 Bu madde kapsamında yapılacak ödemeleri karşılamak amacıyla gerekli olan tutar,
 yazılı talebe istinaden ayrıca fatura aranmaksızın Hazinece Kuruma ödenir.
 Bu maddenin uygulanmasına ilişkin usul ve esaslar ile ödeme tarihlerini belirlemeye
-
-197 25/3/2020 tarihli ve 7226 sayılı Kanunun 46 ncı maddesiyle bu fıkrada yer alan “ödemenin yapılacağı
-tarihte” ibaresi “bayramın içinde bulunduğu ayda” şeklinde değiştirilmiştir.
-198 29/4/2021 tarihli ve 7318 sayılı Kanunun 14 üncü maddesiyle, bu fıkrada yer alan “1.000” ibaresi “1.100”
-şeklinde değiştirilmiştir.
-199 30/3/2023 tarihli ve 7447 sayılı Kanunun 11 inci maddesiyle, bu fıkrada yer alan “1.100’er TL” ibaresi
-“2.000’er TL” şeklinde değiştirilmiştir.
-200 2/3/2024 tarihli ve 7499 sayılı Kanunun 39 uncu maddesiyle bu fıkrada yer alan “2.000’er TL” ibaresi
-“3.000’er TL” şeklinde değiştirilmiştir.
-201 27/3/2025 tarihli ve 7546 sayılı Kanunun 8 inci maddesiyle bu fıkrada yer alan “3.000’er TL” ibaresi
-“4.000’er TL” şeklinde değiştirilmiştir.
 Kurum yetkilidir.

@@ -8,14 +8,14 @@ ikinci fıkrasının (a) bendinde belirtilen “otuz” ibaresi, bu maddenin yü
 “onbeş” olarak uygulanır ve prime esas günlük kazancın otuz katını geçmemek üzere takip
 eden her yıl için bir puan artırılır.
 (Ek fıkra: 15/5/2008-5763/25 md.; Mülga: 31/7/2008-5797/11 md.)
-(Ek fıkra: 15/5/2008-5763/25 md.) (…)230 31/12/1960 tarihli ve 193 sayılı Gelir
+(Ek fıkra: 15/5/2008-5763/25 md.) (…)231 31/12/1960 tarihli ve 193 sayılı Gelir
 Vergisi Kanununun 9 uncu maddesinin birinci fıkrasının (6) numaralı bendinde belirtilen
 işleri, hizmet akdiyle herhangi bir işverene tabi olmaksızın sürekli ve kazanç getirici nitelikte
-yaptıkları (…)230 Maliye Bakanlığının görüşü alınarak Kurumca belirlenen usul ve esaslara
+yaptıkları (…)231 Maliye Bakanlığının görüşü alınarak Kurumca belirlenen usul ve esaslara
 göre tespit edilen kadın isteğe bağlı sigortalılar; bu maddenin yürürlüğe girdiği yıl için 82 nci
 maddeye göre belirlenen prime esas günlük kazanç alt sınırının onbeş katı üzerinden
 başlanılarak, takip eden her yıl için bir puan arttırılmak suretiyle otuz katını geçmemek üzere
-malullük, yaşlılık, ve ölüm sigortaları ile genel sağlık sigortası primi öderler.230
+malullük, yaşlılık, ve ölüm sigortaları ile genel sağlık sigortası primi öderler.231
 
 Kendi adına ve hesabına çalışanların sigortalılıklarının durdurulmasına ilişkin
 hükümler

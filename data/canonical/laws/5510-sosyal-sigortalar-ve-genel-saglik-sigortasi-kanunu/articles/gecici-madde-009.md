@@ -1,4 +1,4 @@
-# GEÇİCİ MADDE 9 — Emeklilik yaşına ilişkin bazı geçiş hükümleri216
+# GEÇİCİ MADDE 9 — Emeklilik yaşına ilişkin bazı geçiş hükümleri217
 
 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında olup
 da 8/9/1999 tarihinden 30/4/2008 tarihine kadar ilk defa sigortalı sayılanlar; kadın ise 58,
@@ -27,12 +27,12 @@ sürekli çalışan ve bu işlerde en az 5000 gün malullük, yaşlılık ve öl
 ödeyen sigortalılara yazılı talepleri halinde 28 inci maddenin ikinci fıkrasının (a) bendindeki
 yaş şartları aranmaksızın yaşlılık aylığı bağlanır.
 b) En az 25 yıldan beri Bakanlıkça tespit edilen maden işyerlerinin yeraltı işyerlerinde
+
+217 17/4/2008 tarihli ve 5754 sayılı Kanunun 70 inci maddesiyle; bu maddenin birinci ve üçüncü fıkralarında
+yer alan “bu Kanunun yürürlük” ibareleri “30/4/2008” olarak değiştirilmiştir.
 yeraltı münavebeli işlerinde çalışan ve bu işlerde en az 4000 gün malullük, yaşlılık ve ölüm
 sigortaları primi ödeyen sigortalılara da 28 inci maddenin ikinci fıkrasının (a) bendindeki yaş
 şartları aranmaksızın 8100 gün prim ödemiş sigortalılar gibi yaşlılık aylığı bağlanır.
-
-216 17/4/2008 tarihli ve 5754 sayılı Kanunun 70 inci maddesiyle; bu maddenin birinci ve üçüncü fıkralarında
-yer alan “bu Kanunun yürürlük” ibareleri “30/4/2008” olarak değiştirilmiştir.
 c) 50 yaşını dolduran ve malullük, yaşlılık ve ölüm sigortalarına tâbi çalışmalarının en
 az 1800 gününü Bakanlıkça tespit edilen maden işyerlerinin yeraltı işlerinde geçirmiş olan
 sigortalılara da birinci fıkrada belirtilen diğer şartlarla yaşlılık aylığı bağlanır.
@@ -45,4 +45,4 @@ sigortalı hissesi, % 14’ü de işveren hissesidir. Bu Kanunun yürürlüğe g
 defa maden işyerlerinin yeraltı veya yeraltı münavebeli işlerde çalışmaya başlayanlar
 hakkında, bu Kanunun fiili hizmet zammı süresine ait hükümleri uygulanır.
 
-506 sayılı Kanunun malullük ve engellilik hükümlerine ilişkin geçiş hükümleri217218
+506 sayılı Kanunun malullük ve engellilik hükümlerine ilişkin geçiş hükümleri218219

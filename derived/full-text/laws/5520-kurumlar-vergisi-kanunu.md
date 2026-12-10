@@ -1811,11 +1811,12 @@ cümle:27/12/2023-7491/62 md.) Aracılı ihracat sözleşmesine dayanarak imalat
 tedarikçi kurumların, dış ticaret sermaye şirketleri veya sektörel dış ticaret şirketleri üzerinden
 gerçekleştirdikleri ihracat faaliyetlerinden elde ettikleri kazançlarına da bu indirim uygulanır.
 (8) (Ek:19/1/2022-7351/15 md.) (Değişik:21/5/2026-7582/8 md.) Kurumlar vergisi
-oranı, sanayi sicil belgesini haiz ve fiilen üretim faaliyetiyle iştigal eden kurumların
+oranı, (kıymetli maden rafinerileri, petrol rafinerileri, tütün mamulleri ve alkollü içki
+üreticileri hariç) sanayi sicil belgesini haiz ve fiilen üretim faaliyetiyle iştigal eden kurumların
 münhasıran üretim faaliyetlerinden elde ettikleri kazançları ile zirai üretim faaliyetiyle iştigal
 eden kurumların münhasıran bu üretim faaliyetlerinden elde ettikleri kazançlarına %12,5
 olarak uygulanır. Bu fıkra kapsamında indirimli orandan faydalanılan kazançlar için yedinci
-fıkra kapsamında ayrıca indirim uygulanmaz.
+fıkra kapsamında ayrıca indirim uygulanmaz.53
 (9) (Ek:19/1/2022-7351/15 md.) Yedinci ve sekizinci fıkralardaki indirimli oranlar,
 bu madde kapsamındaki diğer indirimler uygulandıktan sonraki kurumlar vergisi oranı
 üzerine uygulanır.
@@ -1830,9 +1831,13 @@ hariç olmak üzere, 32 nci madde kapsamında kurumlar vergisi oranı, Sanayi ve
 Bakanlığı tarafından düzenlenen yatırım teşvik belgesi kapsamında gerçekleştirilen
 yatırımlardan elde edilen kazançlara, yatırımın kısmen veya tamamen işletilmesine başlanılan
 hesap döneminden itibaren yatırıma katkı tutarına ulaşıncaya kadar, indirim hakkının
+
+53 3/12/2026 tarihli ve 7599 sayılı Kanunun 11 inci maddesi ile bu fıkrada yer alan “vergisi oranı,” ibaresinden
+sonra gelmek üzere “(kıymetli maden rafinerileri, petrol rafinerileri, tütün mamulleri ve alkollü içki üreticileri
+hariç)” ibaresi eklenmiştir.
 kullanılabileceği ilk hesap dönemi dahil en fazla on hesap dönemi %60 indirimli olarak
 uygulanır. (Ek cümle:20/7/2025-7555/18 md.) Ancak, kazanç bulunmasına rağmen
-yararlanılmayan yatırıma katkı tutarları müteakip dönemlerde dikkate alınmaz.5354
+yararlanılmayan yatırıma katkı tutarları müteakip dönemlerde dikkate alınmaz.5455
 (2) (Değişik:20/7/2025-7555/18 md.) Bu maddenin uygulamasında yatırıma katkı
 tutarı, indirimli kurumlar vergisi uygulanmak suretiyle tahsilinden vazgeçilen vergi yoluyla
 yatırımların Devletçe karşılanacak tutarını, bu tutarın yapılan toplam yatırıma bölünmesi
@@ -1864,17 +1869,17 @@ süreleri bir katına kadar, (c) bendindeki oranı %100’e kadar artırmaya,
 yetkilidir.
 (4) Tevsi yatırımlarda, elde edilen kazancın işletme bütünlüğü çerçevesinde ayrı
 hesaplarda izlenmek suretiyle tespit edilebilmesi halinde, indirimli oran bu kazanca uygulanır.
-Kazancın ayrı bir şekilde tespit edilememesi halinde ise indirimli oran uygulanacak kazanç,
 
-53 31/5/2012 tarihli ve 6322 sayılı Kanunun 39 uncu maddesiyle bu fıkrada yer alan “Hazine
+54 31/5/2012 tarihli ve 6322 sayılı Kanunun 39 uncu maddesiyle bu fıkrada yer alan “Hazine
 Müsteşarlığı” ibaresi “Ekonomi Bakanlığı” şeklinde değiştirilmiştir.
-54 20/7/2025 tarihli ve 7555 sayılı Kanunun 18 inci maddesiyle bu fıkrada yer alan “bu maddenin
+55 20/7/2025 tarihli ve 7555 sayılı Kanunun 18 inci maddesiyle bu fıkrada yer alan “bu maddenin
 ikinci fıkrasında belirtilen ve Ekonomi Bakanlığı tarafından teşvik belgesine bağlanan yatırımlardan
 elde edilen kazançlar” ibaresi “32 nci madde kapsamında kurumlar vergisi oranı, Sanayi ve Teknoloji
 Bakanlığı tarafından düzenlenen yatırım teşvik belgesi kapsamında gerçekleştirilen yatırımlardan elde
 edilen kazançlara” şeklinde, “indirimli oranlar üzerinden kurumlar vergisine tabi tutulur” ibaresi “,
 indirim hakkının kullanılabileceği ilk hesap dönemi dahil en fazla on hesap dönemi %60 indirimli
 olarak uygulanır” şeklinde değiştirilmiştir.
+Kazancın ayrı bir şekilde tespit edilememesi halinde ise indirimli oran uygulanacak kazanç,
 yapılan tevsi yatırım tutarının, dönem sonunda kurumun aktifine kayıtlı bulunan toplam sabit
 kıymet tutarına (devam eden yatırımlara ait tutarlar da dahil) oranlanması suretiyle belirlenir.
 Bu hesaplama sırasında işletme aktifinde yer alan sabit kıymetlerin kayıtlı değeri, yeniden
@@ -1883,17 +1888,17 @@ tamamen faaliyete geçtiği geçici vergi döneminde başlanır.
 (5) Hesap dönemi itibarıyla ikinci ve üçüncü fıkrada belirtilen şartların
 sağlanamadığının tespit edilmesi halinde, söz konusu vergilendirme döneminde indirimli
 vergi oranı uygulanması nedeniyle zamanında tahakkuk ettirilmemiş vergiler, vergi ziyaı
-cezası uygulanmaksızın gecikme faiziyle birlikte tahsil olunur.55
+cezası uygulanmaksızın gecikme faiziyle birlikte tahsil olunur.56
 (6) Yatırımın faaliyete geçmesinden önce devri halinde, devralan kurum, aynı koşulları
 yerine getirmek kaydıyla indirimli vergi oranından yararlanır. (Ek cümle: 31/5/2012-6322/39
 md.) Yatırımın kısmen veya tamamen işletilmesine başlanmadan önce indirimli kurumlar vergisi
 uygulanan hallerde, yatırımın tamamlanıp işletilmeye geçilmemesi durumunda üçüncü fıkranın
 (c) bendi uyarınca indirimli vergi oranı uygulanması nedeniyle zamanında tahakkuk
-ettirilmemiş vergiler, vergi ziyaı cezası uygulanmaksızın gecikme faiziyle birlikte tahsil edilir.55
+ettirilmemiş vergiler, vergi ziyaı cezası uygulanmaksızın gecikme faiziyle birlikte tahsil edilir.56
 (7) Yatırımın kısmen veya tamamen faaliyete geçmesinden sonra devri halinde
 indirimli vergi oranından devir tarihine kadar devreden, devir tarihinden sonra ise devralan,
 aynı koşulları yerine getirmek kaydıyla yatırıma katkı tutarının kalan kısmı için yararlanır.
-(8) (Ek:14/10/2021-7338/60 md.)56 Yatırım teşvik belgesi bazında yapılan yatırım
+(8) (Ek:14/10/2021-7338/60 md.)57 Yatırım teşvik belgesi bazında yapılan yatırım
 harcamasına yatırıma katkı oranının uygulanmasıyla belirlenen tutarın %10’luk kısmı,
 kurumlar vergisi beyannamesinin verilmesi gereken ayı takip eden ikinci ayın sonuna kadar
 talep edilmesi şartıyla, özel tüketim vergisi ve katma değer vergisi hariç olmak üzere
@@ -1908,19 +1913,17 @@ tutar, ilgili yatırım teşvik belgesi kapsamında fiilen yapılan yatırım ha
 katkı oranı uygulanmak suretiyle hesaplanan tutarın %10’undan fazla olamaz.
 (9) Bu madde gelir vergisi mükellefleri hakkında da uygulanır.
 (10) Bu maddenin uygulanmasına ilişkin usul ve esasları belirlemeye Hazine ve
-Maliye Bakanlığı yetkilidir.57
+Maliye Bakanlığı yetkilidir.58
 
-Sermaye azaltımında vergileme
-
-55 20/7/2025 tarihli ve 7555 sayılı Kanunun 18 inci maddesiyle bu maddenin beşinci fıkrasına “ikinci”
+56 20/7/2025 tarihli ve 7555 sayılı Kanunun 18 inci maddesiyle bu maddenin beşinci fıkrasına “ikinci”
 ibaresinden sonra gelmek üzere “ve üçüncü” ibaresi eklenmiş ve altıncı fıkrasında yer alan “ikinci”
 ibaresi “üçüncü” şeklinde değiştirilmiştir.
-56 14/10/2021 tarihli ve 7338 sayılı Kanunun 60 ıncı maddesiyle yedinci fıkradan sonra gelmek üzere
+57 14/10/2021 tarihli ve 7338 sayılı Kanunun 60 ıncı maddesiyle yedinci fıkradan sonra gelmek üzere
 sekizinci fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.
-57 20/7/2025 tarihli ve 7555 sayılı Kanunun 18 inci maddesiyle bu fıkraya “belirlemeye” ibaresinden
+58 20/7/2025 tarihli ve 7555 sayılı Kanunun 18 inci maddesiyle bu fıkraya “belirlemeye” ibaresinden
 sonra gelmek üzere “Hazine ve” ibaresi eklenmiştir.
 
-MADDE 32/B
+MADDE 32/B — Sermaye azaltımında vergileme
 
 (Ek:3/11/2022-7420/22 md.)
 (1) Kurumlar tarafından sermayeye eklenen öz sermaye kalemlerinin, sermayeye
@@ -1966,7 +1969,7 @@ kazancından aşağıdaki istisna ve indirimler düşülür:
 a) 5 inci maddenin birinci fıkrasının (a), (ç), (i), (j) ve (k) bentleri ile sahip oldukları
 taşınmazlardan elde edilen kazançlar dışında (d) bendinde sayılan istisna kazançlar,
 b) 10 uncu maddenin birinci fıkrasının; (g), (h), (i) ve (j) bentleri kapsamındaki
-indirimler,58
+indirimler,59
 c) 16/12/1999 tarihli ve 4490 sayılı Türk Uluslararası Gemi Sicili Kanunu ile 491
 sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılmasına Dair Kanun ve 6/6/1985 tarihli
 ve 3218 sayılı Serbest Bölgeler Kanunu kapsamında vergiden istisna edilen kazançlar,
@@ -2004,7 +2007,7 @@ vergilendirilecek kazancı üzerinden hesaplanan kurumlar vergisinden mahsup edi
 ödenecek kurumlar vergisinden, iştiraklerin bulunduğu ülkelerdeki kâr payı dağıtımına kaynak
 oluşturan kazançlar üzerinden ödenen gelir ve kurumlar vergisi benzeri vergilerin kâr payı tutarına
 
-58 21/5/2026 tarihli ve7582 sayılı Kanunun 9 uncu maddesiyle bu bentte yer alan “(g) ve (h)” ibaresi
+59 21/5/2026 tarihli ve7582 sayılı Kanunun 9 uncu maddesiyle bu bentte yer alan “(g) ve (h)” ibaresi
 “(g), (h), (i) ve (j)” şeklinde değiştirilmiştir.
 isabet eden kısmı mahsup edilebilir. Kazanca ilave edilen kâr payı, bu kazançlar üzerinden yurt
 dışında ödenen gelir ve kurumlar vergisi benzeri vergiler dahil edilmek suretiyle dikkate alınır.
@@ -2093,7 +2096,7 @@ MADDE 36 — Yürürlükten kaldırılan hükümler
 3/6/1949 tarihli ve 5422 sayılı Kurumlar Vergisi Kanunu ile ek ve
 değişiklikleri yürürlükten kaldırılmıştır.
 
-BEŞİNCİ KISIM59
+BEŞİNCİ KISIM60
 Yerel ve Küresel Asgari Tamamlayıcı Kurumlar Vergisi ve Geçici Maddeler
 
 BİRİNCİ BÖLÜM
@@ -2135,7 +2138,7 @@ f) Grup: Ortaklık ilişkisi ya da kontrol gücüyle birbirine bağlı olan ve v
 yükümlülükleri, gelir ve giderleri ve nakit akışlarına nihai ana işletmenin konsolide finansal
 tablolarında yer verilen işletmeler topluluğu (büyüklük veya önem derecesi kriterleri
 
-59 28/7/2024 tarihli ve 7524 sayılı Kanunun 37 nci maddesiyle; Kanuna 36 ncı maddesinden
+60 28/7/2024 tarihli ve 7524 sayılı Kanunun 37 nci maddesiyle; Kanuna 36 ncı maddesinden
 sonra gelmek üzere bu kısım ve bölüm başlığı ile birlikte ek madde 1 eklenmiştir.
 açısından nihai ana işletmenin konsolide finansal tablolarında yer almayan ya da bu tablolara
 birebir aktarılmayan veya satılmak için iktisap olunan ve bu yüzden nihai ana işletmenin
@@ -2298,10 +2301,10 @@ yatırımlardan elde edilen kazançlar.
 ilişkin giderler veya istisna kapsamındaki faaliyetlerden doğan zararlar, istisna dışı
 kazançlardan indirim konusu yapılamaz.
 
-İKİNCİ BÖLÜM60
+İKİNCİ BÖLÜM61
 Vergi Yükünün Hesaplanması, Asgari Tamamlayıcı Kurumlar Vergisi Matrahı,
 
-60 28/7/2024 tarihli ve 7524 sayılı Kanunun 40 ıncı maddesiyle bu bölüm başlığı ile birlikte ek
+61 28/7/2024 tarihli ve 7524 sayılı Kanunun 40 ıncı maddesiyle bu bölüm başlığı ile birlikte ek
 madde 4 eklenmiştir.
 Oranı ve Hesabı
 
@@ -2630,9 +2633,9 @@ net defter değeri 50 milyon avro karşılığı Türk lirasını aşmayan çok 
 için yetersiz vergilendirilen ödemeler esası kapsamında küresel asgari tamamlayıcı kurumlar
 vergisi beş hesap dönemi boyunca sıfır olarak kabul edilir.
 
-ÜÇÜNCÜ BÖLÜM61
+ÜÇÜNCÜ BÖLÜM62
 
-61 28/7/2024 tarihli ve 7524 sayılı Kanunun 43 üncü maddesiyle; bu bölüm başlığı ile birlikte
+62 28/7/2024 tarihli ve 7524 sayılı Kanunun 43 üncü maddesiyle; bu bölüm başlığı ile birlikte
 ek madde 7 eklenmiştir.
 Küresel Asgari Tamamlayıcı Kurumlar Vergisinin Mükellefi, Vergilendirme
 Dönemi,
@@ -2745,7 +2748,7 @@ etmeye, verginin beyan ve ödeme zamanı ile tahsiline ilişkin usul ve esaslar�
 bildirim ve belgelendirme yükümlülüğü getirmeye ve buna ilişkin usul ve esasları belirlemeye
 yetkilidir.
 
-DÖRDÜNCÜ BÖLÜM62
+DÖRDÜNCÜ BÖLÜM63
 Yerel Asgari Tamamlayıcı Kurumlar Vergisinin Mükellefi, Vergilendirme
 Dönemi, Beyanı, Tarhı ve Ödenmesi
 
@@ -2768,7 +2771,7 @@ EK MADDE 10
 dönemidir. Kendilerine özel hesap dönemi tayin edilenlerin vergilendirme dönemi ise, özel
 hesap dönemidir.
 
-62 28/7/2024 tarihli ve 7524 sayılı Kanunun 45 inci maddesiyle; bu bölüm başlığı ile birlikte
+63 28/7/2024 tarihli ve 7524 sayılı Kanunun 45 inci maddesiyle; bu bölüm başlığı ile birlikte
 ek madde 9 eklenmiştir.
 (2) Ek 6 ncı maddenin dördüncü fıkrası kapsamında, asgari tamamlayıcı kurumlar
 vergisi oranının, küresel asgari tamamlayıcı kurumlar vergisi matrahına uygulanması suretiyle
@@ -2795,7 +2798,7 @@ müracaatı üzerine veya re’sen tarh yerini tayin etmeye, verginin beyan ve �
 tahsiline ilişkin usul ve esasları belirlemeye, bildirim ve belgelendirme yükümlülüğü
 getirmeye ve buna ilişkin usul ve esasları belirlemeye yetkilidir.
 
-BEŞİNCİ BÖLÜM63
+BEŞİNCİ BÖLÜM64
 Diğer Hükümler
 
 Birleşme, bölünme ve pay devirleri
@@ -2813,7 +2816,7 @@ için ek 1 inci madde kapsamındaki hasılat sınırını aştığı kabul edili
 döneminde bir işletme veya grupla birleşmesi durumunda, birleşen veya birleşilen işletme
 veya birleşilen grubun, birleşmeden önceki dört hesap döneminden en az birindeki finansal
 
-63 28/7/2024 tarihli ve 7524 sayılı Kanunun 47 nci maddesiyle, bu bölüm başlığı ile birlikte ek
+64 28/7/2024 tarihli ve 7524 sayılı Kanunun 47 nci maddesiyle, bu bölüm başlığı ile birlikte ek
 madde 11 eklenmiştir.
 veya konsolide finansal tablolarında yer alan hasılatları toplamının 750 milyon avro karşılığı
 Türk lirasını aşması durumunda, birleşilen veya ortaya çıkan çok uluslu işletme grubunun
@@ -3064,7 +3067,7 @@ tutarı aşan kısmı, müteakip dönemler için hesaplanan geçici vergiden mah
 GEÇİCİ MADDE 2
 
 (Ek: 4/6/2008-5766/22 md.)
-(1) 1/1/2008-31/12/2035 tarihleri arasında; 646566
+(1) 1/1/2008-31/12/2035 tarihleri arasında; 656667
 a) Dernek veya vakıflarca elde edilen Gelir Vergisi Kanununun 94 üncü maddesinin
 (5) numaralı bendi ve geçici 67 nci maddesi kapsamında kesinti suretiyle vergilendirilmiş
 kazanç ve iratlar,
@@ -3095,7 +3098,7 @@ yetkilidir.
 
 GEÇİCİ MADDE 5
 
-(Ek: 16/6/2009-5904/7 md.)67
+(Ek: 16/6/2009-5904/7 md.)68
 (1) Küçük ve Orta Büyüklükteki İşletmelerin bu madde kapsamında 31/12/2009
 tarihine kadar yapılan birleşmelerinde;
 a) Birleşilen kurum tarafından münfesih kurumun birleşme tarihindeki sabit
@@ -3105,13 +3108,13 @@ bilançosuna kaydedilmesi,
 b) Birleşmeden doğan kazançların tamamının birleşme tarihi itibarıyla birleşilen
 şirketin sermayesine eklenmesi,
 
-64 25/12/2015 tarihli ve 6655 sayılı Kanunun 7 nci maddesiyle bu maddenin birinci fıkrasında yer alan
+65 25/12/2015 tarihli ve 6655 sayılı Kanunun 7 nci maddesiyle bu maddenin birinci fıkrasında yer alan
 “31/12/2015” ibaresi “31/12/2020” şeklinde değiştirilmiştir.
-65 11/11/2020 tarihli ve 7256 sayılı Kanunun 36 ncı maddesiyle bu fıkrada yer alan “31/12/2020”
+66 11/11/2020 tarihli ve 7256 sayılı Kanunun 36 ncı maddesiyle bu fıkrada yer alan “31/12/2020”
 ibaresi “31/12/2025” şeklinde değiştirilmiştir.
-66 4/12/2025 tarihli ve 7566 sayılı Kanunun 29 uncu maddesiyle bu fıkrada yer alan “31/12/2025”
+67 4/12/2025 tarihli ve 7566 sayılı Kanunun 29 uncu maddesiyle bu fıkrada yer alan “31/12/2025”
 ibaresi “31/12/2035” şeklinde değiştirilmiştir.
-67 Bu madde kapsamında yapılacak birleşmelerde uygulanacak indirimli kurumlar vergisi oranı ile
+68 Bu madde kapsamında yapılacak birleşmelerde uygulanacak indirimli kurumlar vergisi oranı ile
 ilgili olarak; 5/9/2009 tarihli ve 27340 sayılı Resmi Gazete’de yayımlanan 13/8/2009 tarihli ve
 2009/15386 sayılı Bakanlar Kurulu Kararı Eki Karara bakınız.
 c) Birleşilen kurumun, münfesih kurumun tahakkuk etmiş ve edecek vergi borçlarını
@@ -3220,7 +3223,7 @@ GEÇİCİ MADDE 9
 sanayiine yönelik yatırım teşvik belgesi kapsamındaki yatırım harcamaları için, bu Kanunun
 32/A maddesinin ikinci fıkrasının (b) bendinde “%55”, “%65” ve “%90” şeklinde yer alan
 kanuni oranlar sırasıyla “%70”, “%80” ve “%100” şeklinde ve (c) bendinde “%50” şeklinde
-yer alan kanuni oran ise “%100” şeklinde uygulanır. 6869
+yer alan kanuni oran ise “%100” şeklinde uygulanır. 6970
 (2) (Ek: 17/1/2019-7161/43 md.) Cumhurbaşkanı, birinci fıkrada yer alan süreyi
 bitiminden itibaren, sürenin bitimini takip eden her bir takvim yılı itibarıyla ayrı ayrı ya da
 birlikte, beş yıla kadar uzatmaya yetkilidir.
@@ -3233,7 +3236,7 @@ GEÇİCİ MADDE 10
 için ilgili yıl içinde başlayan hesap dönemlerine) ait kurum kazançları için %22 olarak
 uygulanır.
 (2) Cumhurbaşkanı, birinci fıkrada yazılı %22 oranını %20 oranına kadar indirmeye
-yetkilidir.70
+yetkilidir.71
 
 GEÇİCİ MADDE 11
 
@@ -3242,14 +3245,14 @@ GEÇİCİ MADDE 11
 ilişkin olarak Türkiye’de elde ettikleri kazanç ve iratları dolayısıyla Avrupa Futbol
 Federasyonları Birliği (UEFA), katılımcı futbol kulüpleri ve organizasyonda görevli tüzel
 
-68 28/11/2017 tarihli ve 7061 sayılı Kanunun 90 ıncı maddesiyle, bu maddenin birinci fıkrasında yer
+69 28/11/2017 tarihli ve 7061 sayılı Kanunun 90 ıncı maddesiyle, bu maddenin birinci fıkrasında yer
 alan “2017 takvim yılında” ibaresi “2017 ve 2018 takvim yıllarında” şeklinde değiştirilmiştir.
-69 17/1/2019 tarihli ve 7161 sayılı Kanunun 43 üncü maddesiyle, bu maddenin birinci fıkrasında yer
+70 17/1/2019 tarihli ve 7161 sayılı Kanunun 43 üncü maddesiyle, bu maddenin birinci fıkrasında yer
 alan “2017 ve 2018” ibaresi “2017, 2018 ve 2019” şeklinde değiştirilmiştir.
-70 2/7/2018 tarihli ve 700 sayılı KHK’nin 173 üncü maddesiyle, bu fıkrada yer alan “Bakanlar
+71 2/7/2018 tarihli ve 700 sayılı KHK’nin 173 üncü maddesiyle, bu fıkrada yer alan “Bakanlar
 Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 kişilerden işyeri, kanuni ve iş merkezi Türkiye’de bulunmayanlar gelir ve kurumlar
-vergisinden muaftır. Bu muafiyet, tevkif yoluyla alınan vergileri de kapsar.7172
+vergisinden muaftır. Bu muafiyet, tevkif yoluyla alınan vergileri de kapsar.7273
 
 GEÇİCİ MADDE 12
 
@@ -3283,21 +3286,21 @@ edilen kurumlar için ilgili yıl içinde başlayan hesap dönemlerine ait kazan
 
 GEÇİCİ MADDE 14
 
-(Ek: 20/1/2022-7352/2 md.)73 74
+(Ek: 20/1/2022-7352/2 md.)74 75
 (1) 14/1/1970 tarihli ve 1211 sayılı Türkiye Cumhuriyet Merkez Bankası Kanununun
 4 üncü maddesinin üçüncü fıkrasının (I) numaralı bendinin (g) alt bendi hükmüne istinaden
 Türk lirası mevduat ve katılma hesaplarına dönüşümün desteklenmesi kapsamında dönüşüm
 kuru üzerinden Türk lirasına çevrilen hesaplar ile ilgili olarak; kurumların 31/12/2021 tarihli
 
-71 11/11/2020 tarihli ve 7256 sayılı Kanunun 37 nci maddesiyle bu fıkrada yer alan “2020” ibaresi
+72 11/11/2020 tarihli ve 7256 sayılı Kanunun 37 nci maddesiyle bu fıkrada yer alan “2020” ibaresi
 “2021” şeklinde değiştirilmiştir.
-72 12/1/2023 tarihli ve 7431 sayılı Kanunun 2 nci maddesiyle bu fıkrada yer alan 2019 UEFA Süper
+73 12/1/2023 tarihli ve 7431 sayılı Kanunun 2 nci maddesiyle bu fıkrada yer alan 2019 UEFA Süper
 Kupa Finali ve 2021 UEFA Şampiyonlar Ligi Finali müsabakalarının” ibaresi “2023 UEFA
 Şampiyonlar Ligi Finali müsabakasının” şeklinde değiştirilmiştir.
-73 3/11/2022 tarihli ve 7420 sayılı Kanunun 23 üncü maddesiyle bu maddenin ikinci, üçüncü, dördüncü ve
+74 3/11/2022 tarihli ve 7420 sayılı Kanunun 23 üncü maddesiyle bu maddenin ikinci, üçüncü, dördüncü ve
 beşinci fıkralarında yer alan “2022 yılı sonuna” ibareleri “31/12/2023 tarihine” şeklinde, yedinci fıkrasında yer
 alan “ve üçüncü” ibaresi “, üçüncü ve dördüncü” şeklinde değiştirilmiştir.
-74 27/12/2023 tarihli ve 7491 sayılı Kanunun 63 üncü maddesi ile bu maddede yer alan “31/12/2023” ibareleri
+75 27/12/2023 tarihli ve 7491 sayılı Kanunun 63 üncü maddesi ile bu maddede yer alan “31/12/2023” ibareleri
 “30/6/2024” şeklinde değiştirilmiştir.
 bilançolarında yer alan yabancı paralarını, dördüncü geçici vergi dönemine ilişkin
 beyannamenin verilme tarihine kadar Türk lirasına çevirmeleri ve bu suretle elde edilen Türk
@@ -3327,7 +3330,7 @@ en az üç ay vadeli Türk lirası mevduat ve katılma hesaplarında değerlendi
 Türk lirasına çevrildiği tarihte oluşan kazançlar ile dönem sonu değerlemesinden
 kaynaklananlar da dâhil olmak üzere vade sonunda elde edilen faiz ve kâr payları ile diğer
 kazançlar kurumlar vergisinden müstesnadır.
-(4) (Ek:26/5/2022-7407/12 md.)75 Kurumların 31/3/2022 tarihli bilançolarında yer
+(4) (Ek:26/5/2022-7407/12 md.)76 Kurumların 31/3/2022 tarihli bilançolarında yer
 alan yabancı paralarını 30/6/2024 tarihine kadar Türk lirası mevduat ve katılma hesaplarına
 dönüşümün desteklenmesi kapsamında dönüşüm kuru üzerinden Türk lirasına çevirmeleri ve
 bu suretle elde edilen Türk lirası varlığı en az üç ay vadeli Türk lirası mevduat ve katılma
@@ -3337,9 +3340,9 @@ payları ile diğer kazançlar kurumlar vergisinden müstesnadır. (Değişik c�
 7420/23 md.) Cumhurbaşkanı bu istisnayı 30/6/2024 tarihine kadar her bir geçici vergi veya
 yıllık hesap dönemleri sonu itibarıyla kurumların bilançolarında yer alan yabancı paralar için
 
-75 26/5/2022 tarihli ve 7407 sayılı Kanunun 12 nci maddesiyle maddeye üçüncü fıkradan sonra gelmek üzere
+76 26/5/2022 tarihli ve 7407 sayılı Kanunun 12 nci maddesiyle maddeye üçüncü fıkradan sonra gelmek üzere
 fıkralar eklenmiş ve müteakip fıkralar teselsül ettirilmiştir.
-ayrı ayrı veya birlikte uygulatmaya yetkilidir.76
+ayrı ayrı veya birlikte uygulatmaya yetkilidir.77
 (5) (Ek:26/5/2022-7407/12 md.) Bu madde kapsamındaki istisnalar 30/6/2024 tarihine
 kadar vade sonunda yenilenen hesaplara da uygulanır.
 (6) Bu maddede öngörülen süre ve şekilde dönüşüm kuru/fiyatı üzerinden Türk lirası
@@ -3350,7 +3353,7 @@ hükümleri, aynı şartlarla geçerli olmak üzere bilanço esasına göre deft
 mükelleflerinin kazançları hakkında da uygulanır.
 (8) Türk lirası mevduat veya katılma hesabından vadeden önce çekim yapılması
 durumunda bu madde kapsamında istisna edilen tutarlar nedeniyle zamanında tahakkuk
-ettirilmeyen vergiler, (…)77 gecikme faiziyle birlikte tahsil olunur.
+ettirilmeyen vergiler, (…)78 gecikme faiziyle birlikte tahsil olunur.
 (9) (Ek:27/12/2023-7491/63 md.) Cumhurbaşkanı, bu maddede belirtilen 30/6/2024
 tarihini, bitim tarihinden itibaren her defasında altı ayı geçmeyen süreler halinde üç defa
 uzatmaya, kazanç istisnasını sıfıra kadar indirmeye veya kanuni seviyesine kadar artırmaya,
@@ -3379,10 +3382,10 @@ sermaye piyasası araçları ile taşınmazlar, 31/3/2023 tarihine kadar vergi d
 edilir.
 (5) Birinci ve dördüncü fıkra kapsamında bildirilen veya beyan edilen varlıklar 213
 
-76 29/7/2023 tarihli ve 32263 sayılı Resmî Gazete’de yayımlanan 7408 sayılı Cumhurbaşkanı Kararı ile bu
+77 29/7/2023 tarihli ve 32263 sayılı Resmî Gazete’de yayımlanan 7408 sayılı Cumhurbaşkanı Kararı ile bu
 fıkrada yer alan istisnanın, kurumların 30/6/2023 tarihli bilançolarında yer alan yabancı paralar itibarıyla da
 uygulanmasına karar verilmiştir.
-77 Anayasa Mahkemesinin 23/1/2024 Tarihli ve E: 2022/34, K: 2024/16 Sayılı Kararı ile bu fıkrada yer alan
+78 Anayasa Mahkemesinin 23/1/2024 Tarihli ve E: 2022/34, K: 2024/16 Sayılı Kararı ile bu fıkrada yer alan
 “…vergi ziyaı cezası kesilmek suretiyle…” ibaresi iptal edilmiştir.
 sayılı Kanun uyarınca defter tutan mükellefler tarafından bildirim veya beyan tarihi itibarıyla
 kanuni defterlere kaydedilir. Bilanço esasına göre defter tutan mükellefler, bu madde

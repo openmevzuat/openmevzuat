@@ -19,6 +19,7 @@
 - [MADDE 8 — Eğitim ve Öğretim Yüksek Kurulu](articles/madde-008.md)
 - [MADDE 9 — Bilimsel Denetleme Kurulu](articles/madde-009.md)
 - [MADDE 10 — Polis meslek yüksek okullarının kuruluş, öğrenci kaynakları ve öğretim süresi](articles/madde-010.md)
+- [MADDE 10/A — Polis meslek yüksek okullarına başvuru yapacak adaylarda aranılacak şartlar](articles/madde-010-a.md)
 - [MADDE 11 — Başkan ve dekanın görev, yetki ve sorumlulukları](articles/madde-011.md)
 - [MADDE 12 — Fakülte öğretim kurulu ve fakülte yönetim kurulunun kuruluş, işleyiş ve görevleri](articles/madde-012.md)
 - [MADDE 13 — Diğer kurullar ve genel yönetim birimleri](articles/madde-013.md)

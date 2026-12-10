@@ -1,4 +1,4 @@
-{:state/updated-at #inst "2026-08-19T05:20:12.782-00:00",
+{:state/updated-at #inst "2026-12-10T20:25:24.228-00:00",
  :resmi-gazete/processed-amendments
  [{:amendment/law-no "7584",
    :amendment/title
@@ -68,4 +68,13 @@
    :processed/snapshot-date "2026-08-19",
    :amendment/url
    "https://www.resmigazete.gov.tr/eskiler/2026/08/20260818-1.htm",
-   :processed/at #inst "2026-08-19T05:20:12.782-00:00"}]}
+   :processed/at #inst "2026-08-19T05:20:12.782-00:00"}
+  {:amendment/law-no "7599",
+   :amendment/title
+   "Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun",
+   :resmi-gazete/date "10.12.2026",
+   :resmi-gazete/issue "33456",
+   :processed/snapshot-date "2026-12-10",
+   :amendment/url
+   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm",
+   :processed/at #inst "2026-12-10T20:25:24.228-00:00"}]}

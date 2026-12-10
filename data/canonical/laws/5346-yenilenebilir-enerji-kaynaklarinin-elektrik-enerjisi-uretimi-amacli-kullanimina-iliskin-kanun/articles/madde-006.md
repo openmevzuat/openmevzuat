@@ -6,29 +6,28 @@ girmiş veya girecek olan YEK Destekleme Mekanizmasına tabi üretim lisansı sa
 Kanuna ekli I sayılı Cetvelde yer alan fiyatlar, on yıl süre ile uygulanır. 31/12/2020 tarihinden
 sonra işletmeye girecek olan YEK Belgeli üretim tesisleri için bu Kanuna göre uygulanacak
 fiyat ve süreler Cetveldeki fiyatları geçmemek üzere Cumhurbaşkanı tarafından belirlenir.
-(Değişik ikinci fıkra:2/5/2024-7501/8 md.) On yıllık süresini bitiren lisanssız üretim
-faaliyeti kapsamındaki tesisler için tesis sahibi tarafından talep edilmesi ve lisans alma bedeli
-ile lisans süresi boyunca elektrik piyasasında oluşan saatlik piyasa takas fiyatının, bu madde
-kapsamında tesis tipi bazında uygulanan güncel YEK Destekleme Mekanizması fiyatından
-fazla olması halinde aradaki fiyat farkının YEK Destekleme Mekanizmasına katkı bedeli
-olarak ödenmesi koşullarıyla lisanslı üretim faaliyetine geçilebilir. Bu kapsamdaki başvurular
-için uygulanacak lisans alma bedeli, lisans süresi ve lisanslı üretim faaliyetine geçilmesine
-ilişkin diğer hususlar EPDK tarafından ayrıca belirlenir. Lisanssız üretime devam edecek
-üretim tesislerinde üretilecek ihtiyaç fazlası elektrik enerjisi için, elektrik piyasasında oluşan
-piyasa takas fiyatını geçmemek üzere uygulanacak fiyat ve uygulamaya ilişkin usul ve esaslar
-Cumhurbaşkanı tarafından belirlenir.8
+(Değişik ikinci fıkra:2/5/2024-7501/8 md.) (Değişik birinci ve ikinci
+cümle:3/12/2026-7599/8 md.) On yıllık süresini bitiren ve elektriksel kurulu gücü asgari 750
+kilovat olan lisanssız üretim faaliyeti kapsamındaki tesisler ile aynı kişiye ait birbirine bitişik
+tesislerin birleştirilmesiyle oluşan ve bu suretle elektriksel kurulu gücü asgari 750 kilovat olan
+lisanssız üretim faaliyeti kapsamındaki tesisler için tesis sahibi tarafından talep edilmesi
+durumunda, lisans süresi boyunca elektrik piyasasında oluşan saatlik piyasa takas fiyatının bu
+madde kapsamında tesis tipi bazında uygulanan güncel YEK Destekleme Mekanizması
+fiyatından fazla olması halinde aradaki fiyat farkının ve lisans alma bedelinin YEK
+Destekleme Mekanizmasına katkı bedeli olarak ödenmesi koşullarıyla lisanslı üretim
+faaliyetine geçilebilir. Bu kapsamdaki başvurular için EPDK tarafından belirlenen kaynak
+bazında güncel birim yatırım tutarının yüzde otuzunu aşmayacak şekilde megavat başına
+uygulanacak lisans alma bedeli, lisans süresi ve lisanslı üretim faaliyetine geçilmesine ilişkin
+diğer hususlar EPDK tarafından belirlenir. Lisanssız üretime devam edecek üretim
+tesislerinde üretilecek ihtiyaç fazlası elektrik enerjisi için, elektrik piyasasında oluşan piyasa
+takas fiyatını geçmemek üzere uygulanacak fiyat ve uygulamaya ilişkin usul ve esaslar
+Cumhurbaşkanı tarafından belirlenir.
 Bu Kanuna ekli I sayılı Cetvelde hidroelektrik üretim tesisleri için yer alan fiyatlardan
 pompaj depolamalı, nehir tipi veya rezervuar alanı on beş kilometrekarenin altında olan
 hidroelektrik üretim tesisleri ile dalga, akıntı ve gel-git enerjisine dayalı elektrik üretim
-tesisleri faydalanabilir.9
+tesisleri faydalanabilir.7
 30/6/2021 tarihinden sonra işletmeye girecek olan elektrik üretim tesisleri için Türk
 lirası olarak uygulanacak YEK Destekleme Mekanizmasına ve fiyatların güncellenmesine
-
-8 Anayasa Mahkemesinin 26/11/2025 tarihli ve E.:2024/133; K.:2025/233 sayılı Kararı ile bu fıkranın
-birinci ve ikinci cümleleri iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak
-dokuz ay sonra (10/12/2026) yürürlüğe gireceği hüküm altına alınmıştır.
-9 4/4/2023 tarihli ve 7451 sayılı Kanunun 15 inci maddesiyle bu fıkrada yer alan “fiyatlardan”
-ibaresinden sonra gelmek üzere “pompaj depolamalı,” ibaresi eklenmiştir.
 ilişkin usul ve esaslar Cumhurbaşkanı tarafından belirlenir. İşletmeye giren lisanslı elektrik
 üretim tesislerinden YEK Destekleme Mekanizmasına bir sonraki takvim yılında tabi olmak
 isteyenler YEK Belgesi almak ve EPDK tarafından belirlenecek tarihe kadar EPDK’ya
@@ -65,5 +64,8 @@ dengeleme güç piyasası ve/veya yan hizmetler piyasası dâhilinde faaliyette 
 belirlenmesi ve bu piyasalarda faaliyette bulunacak tüzel kişilere ilişkin hak ve yükümlülükler
 EPDK tarafından yürürlüğe konulan yönetmelikle düzenlenir.
 Yenilenebilir enerji kaynaklarına dayalı elektrik üretiminin desteklenmesi amacıyla
+
+7 4/4/2023 tarihli ve 7451 sayılı Kanunun 15 inci maddesiyle bu fıkrada yer alan “fiyatlardan”
+ibaresinden sonra gelmek üzere “pompaj depolamalı,” ibaresi eklenmiştir.
 uygulanan tarifeler ile YEK Destekleme Mekanizması kapsamındaki diğer gelirlerin
 değerlendirilmesine ilişkin usul ve esaslar EPDK tarafından çıkarılacak yönetmelikle düzenlenir.

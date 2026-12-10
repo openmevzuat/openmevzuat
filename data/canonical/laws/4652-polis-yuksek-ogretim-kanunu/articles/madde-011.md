@@ -30,11 +30,11 @@ da önerilerini dikkate alarak fakültenin eğitim ve bilimsel araştırma işle
 sağlamak,6
 c) Her eğitim-öğretim yılı sonunda fakültenin eğitim-öğretim, bilimsel araştırma ve
 yayın faaliyetleri hakkında Başkana rapor sunmak,
-d) Bu Kanunla ve diğer kanunlarla belirlenen görevleri yapmak,
-İle görevli ve bunlarla ilgili çalışma düzeni kurmaya yetkilidir.
-Dekan, yukarıda belirlenen görevlerin düzenli bir şekilde yerine getirilmesinde,
 
 6 2/7/2018 tarihli ve 703 sayılı KHK’nin 154 üncü maddesiyle, bu bentte yer alan “, tüzük ve
 yönetmelikleri,” ibaresi “ve diğer mevzuatı” şeklinde değiştirilmiştir.
+d) Bu Kanunla ve diğer kanunlarla belirlenen görevleri yapmak,
+İle görevli ve bunlarla ilgili çalışma düzeni kurmaya yetkilidir.
+Dekan, yukarıda belirlenen görevlerin düzenli bir şekilde yerine getirilmesinde,
 gözetim ve denetiminin yapılmasında, takip ve kontrol edilmesinde, sonuçlarının alınmasında,
 Başkana karşı birinci derecede sorumludur.

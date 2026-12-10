@@ -32,19 +32,17 @@ sulama birlikleri tarafından işletilen bağlantı anlaşmasındaki sözleşme 
 kaydıyla kurulan yenilenebilir enerji üretim tesisleri
 (2) Cumhurbaşkanı, rekabetin gelişmesi, iletim ve dağıtım sistemlerinin teknik
 yeterliliği ve arz güvenliğinin temini ilkeleri çerçevesinde, lisanssız faaliyet yapabilecek
+
+9 5/3/2022 tarihli ve 7381 sayılı Kanunun 27 nci maddesiyle bu bende “Devlet Su İşleri Genel
+Müdürlüğüne” ibaresinden sonra gelmek üzere “veya sulama birliklerine” ibaresi, “Devlet Su İşleri
+Genel Müdürlüğü tarafından” ibaresinden sonra gelmek üzere “veya DSİ’nin izniyle sulama birlikleri
+tarafından” ibaresi eklenmiştir.
 yenilenebilir enerji kaynaklarına dayalı üretim tesislerinin kurulu güç üst sınırını kaynak
 bazında beş katına kadar artırmaya yetkilidir.10
 
 (3) Lisans alma yükümlülüğünden muaf olan yenilenebilir enerji kaynaklarından
 elektrik enerjisi üreten kişilerin ihtiyacının üzerinde ürettiği elektrik enerjisinin sisteme
 verilmesi hâlinde elektrik enerjisi son kaynak tedarik şirketince, 10/5/2005 tarihli ve 5346
-
-9 5/3/2022 tarihli ve 7381 sayılı Kanunun 27 nci maddesiyle bu bende “Devlet Su İşleri Genel
-Müdürlüğüne” ibaresinden sonra gelmek üzere “veya sulama birliklerine” ibaresi, “Devlet Su İşleri
-Genel Müdürlüğü tarafından” ibaresinden sonra gelmek üzere “veya DSİ’nin izniyle sulama birlikleri
-tarafından” ibaresi eklenmiştir.
-10 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 sayılı Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına
 İlişkin Kanun kapsamında belirlenen fiyatlardan alınır.11
 
@@ -78,4 +76,8 @@ tesisler için DSİ ile imzalanması gereken su kullanım hakkı anlaşmalarına
 üç ay içerisinde yapılır.
 ÜÇÜNCÜ BÖLÜM
 Denetim ve Yaptırımlar
-Denetim
+
+10 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
+11 25/11/2020 tarihli ve 7257 sayılı Kanunun 35 inci maddesiyle bu fıkrada yer alan “Kanunda kaynak
+türü bazında” ibaresi “Kanun kapsamında” şeklinde değiştirilmiştir.

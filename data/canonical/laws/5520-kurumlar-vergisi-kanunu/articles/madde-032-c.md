@@ -8,7 +8,7 @@ kazancından aşağıdaki istisna ve indirimler düşülür:
 a) 5 inci maddenin birinci fıkrasının (a), (ç), (i), (j) ve (k) bentleri ile sahip oldukları
 taşınmazlardan elde edilen kazançlar dışında (d) bendinde sayılan istisna kazançlar,
 b) 10 uncu maddenin birinci fıkrasının; (g), (h), (i) ve (j) bentleri kapsamındaki
-indirimler,58
+indirimler,59
 c) 16/12/1999 tarihli ve 4490 sayılı Türk Uluslararası Gemi Sicili Kanunu ile 491
 sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılmasına Dair Kanun ve 6/6/1985 tarihli
 ve 3218 sayılı Serbest Bölgeler Kanunu kapsamında vergiden istisna edilen kazançlar,

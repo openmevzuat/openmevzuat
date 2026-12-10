@@ -257,9 +257,10 @@ hususlara uymakla yükümlüdür.
 faaliyetlerinde bulunabilmeleri için, Kuruldan lisans almak zorundadır. Söz konusu lisans
 olmaksızın depolama faaliyetinde bulunulamaz. Lisans talebinde bulunan tüzel kişiler,
 çıkarılacak yönetmelikte yer alacak koşullara uymak mecburiyetindedir. (Ek cümle:2/5/2024-
-7501/6 md.) Yüzen LNG tesislerinin işletilmesi ve yer değişikliği kapsamında Bakanlık
-görüşü alınarak sağlanacak istisnalar Kurul tarafından bu madde uyarınca yayımlanan usul ve
-esaslarda düzenlenir.2
+7501/6 md.) (Değişik cümle:3/12/2026-7599/4 md.) Lisans sahibinin talebi çerçevesinde
+belirlenecek süre ve kapsam dahilinde, yüzen LNG tesislerinin lisanslarında belirtilen yerden
+ayrılarak başka bölgelerde hizmet vermesine arz güvenliğinin temini ilkeleri çerçevesinde
+Bakanlık görüşü alınarak Kurul tarafından izin verilebilir.
 Depolama lisansı almak için başvuran tüzel kişilerde;
 aa) Depolama yapacak teknik ve ekonomik yeterliliğe sahip olmak,
 bb) Tasarrufları altında bulunacak depolama kapasitelerinin tümünü sistemin eşgüdümlü
@@ -271,10 +272,6 @@ takdirde, tarafsız ve eşit bir şekilde hizmete sunulacağını taahhüt etmek
 altı doğal gaz yatağını, depolama amacı ile kullanmak üzere Petrol İşleri Genel
 Müdürlüğünün onayının alınmasını müteakip Kuruma başvurması halinde, Kurul tarafından
 uygun görüldüğü takdirde, işletme ruhsatının ilgili bölümü depolama lisansına çevrilir.
-
-2 Anayasa Mahkemesinin 26/11/2025 tarihli ve E.:2024/133; K.:2025/233 sayılı Kararı ile bu paragrafın
-dördüncü cümlesi iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra
-(10/12/2026) yürürlüğe gireceği hüküm altına alınmıştır.
 Ancak, üretim şirketinin Kuruma yaptığı başvuruda, depolama lisansı için istenen yeterliliğe
 sahip olduğunu belgelemesi şarttır. Şirket, depolama faaliyetine başladığı takdirde, depolama
 faaliyetini, muhasebesini ayrıştırmak suretiyle üretim faaliyetinden ayrı olarak yürütür.
@@ -346,7 +343,7 @@ f) Doğal gazın ihracı: İthal edilmiş veya yurt içinde üretilmiş doğal g
 ihraç etmek isteyen tüzel kişiler, Kuruldan ihracatçı lisansı alır. Lisans almak isteyen
 şirketlerin çıkarılacak yönetmeliklerde belirtilen şartların yanında;
 1) Teknik ve ekonomik yeterliğe sahip olduğunu göstermesi,
-2) Doğal gazı, hangi ülkelere ve hangi taşıma vasıtaları ile ihraç edeceğini bildirmesi,3
+2) Doğal gazı, hangi ülkelere ve hangi taşıma vasıtaları ile ihraç edeceğini bildirmesi,2
 3) İhraç nedeniyle sistemin işleyişini ve ülke ihtiyacını aksatmayacağını ve ayrıca
 sistemin emniyetini ihlal ettiği durumlarda, meydana gelen zarar ve ziyanı tazmin edeceğini
 garanti etmesi ve bu hususta meydana gelebilecek zarar ve ziyanı karşılamak üzere zorunlu
@@ -355,7 +352,7 @@ sigorta yapması,
 Ancak, transit hatları işleten iletim şirketleri, bu bendin (3) numaralı alt bendinde
 belirtilen garanti şartından muaftır.
 
-3 2/5/2024 tarihli ve 7501 sayılı Kanunun 6 ncı maddesiyle bu alt bentte yer alan “ülkeye” ibaresi
+2 2/5/2024 tarihli ve 7501 sayılı Kanunun 6 ncı maddesiyle bu alt bentte yer alan “ülkeye” ibaresi
 “ülkelere” şeklinde değiştirilmiştir.
 (Ek paragraf:25/11/2020-7257/7 md.) LNG ihracatı yapmak isteyen tüzel kişiler,
 ihracat lisanslarına derç edilmesi ve yurt içinde teslim faaliyetinde bulunmamaları kaydıyla,
@@ -541,7 +538,7 @@ suret çıkartma, sertifika ve yıllık lisans bedellerini Kuruma ödemek zorund
 hazır bulundurmak, Kurul tarafından talep edildiğinde denetime açmak ve Kurumun
 faaliyetlerini yerine getirebilmesi için ihtiyaç duyacağı her türlü bilgi ve belgeyi zamanında
 Kurula vermek zorundadır.
-7) (Ek:21/12/2021-7346/18 md.) Tüketicilerin kişisel kusurları haricinde oluşan ve (…)4
+7) (Ek:21/12/2021-7346/18 md.) Tüketicilerin kişisel kusurları haricinde oluşan ve (…)3
 lisans ve sertifika sahiplerinin uygulamalarından kaynaklanan tüketici mağduriyetlerinin
 tazminine ilişkin usul ve esaslar Kurul tarafından belirlenir.
 b) Lisanslarda asgari olarak yer alacak hükümler:
@@ -558,7 +555,7 @@ formülleri uygulamaya dair yöntemler ve bunların denetlenmesine dair hüküml
 açısından; dağıtım lisansı sahibinin doğal gaz alımlarını en ekonomik kaynaktan yapmasını ve
 gerektiğinde yaptığı alımlarda en ekonomik alımı yaptığını kanıtlamasını sağlayacak hükümler.
 
-4 Anayasa Mahkemesinin 14/3/2024 tarihli ve E.:2022/21; K.:2024/79 sayılı Kararı ile bu bentte yer alan
+3 Anayasa Mahkemesinin 14/3/2024 tarihli ve E.:2022/21; K.:2024/79 sayılı Kararı ile bu bentte yer alan
 “…Kurul tarafından belirlenecek kapsamda,…” ibaresi iptal edilmiştir.
 5) Yönetmelik uyarınca, hizmet maliyetlerinin yansıtılmasına dair kurallar ile işletme
 kayıplarını asgariye indirecek önlemlerin uygulanmasına dair esasları içeren hükümler.
@@ -713,13 +710,13 @@ bağlamaya mecburdur.
 BİRİNCİ BÖLÜM
 Yaptırımlar ve Yaptırımların Uygulanmasındaki Usul, Ön Araştırma,
 Soruşturma ve Dava Hakkı ile Tarifeler
-Yaptırımlar ve yaptırımların uygulanmasındaki usul5
+Yaptırımlar ve yaptırımların uygulanmasındaki usul4
 
 MADDE 9
 
 (Değişik: 23/1/2008 – 5728/491 md.)
 
-5 Bu maddede yer alan para cezası miktarlarının 1/1/2026 tarihinden itibaren uygulanması ile ilgili
+4 Bu maddede yer alan para cezası miktarlarının 1/1/2026 tarihinden itibaren uygulanması ile ilgili
 olarak Kanunun sonundaki tabloya bakınız.
 
 Kurul, doğal gaz piyasasında faaliyet gösteren gerçek veya tüzel kişilere yapacağı
@@ -1056,9 +1053,9 @@ lisans, diğer şehirlerde uygulanan tip lisanslara uygun olacaktır. Ancak, ilg
 belediye şirketinin şehrin özelliklerine göre lisansta yer almasında fayda veya zorunluluk
 görülen hususlar, Kurulca değerlendirilerek gerektiğinde lisansta yer verilir.
 d) Şehir içi doğal gaz dağıtım şirketleri, 1 Ocak 2002 tarihinden itibaren dağıtım ve
-satış faaliyetleri için şirket içinde muhasebe ayrışımını yapmak zorundadır.6
+satış faaliyetleri için şirket içinde muhasebe ayrışımını yapmak zorundadır.5
 
-6 Bu maddede öngörülen süre ile ilgili olarak Geçici 5 inci maddeye bakınız.
+5 Bu maddede öngörülen süre ile ilgili olarak Geçici 5 inci maddeye bakınız.
 e) (Ek: 25/5/2007-5669/1 md.) Bu bendin yürürlüğe girdiği tarihten itibaren üç ay içinde
 Ankara Büyükşehir Belediyesi tarafından 6762 sayılı Kanuna göre doğal gaz dağıtım faaliyeti
 yapmak üzere anonim şirket statüsünde yeni bir şirket kurularak EGO (Ankara Elektrik ve
@@ -1202,6 +1199,29 @@ maddesinde öngörülen usule uygun olarak yapılan inceleme sonucunda hesaplana
 görevlendirme bedelinin Ticaret Bakanlığı tarafından yapılan terkin tutarlarından az
 olduğunun tespit edilmesi halinde BOTAŞ tarafından yükümlülükler faizsiz olarak yerine
 getirilir ve söz konusu tutar genel bütçeye gelir kaydedilir.
+Bu madde kapsamında yapılacak mahsup ve terkin işlemleri, terkin kararı alınması
+nedeniyle mahsup edilecek tutarlar dışında kalan görevlendirme bedellerinin ödenmesine
+engel teşkil etmez; idarenin bu bedellere ilişkin ödeme yetkisini ortadan kaldırmaz veya
+zamanını sınırlandırmaz.
+Bu madde kapsamında BOTAŞ’ın Hazineden olan görevlendirme bedeli alacağı
+tutarını tespit etmeye ve mahsup suretiyle yapılacak terkin işlemlerini belirlemeye Hazine ve
+Maliye Bakanı yetkilidir.
+
+GEÇİCİ MADDE 10
+
+(Ek:3/12/2026-7599/5 md.)
+BOTAŞ’ın 31/12/2026 ile 31/12/2027 tarihleri arasında Ticaret Bakanlığına bağlı
+tahsil dairelerine ödemesi gereken her türlü vergi, fon ve paylar, BOTAŞ’ın Hazineden
+oluşmuş ve/veya 31/12/2027 tarihi sonuna kadar oluşacak görevlendirme alacaklarına
+karşılık, merkezi yönetim bütçesinin gelir ve gider hesaplarıyla ilişkilendirilmeksizin mahsup
+suretiyle Ticaret Bakanlığınca aylık olarak terkin edilir ve terkin edilecek her türlü vergi
+asıllarına ilişkin feri alacak hesaplanmaz.
+Bu madde kapsamında yapılacak mahsup işlemine konu görevlendirme bedeli
+hesaplamasında BOTAŞ’ın muhasebe kayıt ve belgeleri esas alınır. 233 sayılı Kanun
+Hükmünde Kararnamenin 35 inci maddesinde öngörülen usule uygun olarak yapılan inceleme
+sonucunda hesaplanan görevlendirme bedelinin Ticaret Bakanlığı tarafından yapılan terkin
+tutarlarından az olduğunun tespit edilmesi halinde BOTAŞ tarafından yükümlülükler faizsiz
+olarak yerine getirilir ve söz konusu tutar genel bütçeye gelir kaydedilir.
 Bu madde kapsamında yapılacak mahsup ve terkin işlemleri, terkin kararı alınması
 nedeniyle mahsup edilecek tutarlar dışında kalan görevlendirme bedellerinin ödenmesine
 engel teşkil etmez; idarenin bu bedellere ilişkin ödeme yetkisini ortadan kaldırmaz veya

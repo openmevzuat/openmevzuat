@@ -1,6 +1,6 @@
 # GEÇİCİ MADDE 15
 
-(Ek: 4/4/2015-6645/28 md.)32
+(Ek: 4/4/2015-6645/28 md.)33
 18 yaşından büyük, 29 yaşından küçük olanlardan Türkiye İş Kurumu tarafından
 31/12/2016 tarihine kadar başlatılan işbaşı eğitim programlarını tamamlayanların;
 a) Programın bitimini müteakip en geç üç ay içinde programı tamamladıkları meslek
@@ -19,16 +19,16 @@ gösteren işyerleri, işkollarına göre Avrupa Topluluğu Ekonomik Faaliyetler
 Sınıflaması dikkate alınarak Bakanlık tarafından belirlenir.
 İşveren hissesine ait primlerin Fondan karşılanabilmesi için işverenlerin çalıştırdıkları
 sigortalılarla ilgili olarak; 5510 sayılı Kanun uyarınca aylık prim ve hizmet belgelerini yasal
+
+33 20/12/2016 tarihli ve 2016/9643 sayılı Bakanlar Kurulu Kararı eki Karar ile bu maddenin
+uygulanma süresi 31/12/2017 tarihine kadar uzatılmış olup daha sonra; 25/12/2017 tarihli ve
+2017/11174 sayılı Bakanlar Kurulu Kararı eki Karar ile bu maddenin uygulanma süresi 31/12/2018
+tarihine kadar uzatılmıştır.
 süresi içinde Sosyal Güvenlik Kurumuna vermesi, sigortalıların tamamına ait sigorta
 primlerinin sigortalı hissesine isabet eden tutarı ile Hazine ve Fon tarafından karşılanmayan
 işveren hissesine ait tutarı yasal süresi içinde ödemesi ve kapsama giren sigortalının işe
 alındığı işyerinden dolayı Sosyal Güvenlik Kurumuna prim, idari para cezası ve bunlara
 ilişkin gecikme cezası ve gecikme zammı borcu bulunmaması şarttır.
-
-32 20/12/2016 tarihli ve 2016/9643 sayılı Bakanlar Kurulu Kararı eki Karar ile bu maddenin
-uygulanma süresi 31/12/2017 tarihine kadar uzatılmış olup daha sonra; 25/12/2017 tarihli ve
-2017/11174 sayılı Bakanlar Kurulu Kararı eki Karar ile bu maddenin uygulanma süresi 31/12/2018
-tarihine kadar uzatılmıştır.
 Sosyal Güvenlik Kurumuna olan prim, idari para cezası ve bunlara ilişkin gecikme
 cezası ve gecikme zammı borçlarının 6183 sayılı Kanunun 48 inci maddesine göre tecil ve
 taksitlendirilmiş veya ilgili diğer kanunlar uyarınca prim borçlarının yeniden yapılandırılmış
@@ -46,5 +46,5 @@ uygulanmaz.
 Fondan karşılanan prim tutarları, gelir ve kurumlar vergisi uygulamalarında gider veya
 maliyet unsuru olarak dikkate alınmaz.
 Cumhurbaşkanı, birinci fıkrada belirtilen tarihi birer yıl süreyle ve en çok 31/12/2018’e
-kadar ertelemeye yetkilidir.33
+kadar ertelemeye yetkilidir.34
 Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlık tarafından belirlenir.

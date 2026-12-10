@@ -228,11 +228,11 @@ Araştırması Kanununa göre güvenlik soruşturması ve arşiv araştırması 
 MADDE 13/A — Jandarma ve Sahil Güvenlik Akademisi
 
 (Ek: 25/7/2016-KHK-669/113 md.; Değiştirilerek kabul: 9/11/2016-
+6756/112 md.)
 
 8 2/7/2018 tarihli ve 703 sayılı KHK’nin 128 inci maddesiyle, bu fıkranın birinci cümlesinde yer alan “ve terfi”
 ibaresi madde metninden çıkarılmış, dördüncü cümlesinde yer alan “müşterek kararname” ibaresi
 “Cumhurbaşkanı onayı” şeklinde değiştirilmiştir.
-6756/112 md.)
 Jandarma ve Sahil Güvenlik Teşkilatlarının subay ve astsubay ve diğer personel
 ihtiyacını karşılamak, önlisans, lisans ve lisansüstü eğitim-öğretim, bilimsel araştırma, yayın
 yapmak üzere bünyesinde fakülte, enstitü, astsubay meslek yüksekokulları, eğitim ve
@@ -269,10 +269,10 @@ Sınıfı ve Sahil Güvenlik Hizmetleri Sınıfı dışında olan öğretim elem
 herhangi bir vergiye tabi tutulmaz.
 (Ek fıkra: 2/1/2017-KHK-680/44 md.; Aynen kabul: 1/2/2018-7072/43 md.)
 Akademide görevli Jandarma Hizmetleri Sınıfı ile Sahil Güvenlik Hizmetleri Sınıfından öğretim
+elemanlarının özlük haklarına ilişkin ödemelerde 926 sayılı Kanun hükümleri uygulanır. Ancak
 
 9 Anayasa Mahkemesi’nin 20/7/2022 tarihli ve E.: 2022/62, K.: 2022/95 sayılı Kararı ile bu fıkrada yer alan
 “disiplin” ve “ve” ibareleri iptal edilmiştir.
-elemanlarının özlük haklarına ilişkin ödemelerde 926 sayılı Kanun hükümleri uygulanır. Ancak
 bu kapsamdaki öğretim elemanlarına, 2914 sayılı Kanunun 12 nci maddesine göre hesaplanacak
 üniversite ödeneği ile Türk Silahlı Kuvvetleri hizmet tazminatından hangisi fazla ise o ödenir.
 Öğretim elemanlarından 28/2/1982 tarihli ve 2629 sayılı Uçuş, Paraşüt, Denizaltı, Dalgıç ve
@@ -308,33 +308,111 @@ mezunlarıdır. İlgili devletlerle yapılacak uluslararası anlaşmalara bağl�
 öğrencilerin Akademiye kabul edilmeleri Bakan onayı ile olur. Yabancı uyruklu öğrenciler
 eğitim-öğretimi izleyebilecek Türkçe dil yeterliklerinin sınav ile tespit edilmesinden sonra
 öğretime başlatılır. Yabancı uyruklu öğrenciler Akademi öğrencilerine uygulanan kurallara
-uymakla yükümlüdür. Akademiye alınacak öğrencilerin nitelikleri ile giriş usul ve esasları
-yönetmelikle belirlenir.10
-Akademi bünyesindeki tüm birimlerde öğrenim gören öğrencilerden öğrenim süresini
+uymakla yükümlüdür. Akademiye alınacak öğrencilerin (…)10 giriş usul ve esasları
+yönetmelikle belirlenir.
 
-10 Anayasa Mahkemesinin 12/2/2026 tarihli ve E.: 2025/257, K.: 2026/44 sayılı Kararı ile bu fıkrada
-yer alan “nitelikleri” ibaresi iptal edilmiştir. Bu Karar Resmî Gazete’de yayımlanmasından
-başlayarak dokuz ay sonra (4/2/2027) yürürlüğe girer.
+10 3/12/2026 tarihli ve 7599 sayılı Kanunun 1 inci maddesi ile bu fıkranın beşinci cümlesinde yer alan
+“nitelikleri ile” ibaresi madde metninden çıkarılmıştır.
+Akademi bünyesindeki tüm birimlerde öğrenim gören öğrencilerden öğrenim süresini
 başarıyla tamamlayanların subay ve astsubay nasbedilmeleri için Akademi tarafından yapılacak
 yeterlilik sınavında başarılı olması gerekmektedir. Yeterlilik sınavına ilişkin usul ve esaslar
 İçişleri Bakanlığınca çıkarılan yönetmelikle belirlenir.
-En az dört yıl süreli fakülte bitirenlerden muvazzaf subay olmak için başvuranlar ile
-fakülte veya yüksekokul bitirenlerden muvazzaf astsubay olmak için başvuranlar düzeltilmemiş
-nüfus kaydına göre müracaat yapılan yılın ocak ayının ilk günü itibarıyla yirmi yedi yaşını,
-lisansüstü öğrenimi tamamlamış olanlar ise otuz iki yaşını bitirmemiş olmak, yönetmelikte
-öngörülen sınavlar ile uygulanacak temel askerlik veya kolluk eğitiminde başarılı olmak ve diğer
-nitelikleri de haiz bulunmak şartıyla Jandarma Genel Komutanlığı veya Sahil Güvenlik
-Komutanlığı tarafından gösterilecek lüzum ve İçişleri Bakanının uygun görmesi halinde ilgili
-branşlara nasbedilebilirler. (Ek cümle:21/11/2024-7533/21 md.) Bu fıkra kapsamında olanlardan
-temel askerlik veya kolluk eğitimine alınanlar, yemin ettikten itibaren subay veya
-astsubay nasbedilinceye kadar geçecek süre içinde kendilerine yapılan masrafları kanuni faiziyle
-birlikte tazminat olarak ödemek suretiyle istifa edebilirler. Jandarma Genel Komutanlığı ve Sahil
-Güvenlik Komutanlığı bünyesinde 13/6/2001 tarihli ve 4678 sayılı Türk Silahlı Kuvvetlerinde
-İstihdam Edilecek Sözleşmeli Subay ve Astsubaylar Hakkında Kanun kapsamında istihdam
-edilecek sözleşmeli subay ve astsubaylar hakkında muvazzaf subay ve astsubaylar için
-belirlenmiş esaslar aynen uygulanır. Meslek içinden alınanlar için yaş sınırları veya hizmet
-sürelerine ilişkin hususlarda, 926 sayılı Kanun, 3466 sayılı Kanun ve 3269 sayılı Kanunda
-belirlenmiş olan esaslar uygulanır.
+ (Ek fıkra:3/12/2026-7599/1 md.) Fakülte ve Meslek Yüksekokuluna alınacak adaylarda
+aşağıdaki şartlar aranır:
+a) Yalnızca Türk vatandaşı olmak.
+b) Düzeltilmemiş nüfus kaydına göre, müracaat yapılan yılın ocak ayının biri itibarıyla
+yirmi bir yaşını bitirmemiş olmak.
+c) Lise ve dengi okullardan mezun olmak.
+ç) İlgili mevzuattaki sağlık şartlarını taşımak.
+d) Silah taşımaya veya silahlı görev yapmaya engeli bulunmamak.
+e) Kamu haklarını kullanmaktan yoksun bırakılmış olmamak.
+f) Alkol, uyuşturucu veya uyarıcı madde kullanımı nedeniyle tedavi görmüş veya görüyor
+olmamak.
+g) Terör örgütleri ile bu örgütlerle bağlantılı yapıların eylemlerine, toplantılarına, yürüyüş
+ve mitinglerine karışmamış, desteklememiş, katılmamış olmak.
+ğ) Başvuru tarihinde herhangi bir siyasi partiye veya siyasi partilerin yan kuruluşlarına üye
+olmamak.
+h) 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen
+süreler geçmiş olsa bile;
+1) Kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına mahkûm
+olmamak.
+2) Affa uğramış olsa bile 5237 sayılı Kanunun İkinci Kitap Birinci Kısım Birinci ve İkinci
+Bölümünde tanımlanan suçlar, Devletin güvenliğine karşı suçlar, anayasal düzene ve bu düzenin
+işleyişine karşı suçlar, millî savunmaya karşı suçlar, Devlet sırlarına karşı suçlar ve casusluk
+suçları ile yabancı devletlerle olan ilişkilere karşı suçlardan veya zimmet, irtikap, rüşvet, hırsızlık,
+dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin
+ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel
+dokunulmazlığa karşı suçlar nedeniyle mahkûm olmamak veya bu suçlardan hakkında hükmün
+açıklanmasının geri bırakılması kararı verilmemiş olmak.
+ı) 5237 sayılı Kanunun İkinci Kitap Üçüncü Kısım Yedinci Bölümünde tanımlanan
+suçlardan ve uyuşturucu veya uyarıcı madde imal ve ticareti, kullanmak için uyuşturucu veya
+uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da uyuşturucu veya uyarıcı madde
+kullanmak suçlarından dolayı hakkında herhangi bir adli kovuşturma devam ediyor olmamak
+veya bu suçlardan dolayı mahkûm olmamak veya bu suçlardan hakkında hükmün açıklanmasının
+geri bırakılması kararı verilmemiş olmak.
+i) Kumar oynamaktan dolayı idarî yaptırım uygulanmamak.
+j) İlgili mevzuata göre sağlık nedeniyle ilişiği kesilenler hariç olmak üzere;
+1) Herhangi bir nedenle askeri okullardan, Emniyet Genel Müdürlüğü, Jandarma Genel
+Komutanlığı, Sahil Güvenlik Komutanlığı ile Jandarma ve Sahil Güvenlik Akademisi
+Başkanlığına bağlı okul ve eğitim kurumlarından çıkarılmamış olmak.
+2) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik
+Komutanlığında subay, astsubay, uzman jandarma, uzman erbaş ve sözleşmeli erbaş ve er iken
+çıkmamış veya çıkarılmamış olmak.
+3) Kamu görevinden çıkarılmamış olmak.
+ (Ek fıkra:3/12/2026-7599/1 md.) Kendi nam ve hesabına fakülte, yüksekokul veya
+meslek yüksekokullarını bitirenlerden muvazzaf subay veya astsubay olmak için başvuruda
+bulunanlarda aşağıdaki şartlar aranır:
+a) Muvazzaf subay adayları için;
+1) En az dört yıl süreli yükseköğretim kurumlarından mezun olmak veya geçici kayıt
+tarihine kadar mezun olabilecek durumda olmak.
+2) Düzeltilmemiş nüfus kaydına göre, müracaat yapılan yılın ocak ayının biri itibarıyla
+yirmi yedi yaşını, tabipler için otuz iki yaşını, uzmanlığını tamamlamış tabipler için otuz beş
+yaşını bitirmemiş olmak.
+b) Muvazzaf astsubay adayları için;
+1) En az iki yıl süreli yükseköğretim kurumlarından mezun olmak veya geçici kayıt
+tarihine kadar mezun olabilecek durumda olmak.
+2) Düzeltilmemiş nüfus kaydına göre, müracaat yapılan yılın ocak ayının biri itibarıyla
+yirmi dört yaşını, dört yıl veya daha fazla süreli yükseköğretim kurumlarından mezun veya geçici
+kayıt tarihine kadar mezun olabilecek durumda olanlar için yirmi yedi yaşını bitirmemiş olmak.
+c) Bu maddenin ondördüncü fıkrasının (a), (ç), (d), (e), (f), (g), (ğ), (h), (ı), (i), (j)
+bentlerindeki şartlara sahip olmak.
+ (Ek fıkra:3/12/2026-7599/1 md.) Başvuranlar için sıralamaya esas alınacak puan türleri
+ve taban puanlar, ilgili kurumların ihtiyaçları dikkate alınmak suretiyle İçişleri Bakanlığınca
+belirlenir. Başvuru sıralamasına esas puan;
+a) Fakülte ve Meslek Yüksekokuluna başvuran adaylar için yükseköğretim kurumları
+sınav puanıdır. Bu puan yüz tam puan üzerinden orantı yapılarak hesaplanır.
+b) Kendi nam ve hesabına fakülte, yüksekokul veya meslek yüksekokullarını bitiren
+muvazzaf subay ve astsubay adaylarından;
+1) Subaylar için Kamu Personeli Seçme Sınavı puanının %60’ı ve Akademik Personel ve
+Lisansüstü Eğitimi Giriş Sınavı puanının %40’ının toplamı, astsubaylar için Kamu Personeli
+Seçme Sınavı puanıdır.
+2) Öğretmen branşının yabancı dil alt branşları için; Kamu Personeli Seçme Sınavı
+puanının %40’ı, Yabancı Dil Sınavı puanının %40’ı ve Akademik Personel ve Lisansüstü Eğitimi
+Giriş Sınavı puanının %20’sinin toplamıdır.
+ (Ek fıkra:3/12/2026-7599/1 md.) Başvuranlar arasından eğitime alınacak aday sayısının
+en fazla on katı kadar aday fiziki yeterlilik ve mülakat sınavı olmak üzere iki aşamalı seçme
+sınavına tabi tutulur. Başarılı olmak için fiziki yeterlilik sınavından ve mülakat sınavından yüz
+tam puan üzerinden en az altmış puan almak şarttır. Adayların başarı sıralamasına esas puanı;
+başvuru sıralamasına esas puanın %50’si, fiziki yeterlilik sınavı puanının %25’i ve mülakat sınavı
+puanının %25’inin toplamıdır.
+ (Ek fıkra:3/12/2026-7599/1 md.) Kendi nam ve hesabına fakülte, yüksekokul veya
+meslek yüksekokullarını bitiren muvazzaf subay ve astsubay adaylarından, Tabip, Diş Tabibi,
+Güverte ve Makine branşları için başvurusu kabul edilen tüm adaylar seçme sınavlarına çağrılır.
+Bu branşlar için başarı sıralamasına esas puan; fiziki yeterlilik sınavı puanının %50’si ve mülakat
+sınavı puanının %50’sinin toplamıdır.
+ (Değişik cümle:3/12/2026-7599/1 md.) Muvazzaf subay veya astsubay olmak için
+başvuranlar, onbeşinci fıkradaki şartları taşımak, bu maddede öngörülen sınavlar ile uygulanacak
+temel askerlik veya kolluk eğitiminde başarılı olmak şartıyla Jandarma Genel Komutanlığı veya
+Sahil Güvenlik Komutanlığı tarafından gösterilecek lüzum ve İçişleri Bakanının uygun görmesi
+halinde ilgili branşlara nasbedilebilirler. (Ek cümle:21/11/2024-7533/21 md.) Bu fıkra
+kapsamında olanlardan temel askerlik veya kolluk eğitimine alınanlar, yemin ettikten itibaren
+subay veya astsubay nasbedilinceye kadar geçecek süre içinde kendilerine yapılan masrafları
+kanuni faiziyle birlikte tazminat olarak ödemek suretiyle istifa edebilirler. Jandarma Genel
+Komutanlığı ve Sahil Güvenlik Komutanlığı bünyesinde 13/6/2001 tarihli ve 4678 sayılı Türk
+Silahlı Kuvvetlerinde İstihdam Edilecek Sözleşmeli Subay ve Astsubaylar Hakkında Kanun
+kapsamında istihdam edilecek sözleşmeli subay ve astsubaylar hakkında muvazzaf subay ve
+astsubaylar için belirlenmiş esaslar aynen uygulanır. Meslek içinden alınanlar için ilgisine göre
+926 sayılı Kanun, 3466 sayılı Kanun ve 3269 sayılı Kanunda belirlenmiş olan esaslar uygulanır.11
 Jandarma ve Sahil Güvenlik Akademisi tarafından Akademide yetiştirilemeyen veya az
 yetiştirilen sınıf ve branşlara yönelik olarak diğer yükseköğretim kurumlarıyla protokoller
 yapılarak öğrenci yetiştirilebilir, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı
@@ -349,6 +427,10 @@ tarihidir.
 yönetmelikte tespit edilecek ihtiyaçları Devletçe karşılanır. Akademi öğrencilerine, ayrıca, Milli
 Savunma Bakanlığına bağlı okullarda bulunan askeri öğrencilere ödenen miktarda harçlık
 ödenir. (Ek cümle: 2/1/2017-KHK-680/44 md.; Aynen kabul: 1/2/2018-7072/43 md.)
+
+11 3/12/2026 tarihli ve 7599 sayılı Kanunun 1 inci maddesi ile bu fıkranın dördüncü cümlesinde yer
+alan “yaş sınırları veya hizmet sürelerine ilişkin hususlarda,” ibaresi “ilgisine göre” şeklinde
+değiştirilmiştir.
 25/6/2019 tarihli ve 7179 sayılı Askeralma Kanunu çerçevesinde askerlik hizmetine başlamadan
 Jandarma ve Sahil Güvenlik Akademisine alınanların sevkleri, Akademinin teklifine istinaden,
 subay ve astsubay nasbedilinceye kadar, Milli Savunma Bakanlığı tarafından tehir edilir.
@@ -361,10 +443,10 @@ gördükleri bölümleri/programları veya okumakta oldukları yükseköğretim 
 değiştiremezler veya yatay geçiş yapamazlar. (Ek cümle:21/11/2024-7533/21 md.) Ancak
 Akademide eğitim alan öğrencilerden meslek yüksek okulunda eğitim görenler, Akademi
 senatosu tarafından belirlenen dikey geçiş koşulları ve esaslarına göre fakülteye dikey geçiş
-yapabilirler.11
+yapabilirler.12
 Akademide öğrenim gören öğrencilerin aşağıdaki hallerde öğrenimlerine son verilir:
 a) Bu Kanun hükümlerine göre çıkarılacak yönetmelikle belirlenecek disiplin notu
-yetersiz olanlar.11
+yetersiz olanlar.12
 b) Haklarında öğrenim gördükleri kurumdan çıkarma cezası verilerek, cezası kesinleşenler.
 c) Öğrenimlerini, mevzuatta belirlenen azami süre içerisinde tamamlayamayanlar.
 d) 657 sayılı Devlet Memurları Kanununa göre memur olma niteliğini kaybedenler.
@@ -386,14 +468,14 @@ disiplinsizlik nedeniyle ilişiği kesilenler dört katını kanuni faizi ile bi
 ödemek zorundadırlar.
 (Ek fıkra:21/11/2024-7533/21 md.) Akademide önlisans, lisans, lisansüstü eğitimi veya
 eğitim merkezlerinde subay ve astsubay nasbedilmek üzere eğitim alan şehit veya vazife malulü
+
+12 21/11/2024 tarihli ve 7533 sayılı Kanunun 21 inci maddesi ile bu maddenin onaltıncı fıkrasının üçüncü
+cümlesinde yer alan “21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu” ibaresi “25/6/2019 tarihli ve 7179
+sayılı Askeralma Kanunu” şeklinde
 eş veya çocukları, akademik başarısızlık sebebiyle ilişiklerinin kesilmesi hallerinde tazminat
 yükümlülüğünden muaf tutulurlar.
 (Ek fıkra: 2/1/207-KHK-680/44 md.; Değişik fıkra: 15/8/2017-KHK-694/54 md.;
 Değiştirilerek kabul: 1/2/2018-7072/43 md.) Akademi bünyesindeki faaliyetlere yönelik
-
-11 21/11/2024 tarihli ve 7533 sayılı Kanunun 21 inci maddesi ile bu maddenin onaltıncı fıkrasının üçüncü
-cümlesinde yer alan “21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu” ibaresi “25/6/2019 tarihli ve 7179
-sayılı Askeralma Kanunu” şeklinde
 olarak döner sermaye işletmesi kurulmuştur. İşletmeye onmilyon Türk Lirası sermaye tahsis
 edilmiştir. Bu tutar, Maliye Bakanlığının uygun görüşü ile artırılabilir. Başlangıç sermayesi
 Jandarma Genel Komutanlığı bütçesinden karşılanır. İşletmenin sermayesi, Jandarma Genel
@@ -453,9 +535,9 @@ kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fe
 kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından ya da kasten işlenen bir
 suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına mahkûm olan Jandarma Genel
 Komutanlığında görevli subay, astsubay ve uzman jandarmaların Komutanlıkla ilişikleri İçişleri
-Bakanının onayı ile kesilir.12
+Bakanının onayı ile kesilir.13
 
-Erbaş ve erlerin üst ve eşyalarının aranması13
+Erbaş ve erlerin üst ve eşyalarının aranması14
 
 MADDE 15/A
 
@@ -467,9 +549,20 @@ amirinin yazılı emri (İptal ibare: Anayasa Mahkemesi’nin 30/6/2022 tarihli 
 2018/137, K.: 2022/86 sayılı Kararı ile.) üzerine, jandarma hizmet binaları ve eklentilerinde,
 askerlik yükümlülüğünü yerine getiren erbaş ve erlerin üstü, özel kâğıtları ve eşyası aranır,
 gerekli tedbirler alınır, suç delilleri koruma altına alınarak 5271 sayılı Kanun hükümlerine
-göre gerekli işlemler yapılır.14
+göre gerekli işlemler yapılır.15
 Arama talep yazısında, arama için makul sebeplerin oluştuğunun, gerekçeleriyle birlikte
 gösterilmesi gerekir. Arama kararında veya emrinde; aramanın sebebi, konusu ve kapsamı ile
+
+13 6/12/2019 tarihli ve 7196 sayılı Kanunun 28 inci maddesiyle, bu fıkrada yer alan “Jandarma Genel
+Komutanlığında görevli subay, astsubay, sözleşmeli subay, sözleşmeli astsubay, uzman jandarma ve uzman
+erbaşların” ibaresi “Jandarma Genel Komutanlığında görevli subay, astsubay ve uzman jandarmaların” şeklinde
+değiştirilmiştir.
+14 12/6/2024 tarihli ve 7517 sayılı Kanunun 22 nci maddesiyle bu maddenin başlığı “Erbaş ve erlerin üst ve eşya
+aramaları:” iken metne işlendiği şekilde değiştirilmiştir.
+15 12/6/2024 tarihli ve 7517 sayılı Kanunun 22 nci maddesiyle bu fıkrada yer alan “usulüne göre verilmiş sulh
+ceza hâkimi kararı” ibaresinden sonra gelmek üzere “veya bu sebeplere bağlı olarak gecikmesinde sakınca
+bulunan hâllerde yirmi dört saat içinde görevli hâkimin onayına sunulması şartıyla birlik komutanının veya
+kurum amirinin yazılı emri” ibaresi eklenmiştir.
 yapılacağı yer, zaman ve geçerli olacağı süre belirtilir.
 Aramanın sonucu, arama kararı veya emri veren merci veya makama bir tutanakla
 bildirilir.
@@ -477,27 +570,16 @@ Konutta ve yerleşim yerinde ve eklentilerinde önleme araması yapılamaz.
 Bu maddenin uygulanmasına ilişkin usul ve esaslar İçişleri Bakanlığı tarafından çıkarılan
 yönetmelikle düzenlenir.
 
-12 6/12/2019 tarihli ve 7196 sayılı Kanunun 28 inci maddesiyle, bu fıkrada yer alan “Jandarma Genel
-Komutanlığında görevli subay, astsubay, sözleşmeli subay, sözleşmeli astsubay, uzman jandarma ve uzman
-erbaşların” ibaresi “Jandarma Genel Komutanlığında görevli subay, astsubay ve uzman jandarmaların” şeklinde
-değiştirilmiştir.
-13 12/6/2024 tarihli ve 7517 sayılı Kanunun 22 nci maddesiyle bu maddenin başlığı “Erbaş ve erlerin üst ve eşya
-aramaları:” iken metne işlendiği şekilde değiştirilmiştir.
-14 12/6/2024 tarihli ve 7517 sayılı Kanunun 22 nci maddesiyle bu fıkrada yer alan “usulüne göre verilmiş sulh
-ceza hâkimi kararı” ibaresinden sonra gelmek üzere “veya bu sebeplere bağlı olarak gecikmesinde sakınca
-bulunan hâllerde yirmi dört saat içinde görevli hâkimin onayına sunulması şartıyla birlik komutanının veya
-kurum amirinin yazılı emri” ibaresi eklenmiştir.
-
 ÜÇÜNCÜ BÖLÜM
 Açığa Alınma, İşten El Çektirme ve Görevden Uzaklaştırma
-Görevden uzaklaştırma:15
+Görevden uzaklaştırma:16
 
 MADDE 16
 
 (Mülga: 25/7/2016-KHK-668/20 md.; Aynen Kabul: 8/11/2016-
 6755/20 md.)
 
-MADDE 17 — Görevden uzaklaştırmanın hukuki ve mali sonuçları:16
+MADDE 17 — Görevden uzaklaştırmanın hukuki ve mali sonuçları:17
 
 (Mülga: 25/7/2016-KHK-668/20 md.; Aynen Kabul: 8/11/2016-
 6755/20 md.)
@@ -523,8 +605,16 @@ bütçesinden karşılar. Ancak Jandarma Genel Komutanlığı, Savunma Sanayi De
 Fonundan Türk Silahlı Kuvvetlerinin tabi olduğu usul ve esaslar dahilinde yararlanır.
 Jandarma Genel Komutanlığının ihtiyaçları, İçişleri Bakanlığı tarafından Savunma Sanayii
 Müsteşarlığına doğrudan teklif edilir. Bu ihtiyaçlar İçişleri Bakanlığının güvenlik önceliklerine
-göre değerlendirilir.17
+göre değerlendirilir.18
 Seferberlik ve savaş hallerinde Kuvvet Komutanlıkları emrine girecek veya İçişleri
+
+16 Bu maddenin başlığı “Açığa alınma ve görevden uzaklaştırma” iken 27/3/2015 tarihli ve 6638 sayılı Kanunun
+51 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
+17 Bu maddenin başlığı “İşten el çektirme ve görevden uzaklaştırma” iken 27/3/2015 tarihli ve 6638 sayılı
+Kanunun 52 nci maddesiyle metne işlendiği şekilde değiştirilmiştir.
+18 20/11/2017 tarihli ve 696 sayılı KHK’nin 49 uncu maddesiyle, bu maddenin birinci fıkrasında yer alan “Milli
+Savunma Bakanlığına” ibaresi “Savunma Sanayii Müsteşarlığına” şeklinde değiştirilmiş, daha sonra bu hüküm
+1/2/2018 tarihli ve 7079 sayılı Kanunun 44 üncü maddesiyle aynen kabul edilerek kanunlaşmıştır.
 Bakanı ya da valilerce askeri görev verilen jandarma birliklerinin her türlü ihtiyacı (sefer
 stokları dahil) emrine gireceği Kuvvet Komutanlıklarının standartlarına uygun olarak Milli
 Savunma Bakanlığınca sağlanır.
@@ -533,14 +623,6 @@ Jandarma Genel Komutanlığının ihtiyaç fazlası ve standart dışı malzemel
 bedelsiz devir işlemleri 12/4/2001 tarihli ve 4645 sayılı Emniyet Genel Müdürlüğüne Ait
 Araç, Gereç, Mal ve Malzemenin Satış, Hibe, Hek ve Hurda Durum ve İşlemleri ile Hizmet
 Satışına Dair Kanun hükümlerine göre yürütülür. Ayrıca, Jandarma Genel Komutanlığı,
-
-15 Bu maddenin başlığı “Açığa alınma ve görevden uzaklaştırma” iken 27/3/2015 tarihli ve 6638 sayılı Kanunun
-51 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
-16 Bu maddenin başlığı “İşten el çektirme ve görevden uzaklaştırma” iken 27/3/2015 tarihli ve 6638 sayılı
-Kanunun 52 nci maddesiyle metne işlendiği şekilde değiştirilmiştir.
-17 20/11/2017 tarihli ve 696 sayılı KHK’nin 49 uncu maddesiyle, bu maddenin birinci fıkrasında yer alan “Milli
-Savunma Bakanlığına” ibaresi “Savunma Sanayii Müsteşarlığına” şeklinde değiştirilmiş, daha sonra bu hüküm
-1/2/2018 tarihli ve 7079 sayılı Kanunun 44 üncü maddesiyle aynen kabul edilerek kanunlaşmıştır.
 30/5/1985 tarihli ve 3212 sayılı Silahlı Kuvvetler İhtiyaç Fazlası Mal ve Hizmetlerinin Satış,
 Hibe, Devir ve Elden Çıkarılması; Diğer Devletler Adına Yurt Dışı ve Yurt İçi Alımların
 Yapılması ve Eğitim Görecek Yabancı Personel Hakkında Kanun kapsamında Türk Silahlı
@@ -559,17 +641,27 @@ yanısıra, özlük hakları bakımından, 926 sayılı “Türk Silahlı Kuvvet
 sayılı “Devlet Memurları Kanunu” ile genel ve özel düzenleme getiren diğer kanunlarla verilen
 haklardan da yararlanır.
 
-MADDE 21 — Asayiş Tazminatı:18
+MADDE 21 — Asayiş Tazminatı:19
 
 (Değişik: 13/7/1993 – KHK – 486/18 md.)
-Jandarma Genel Komutanlığı fiili kadrolarına atanmış19 subay, astsubay ve uzman
+Jandarma Genel Komutanlığı fiili kadrolarına atanmış20 subay, astsubay ve uzman
 jandarma ve uzman erbaşlara; 657 sayılı Devlet Memurları Kanununda belirtilen en yüksek
 Devlet memuru aylığının (ek gösterge dahil);
-a)Komando ve sınır birliklerinde % 52,20
-b) Diğer karargah, birlik ve kurumlarda % 40,21
+a)Komando ve sınır birliklerinde % 52,21
+b) Diğer karargah, birlik ve kurumlarda % 40,22
 tutarını geçmemek üzere İçişleri Bakanlığınca belirlenecek usul ve esaslara göre fazla
 çalışma karşılığı asayiş tazminatı ödenir. Bu tazminattan damga vergisi hariç herhangi bir
-vergi ve kesinti yapılmaz.22
+
+19 Bu madde başlığı, 13/7/1993 tarih ve 486 sayılı KHK‘nin 18 inci maddesiyle değiştirilmiş olup, metne
+işlenmiştir.
+20 ”Jandarma Genel Komutanlığında görevli“ ibaresi, 23/2/1995 tarih ve 547 sayılı KHK‘nin 16 ncı maddesi ile
+“Jandarma Genel Komutanlığı fiili kadrolarına atanmış“ şeklinde değiştirilmiştir.
+21 Bu bentte geçen “% 15” ibaresi 28/8/2000 tarihli ve 629 sayılı KHK ile “% 52” olarak değiştirilmiş daha sonra
+söz konusu KHK, 5/4/2001 tarihli ve 4635 sayılı Kanunla kanunlaşmış ve metne işlenmiştir.
+22 Bu bentte geçen “% 13” ibaresi 28/8/2000 tarihli ve 629 sayılı KHK ile “% 46” olarak değiştirilmiş daha
+sonra bu KHK, 5/4/2001 tarihli ve 4635 sayılı Kanun ile Kanunlaşması aşamasında, söz konusu oran %40
+olarak tespit edilmiş ve metne işlenmiştir.
+vergi ve kesinti yapılmaz.23
 
 Uzman jandarma ile erbaş ve erlerin diğer özlük hakları:
 
@@ -579,12 +671,39 @@ Uzman jandarmaların hizmet süreleri, giyim, kuşam, beslenme usulleri ve
 diğer özlük hakları ile erbaş ve erlerin kaynakları, hizmet süreleri, kıyafetleri özel kanunlarında
 gösterildiği gibidir.
 
-18 Bu madde başlığı, 13/7/1993 tarih ve 486 sayılı KHK‘nin 18 inci maddesiyle değiştirilmiş olup, metne
-işlenmiştir.
-19 ”Jandarma Genel Komutanlığında görevli“ ibaresi, 23/2/1995 tarih ve 547 sayılı KHK‘nin 16 ncı maddesi ile
-“Jandarma Genel Komutanlığı fiili kadrolarına atanmış“ şeklinde değiştirilmiştir.
-20 Bu bentte geçen “% 15” ibaresi 28/8/2000 tarihli ve 629 sayılı KHK ile “% 52” olarak değiştirilmiş daha sonra
-söz konusu KHK, 5/4/2001 tarihli ve 4635 sayılı Kanunla kanunlaşmış ve metne işlenmiştir.
-21 Bu bentte geçen “% 13” ibaresi 28/8/2000 tarihli ve 629 sayılı KHK ile “% 46” olarak değiştirilmiş daha
-sonra bu KHK, 5/4/2001 tarihli ve 4635 sayılı Kanun ile Kanunlaşması aşamasında, söz konusu oran %40
-olarak tespit edilmiş ve metne işlenmiştir.
+Tayın bedeli:
+
+MADDE 23
+
+(Mülga: 24/5/2007-5668/12 md.)
+
+ALTINCI KISIM
+Yönetmelik, Yürürlükten Kaldırma, Geçici Hükümler ve Yürürlük
+Yönetmelik:
+
+MADDE 24
+
+(Değişik: 27/5/2016-KHK-668/17 md.; Aynen kabul: 8/11/2016-
+6755/17 md.)
+Bu Kanunla münhasıran yönetmelik çıkarılması öngörülen hususların yanısıra
+jandarmanın teşkilat, görev, yetki ve sorumlulukları, diğer makamlarla ilişkileri, birlikte
+çalışma ve işbirliği esasları dahil komuta ve kontrol ilişkileri ile Jandarma (…)24 personelinin
+terfi işleri, değerlendirme, ödüllendirme, kılık ve kıyafet ve Kanunun uygulanmasına ilişkin
+diğer hususlar; Cumhurbaşkanınca yürürlüğe konulan yönetmelikle düzenlenir.25
+
+Yürürlükten kaldırılan ve uygulanmayacak olan hükümler:
+
+MADDE 25
+
+(Mülga: 27/5/2016-KHK-668/20 md.; Aynen kabul: 8/11/2016-
+6755/20 md.)
+
+EK MADDE 1
+
+(Ek: 20/8/1993 – KHK – 507/3 md.; Değişik: 27/3/2015-6638/54 md.)
+Jandarmanın (…)26 eylem ve işlemleri İçişleri Bakanlığı, mülki idare amirleri ve kendi
+amirleri tarafından denetlenir ve teftiş edilir.26
+
+EK MADDE 2
+
+(Ek: 20/8/1993 – KHK – 507/3 md.; Değişik: 27/3/2015-6638/55 md.)27

@@ -6,7 +6,7 @@ aylıklar ve aylıklar ile birlikte her ay itibarıyla yapılan ödemeler toplam
 8/2/2006 tarihli ve 5454 sayılı Kanunun 1 inci maddesi uyarınca yapılacak ek ödeme dâhil
 23.552 Türk lirasından az olamaz. Ölüm sigortasından yapılan ödemeler toplamı ise bu tutarın
 hak sahiplerinin hisseleri oranı esas alınarak tespit olunacak tutarından az
-olamaz.202203204205206207208209210211212
+olamaz.203204205206207208209210211212213
 Bu Kanun kapsamında hesaplanan aylıklar, bu madde ile belirlenen tutardan düşükse
 aradaki fark Hazineden tahsil edilir.
 Uluslararası sosyal güvenlik sözleşmeleri gereğince bağlanan kısmi aylıklar için bu

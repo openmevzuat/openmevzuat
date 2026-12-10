@@ -27,9 +27,9 @@ lisans, diğer şehirlerde uygulanan tip lisanslara uygun olacaktır. Ancak, ilg
 belediye şirketinin şehrin özelliklerine göre lisansta yer almasında fayda veya zorunluluk
 görülen hususlar, Kurulca değerlendirilerek gerektiğinde lisansta yer verilir.
 d) Şehir içi doğal gaz dağıtım şirketleri, 1 Ocak 2002 tarihinden itibaren dağıtım ve
-satış faaliyetleri için şirket içinde muhasebe ayrışımını yapmak zorundadır.6
+satış faaliyetleri için şirket içinde muhasebe ayrışımını yapmak zorundadır.5
 
-6 Bu maddede öngörülen süre ile ilgili olarak Geçici 5 inci maddeye bakınız.
+5 Bu maddede öngörülen süre ile ilgili olarak Geçici 5 inci maddeye bakınız.
 e) (Ek: 25/5/2007-5669/1 md.) Bu bendin yürürlüğe girdiği tarihten itibaren üç ay içinde
 Ankara Büyükşehir Belediyesi tarafından 6762 sayılı Kanuna göre doğal gaz dağıtım faaliyeti
 yapmak üzere anonim şirket statüsünde yeni bir şirket kurularak EGO (Ankara Elektrik ve

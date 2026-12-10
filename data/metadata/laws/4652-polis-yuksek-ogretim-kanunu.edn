@@ -5,12 +5,12 @@
  :document/slug "4652-polis-yuksek-ogretim-kanunu",
  :document/path "data/canonical/laws/4652-polis-yuksek-ogretim-kanunu",
  :document/sha256
- "5998aa8372f33956539de73e94a24b80c911cc82b280c85ffe03016240804dfa",
+ "937d9e7d97f4586ba0946ef5066ecfdf854199bd8b153c63316c56ac7244e386",
  :source/name "Mevzuat Bilgi Sistemi",
  :source/url "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4652.pdf",
- :source/fetched-at #inst "2026-07-16T00:38:16.649-00:00",
- :openmevzuat/baseline-date "2026-07-16",
- :openmevzuat/generated-at #inst "2026-07-16T00:37:06.085-00:00",
+ :source/fetched-at #inst "2026-12-10T20:25:02.296-00:00",
+ :openmevzuat/baseline-date "2026-12-10",
+ :openmevzuat/generated-at #inst "2026-12-10T20:24:45.067-00:00",
  :content/language "tr",
  :content/format :markdown,
  :content/granularity :article,
@@ -88,13 +88,21 @@
    :article/path "articles/madde-010.md",
    :article/sha256
    "41b90ef87931f4648327826020fd84adbb2bffbc25c8e78198f73de16ece5810"}
+  {:article/id "law/4652/article/10/A",
+   :article/type :normal,
+   :article/no "10/A",
+   :article/title
+   "Polis meslek yüksek okullarına başvuru yapacak adaylarda aranılacak şartlar",
+   :article/path "articles/madde-010-a.md",
+   :article/sha256
+   "cd480391fee122b7abd4d52526a737b6eec0ee5cf4658c635cde8ed0542690a6"}
   {:article/id "law/4652/article/11",
    :article/type :normal,
    :article/no "11",
    :article/title "Başkan ve dekanın görev, yetki ve sorumlulukları",
    :article/path "articles/madde-011.md",
    :article/sha256
-   "f2de35efad4358be8ad356e8cd7a62201e89c68cdccd906a5fdea82e5ad35046"}
+   "1159eec0b9316af5422ed5522845b325f3144dcec5c3a9aef4ee65ff6165bac1"}
   {:article/id "law/4652/article/12",
    :article/type :normal,
    :article/no "12",
@@ -102,7 +110,7 @@
    "Fakülte öğretim kurulu ve fakülte yönetim kurulunun kuruluş, işleyiş ve görevleri",
    :article/path "articles/madde-012.md",
    :article/sha256
-   "e033bb577db83624faaa43c389ba3796e273ea717c0c0d6ef615ffe7723307d8"}
+   "0182e108ab3a7788106513df8ce8d55ad7d4945a71e757c1ebed0b7cbb470084"}
   {:article/id "law/4652/article/13",
    :article/type :normal,
    :article/no "13",
@@ -321,7 +329,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-006.md",
    :article/sha256
-   "1a4181af1b04e4536281f7df2c7616a8bc74bc37649d7e26ae7126b6f6eba5ee"}
+   "4fd4d7185bfe77f119c891d6e96ed845dc3e68c07061769c8a7c03370c50a09c"}
   {:article/id "law/4652/article/7",
    :article/type :temporary,
    :article/no "7",

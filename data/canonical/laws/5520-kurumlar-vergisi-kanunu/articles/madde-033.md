@@ -11,7 +11,7 @@ vergilendirilecek kazancı üzerinden hesaplanan kurumlar vergisinden mahsup edi
 ödenecek kurumlar vergisinden, iştiraklerin bulunduğu ülkelerdeki kâr payı dağıtımına kaynak
 oluşturan kazançlar üzerinden ödenen gelir ve kurumlar vergisi benzeri vergilerin kâr payı tutarına
 
-58 21/5/2026 tarihli ve7582 sayılı Kanunun 9 uncu maddesiyle bu bentte yer alan “(g) ve (h)” ibaresi
+59 21/5/2026 tarihli ve7582 sayılı Kanunun 9 uncu maddesiyle bu bentte yer alan “(g) ve (h)” ibaresi
 “(g), (h), (i) ve (j)” şeklinde değiştirilmiştir.
 isabet eden kısmı mahsup edilebilir. Kazanca ilave edilen kâr payı, bu kazançlar üzerinden yurt
 dışında ödenen gelir ve kurumlar vergisi benzeri vergiler dahil edilmek suretiyle dikkate alınır.

@@ -5,12 +5,12 @@
  :document/slug "5520-kurumlar-vergisi-kanunu",
  :document/path "data/canonical/laws/5520-kurumlar-vergisi-kanunu",
  :document/sha256
- "e7dffef3008ed71f0233d846e197468287e29d1bfb66c96490fd8d6cd36ed652",
+ "080717147405fa2017f1724b4487ace056fb71f3f09ce759471d66d5cc5cf6bc",
  :source/name "Mevzuat Bilgi Sistemi",
  :source/url "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5520.pdf",
- :source/fetched-at #inst "2026-08-05T07:33:24.860-00:00",
- :openmevzuat/baseline-date "2026-08-05",
- :openmevzuat/generated-at #inst "2026-08-05T07:31:50.290-00:00",
+ :source/fetched-at #inst "2026-12-10T20:25:18.677-00:00",
+ :openmevzuat/baseline-date "2026-12-10",
+ :openmevzuat/generated-at #inst "2026-12-10T20:24:45.067-00:00",
  :content/language "tr",
  :content/format :markdown,
  :content/granularity :article,
@@ -255,35 +255,35 @@
    :article/title nil,
    :article/path "articles/madde-032.md",
    :article/sha256
-   "15ac848805bb77960db7666297d5ce534534ff14bf9333e6ac71b45abdf23944"}
+   "a70f77c1a244c349cef6d515418dc2a6088bbcedb07e65962825d13dc317cf14"}
   {:article/id "law/5520/article/32/A",
    :article/type :normal,
    :article/no "32/A",
    :article/title "İndirimli kurumlar vergisi",
    :article/path "articles/madde-032-a.md",
    :article/sha256
-   "beaabb68e717f7c20e78094d3853d7032e96c99bbd01f75caa4067c331df6ab1"}
+   "23f48e9a7dea2a39ee618a15776a05d3d0572898c9e3174e71c565dffa4d6a35"}
   {:article/id "law/5520/article/32/B",
    :article/type :normal,
    :article/no "32/B",
-   :article/title nil,
+   :article/title "Sermaye azaltımında vergileme",
    :article/path "articles/madde-032-b.md",
    :article/sha256
-   "777f810b1450c8951875b076c87dfe688fda49ea1706e4f761280e6d2a51636f"}
+   "f126f270305bf91691bb2622831b5a43f10e4c0243ec76d3fa8e95aebc7817e7"}
   {:article/id "law/5520/article/32/C",
    :article/type :normal,
    :article/no "32/C",
    :article/title "Yurt içi asgari kurumlar vergisi",
    :article/path "articles/madde-032-c.md",
    :article/sha256
-   "8cc0a5a879dbc5e6115e0f045663d2918dcda903f20443983dd1850e9f010324"}
+   "1758810ebf1ce121dca55c9bbb4cd2648d006f2e2b8c88d671bb84bebfdb6c1f"}
   {:article/id "law/5520/article/33",
    :article/type :normal,
    :article/no "33",
    :article/title "Yurt dışında ödenen vergilerin mahsubu",
    :article/path "articles/madde-033.md",
    :article/sha256
-   "1386f7412c36376f8c82457359363895c97082b5c5cb846c6a998af9924d0987"}
+   "b7d057dcb040e62332c156f1666bfa37ebc4a8e9563bdd23cbd4ba848418f13b"}
   {:article/id "law/5520/article/34",
    :article/type :normal,
    :article/no "34",
@@ -304,7 +304,7 @@
    :article/title "Yürürlükten kaldırılan hükümler",
    :article/path "articles/madde-036.md",
    :article/sha256
-   "1fd77dc9290463281d5db0faeeaffb4b2da1499dbce66d89a6d42278fd532ac3"}
+   "7d032f9b49e9a32ee5c0193d53c4a3d3d784c85973f2d0e9aa3f189754f1140a"}
   {:article/id "law/5520/article/1",
    :article/type :additional,
    :article/no "1",
@@ -318,14 +318,14 @@
    :article/title "Tanımlar",
    :article/path "articles/ek-madde-002.md",
    :article/sha256
-   "81f7faf5b1caff23e842b77a67b2fe250bfb9c4ecc2305f23736e6d45a195307"}
+   "40fd30cd6f1119b8920a03314c196b68412fcde8d74f3de9509de39827a419fa"}
   {:article/id "law/5520/article/3",
    :article/type :additional,
    :article/no "3",
    :article/title "Muafiyet ve istisnalar",
    :article/path "articles/ek-madde-003.md",
    :article/sha256
-   "cb6cf457c375bf51f514982ee278e9a87da54b23846095a555d521400b9710b0"}
+   "7fa8505a7f3aa8566e9951acc47877791f9bfe4eaf4678f458a19054aa80a499"}
   {:article/id "law/5520/article/4",
    :article/type :additional,
    :article/no "4",
@@ -348,7 +348,7 @@
    "Küresel asgari tamamlayıcı kurumlar vergisinin matrahı, oranı ve hesabı",
    :article/path "articles/ek-madde-006.md",
    :article/sha256
-   "43e40a5954e8197601125fc415666ea12abe8713aae6df9a3d593aa955faa279"}
+   "4fb68078a685bacbf188183f7875cb93d41b56f48e6204626cf471eac4694d29"}
   {:article/id "law/5520/article/7",
    :article/type :additional,
    :article/no "7",
@@ -362,7 +362,7 @@
    :article/title nil,
    :article/path "articles/ek-madde-008.md",
    :article/sha256
-   "bf48fa8962fedfe56fcc375a7a0ace0b738b5cfc8d06c884262e5a5c14b26480"}
+   "f709bd55b14964cc2c4d398c664c91a97948f61b1191d3f9a81b4413321cbfbc"}
   {:article/id "law/5520/article/9",
    :article/type :additional,
    :article/no "9",
@@ -376,14 +376,14 @@
    :article/title nil,
    :article/path "articles/ek-madde-010.md",
    :article/sha256
-   "ae5cc7111da4919c5e3028e42b48068b57534e7314669b66c716cca7930d8c0f"}
+   "037d68d4576c7dcd8ef1cefb7238bafb9e5f35cd494bb052b4273ae5d509cde0"}
   {:article/id "law/5520/article/11",
    :article/type :additional,
    :article/no "11",
    :article/title nil,
    :article/path "articles/ek-madde-011.md",
    :article/sha256
-   "807076ad7f87a69d97b2a58ef4d581641472f3535e3eaa4ef39a61d7fdadf282"}
+   "19b7e204d74476bdcf0c385247d655620e98fdfa9c3c134106605e7c1cc1df87"}
   {:article/id "law/5520/article/12",
    :article/type :additional,
    :article/no "12",
@@ -411,7 +411,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-002.md",
    :article/sha256
-   "eb37df41063da5f5c1332183867213ff6fee1e542619638a83db08f7bdff9a98"}
+   "e5232625448dae5d9ee3a236c237e885f3a199e69432355d3f7350ac7d75bdc1"}
   {:article/id "law/5520/article/3",
    :article/type :temporary,
    :article/no "3",
@@ -432,7 +432,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-005.md",
    :article/sha256
-   "2f0c2f0b0f6c8000748647fa525f384951b1674bdb6952ab47ceca32bbffff76"}
+   "0b56363c39a0d7cf33f4dc0abf7d706fb1d5b01b76e158c2c8e81430935361c5"}
   {:article/id "law/5520/article/6",
    :article/type :temporary,
    :article/no "6",
@@ -460,21 +460,21 @@
    :article/title nil,
    :article/path "articles/gecici-madde-009.md",
    :article/sha256
-   "1cd436d7ac5ee0eff46fa98f1ae8e83394ae5aa53e4a99219596c787428d4c1f"}
+   "101273feeae1dd8c7eaa7a4e36500c14bb3c8816652a516ce818185e1e273ca0"}
   {:article/id "law/5520/article/10",
    :article/type :temporary,
    :article/no "10",
    :article/title nil,
    :article/path "articles/gecici-madde-010.md",
    :article/sha256
-   "41693e39d0842f63cafa761a9b071865af202185992e34ad1b1af80e9a138960"}
+   "af1419fe716a1d867a9e9604b04abcdc78d6e8dab00837c0fe34b0f657fbb746"}
   {:article/id "law/5520/article/11",
    :article/type :temporary,
    :article/no "11",
    :article/title nil,
    :article/path "articles/gecici-madde-011.md",
    :article/sha256
-   "34c4f2ab84759d1439288c2d82ed22a4c6c10ce2eb151c0668bc970d9883d123"}
+   "43c6ada64ef025327a1f575074f48a0ff5ab017f98f82353b9236163f71155f6"}
   {:article/id "law/5520/article/12",
    :article/type :temporary,
    :article/no "12",
@@ -495,14 +495,14 @@
    :article/title nil,
    :article/path "articles/gecici-madde-014.md",
    :article/sha256
-   "879375c77d7bead8c1ed2abbd91d3168d3d8d8d6a3d26177605bd4cc3d38c178"}
+   "f7b61c0dfd8ea9b5ad3f390ff0df44ea83343a177de3a4c5c07d45996dd86d5c"}
   {:article/id "law/5520/article/15",
    :article/type :temporary,
    :article/no "15",
    :article/title nil,
    :article/path "articles/gecici-madde-015.md",
    :article/sha256
-   "3a385593b1ee1efd9c5cdb4dabd9a96259982091bb7ffaa0505ad2940fa2a046"}
+   "4f8db6a9390188d20f881ba249686e3238332cc1f4197b30a0f37b8d382c7d3b"}
   {:article/id "law/5520/article/16",
    :article/type :temporary,
    :article/no "16",

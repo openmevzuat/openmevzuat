@@ -2,7 +2,7 @@
 
 (Değişik: 23/1/2008 – 5728/491 md.)
 
-5 Bu maddede yer alan para cezası miktarlarının 1/1/2026 tarihinden itibaren uygulanması ile ilgili
+4 Bu maddede yer alan para cezası miktarlarının 1/1/2026 tarihinden itibaren uygulanması ile ilgili
 olarak Kanunun sonundaki tabloya bakınız.
 
 Kurul, doğal gaz piyasasında faaliyet gösteren gerçek veya tüzel kişilere yapacağı

@@ -117,9 +117,10 @@ hususlara uymakla yükümlüdür.
 faaliyetlerinde bulunabilmeleri için, Kuruldan lisans almak zorundadır. Söz konusu lisans
 olmaksızın depolama faaliyetinde bulunulamaz. Lisans talebinde bulunan tüzel kişiler,
 çıkarılacak yönetmelikte yer alacak koşullara uymak mecburiyetindedir. (Ek cümle:2/5/2024-
-7501/6 md.) Yüzen LNG tesislerinin işletilmesi ve yer değişikliği kapsamında Bakanlık
-görüşü alınarak sağlanacak istisnalar Kurul tarafından bu madde uyarınca yayımlanan usul ve
-esaslarda düzenlenir.2
+7501/6 md.) (Değişik cümle:3/12/2026-7599/4 md.) Lisans sahibinin talebi çerçevesinde
+belirlenecek süre ve kapsam dahilinde, yüzen LNG tesislerinin lisanslarında belirtilen yerden
+ayrılarak başka bölgelerde hizmet vermesine arz güvenliğinin temini ilkeleri çerçevesinde
+Bakanlık görüşü alınarak Kurul tarafından izin verilebilir.
 Depolama lisansı almak için başvuran tüzel kişilerde;
 aa) Depolama yapacak teknik ve ekonomik yeterliliğe sahip olmak,
 bb) Tasarrufları altında bulunacak depolama kapasitelerinin tümünü sistemin eşgüdümlü
@@ -131,10 +132,6 @@ takdirde, tarafsız ve eşit bir şekilde hizmete sunulacağını taahhüt etmek
 altı doğal gaz yatağını, depolama amacı ile kullanmak üzere Petrol İşleri Genel
 Müdürlüğünün onayının alınmasını müteakip Kuruma başvurması halinde, Kurul tarafından
 uygun görüldüğü takdirde, işletme ruhsatının ilgili bölümü depolama lisansına çevrilir.
-
-2 Anayasa Mahkemesinin 26/11/2025 tarihli ve E.:2024/133; K.:2025/233 sayılı Kararı ile bu paragrafın
-dördüncü cümlesi iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra
-(10/12/2026) yürürlüğe gireceği hüküm altına alınmıştır.
 Ancak, üretim şirketinin Kuruma yaptığı başvuruda, depolama lisansı için istenen yeterliliğe
 sahip olduğunu belgelemesi şarttır. Şirket, depolama faaliyetine başladığı takdirde, depolama
 faaliyetini, muhasebesini ayrıştırmak suretiyle üretim faaliyetinden ayrı olarak yürütür.
@@ -206,7 +203,7 @@ f) Doğal gazın ihracı: İthal edilmiş veya yurt içinde üretilmiş doğal g
 ihraç etmek isteyen tüzel kişiler, Kuruldan ihracatçı lisansı alır. Lisans almak isteyen
 şirketlerin çıkarılacak yönetmeliklerde belirtilen şartların yanında;
 1) Teknik ve ekonomik yeterliğe sahip olduğunu göstermesi,
-2) Doğal gazı, hangi ülkelere ve hangi taşıma vasıtaları ile ihraç edeceğini bildirmesi,3
+2) Doğal gazı, hangi ülkelere ve hangi taşıma vasıtaları ile ihraç edeceğini bildirmesi,2
 3) İhraç nedeniyle sistemin işleyişini ve ülke ihtiyacını aksatmayacağını ve ayrıca
 sistemin emniyetini ihlal ettiği durumlarda, meydana gelen zarar ve ziyanı tazmin edeceğini
 garanti etmesi ve bu hususta meydana gelebilecek zarar ve ziyanı karşılamak üzere zorunlu
@@ -215,7 +212,7 @@ sigorta yapması,
 Ancak, transit hatları işleten iletim şirketleri, bu bendin (3) numaralı alt bendinde
 belirtilen garanti şartından muaftır.
 
-3 2/5/2024 tarihli ve 7501 sayılı Kanunun 6 ncı maddesiyle bu alt bentte yer alan “ülkeye” ibaresi
+2 2/5/2024 tarihli ve 7501 sayılı Kanunun 6 ncı maddesiyle bu alt bentte yer alan “ülkeye” ibaresi
 “ülkelere” şeklinde değiştirilmiştir.
 (Ek paragraf:25/11/2020-7257/7 md.) LNG ihracatı yapmak isteyen tüzel kişiler,
 ihracat lisanslarına derç edilmesi ve yurt içinde teslim faaliyetinde bulunmamaları kaydıyla,

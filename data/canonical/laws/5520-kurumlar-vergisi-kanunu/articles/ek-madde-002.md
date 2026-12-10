@@ -20,7 +20,7 @@ f) Grup: Ortaklık ilişkisi ya da kontrol gücüyle birbirine bağlı olan ve v
 yükümlülükleri, gelir ve giderleri ve nakit akışlarına nihai ana işletmenin konsolide finansal
 tablolarında yer verilen işletmeler topluluğu (büyüklük veya önem derecesi kriterleri
 
-59 28/7/2024 tarihli ve 7524 sayılı Kanunun 37 nci maddesiyle; Kanuna 36 ncı maddesinden
+60 28/7/2024 tarihli ve 7524 sayılı Kanunun 37 nci maddesiyle; Kanuna 36 ncı maddesinden
 sonra gelmek üzere bu kısım ve bölüm başlığı ile birlikte ek madde 1 eklenmiştir.
 açısından nihai ana işletmenin konsolide finansal tablolarında yer almayan ya da bu tablolara
 birebir aktarılmayan veya satılmak için iktisap olunan ve bu yüzden nihai ana işletmenin

@@ -23,6 +23,6 @@ kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fe
 kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından ya da kasten işlenen bir
 suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına mahkûm olan Jandarma Genel
 Komutanlığında görevli subay, astsubay ve uzman jandarmaların Komutanlıkla ilişikleri İçişleri
-Bakanının onayı ile kesilir.12
+Bakanının onayı ile kesilir.13
 
-Erbaş ve erlerin üst ve eşyalarının aranması13
+Erbaş ve erlerin üst ve eşyalarının aranması14

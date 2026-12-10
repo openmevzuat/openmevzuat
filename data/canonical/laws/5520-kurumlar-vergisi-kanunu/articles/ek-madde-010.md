@@ -5,7 +5,7 @@
 dönemidir. Kendilerine özel hesap dönemi tayin edilenlerin vergilendirme dönemi ise, özel
 hesap dönemidir.
 
-62 28/7/2024 tarihli ve 7524 sayılı Kanunun 45 inci maddesiyle; bu bölüm başlığı ile birlikte
+63 28/7/2024 tarihli ve 7524 sayılı Kanunun 45 inci maddesiyle; bu bölüm başlığı ile birlikte
 ek madde 9 eklenmiştir.
 (2) Ek 6 ncı maddenin dördüncü fıkrası kapsamında, asgari tamamlayıcı kurumlar
 vergisi oranının, küresel asgari tamamlayıcı kurumlar vergisi matrahına uygulanması suretiyle
@@ -32,7 +32,7 @@ müracaatı üzerine veya re’sen tarh yerini tayin etmeye, verginin beyan ve �
 tahsiline ilişkin usul ve esasları belirlemeye, bildirim ve belgelendirme yükümlülüğü
 getirmeye ve buna ilişkin usul ve esasları belirlemeye yetkilidir.
 
-BEŞİNCİ BÖLÜM63
+BEŞİNCİ BÖLÜM64
 Diğer Hükümler
 
 Birleşme, bölünme ve pay devirleri

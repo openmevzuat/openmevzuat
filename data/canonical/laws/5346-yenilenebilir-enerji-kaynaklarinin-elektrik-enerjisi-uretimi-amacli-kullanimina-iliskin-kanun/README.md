@@ -19,7 +19,7 @@
 - [MADDE 6/B](articles/madde-006-b.md)
 - [MADDE 6/C — Diğer uygulamalar](articles/madde-006-c.md)
 - [MADDE 7](articles/madde-007.md)
-- [MADDE 8 — Arazi ihtiyacına ve diğer izin süreçlerine ilişkin uygulamalar 13](articles/madde-008.md)
+- [MADDE 8 — Arazi ihtiyacına ve diğer izin süreçlerine ilişkin uygulamalar 11](articles/madde-008.md)
 - [MADDE 9](articles/madde-009.md)
 - [MADDE 10 — Yaptırımlar](articles/madde-010.md)
 - [MADDE 11](articles/madde-011.md)

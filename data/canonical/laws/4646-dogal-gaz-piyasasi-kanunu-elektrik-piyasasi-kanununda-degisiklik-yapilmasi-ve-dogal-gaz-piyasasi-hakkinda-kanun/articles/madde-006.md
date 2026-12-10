@@ -21,7 +21,7 @@ suret çıkartma, sertifika ve yıllık lisans bedellerini Kuruma ödemek zorund
 hazır bulundurmak, Kurul tarafından talep edildiğinde denetime açmak ve Kurumun
 faaliyetlerini yerine getirebilmesi için ihtiyaç duyacağı her türlü bilgi ve belgeyi zamanında
 Kurula vermek zorundadır.
-7) (Ek:21/12/2021-7346/18 md.) Tüketicilerin kişisel kusurları haricinde oluşan ve (…)4
+7) (Ek:21/12/2021-7346/18 md.) Tüketicilerin kişisel kusurları haricinde oluşan ve (…)3
 lisans ve sertifika sahiplerinin uygulamalarından kaynaklanan tüketici mağduriyetlerinin
 tazminine ilişkin usul ve esaslar Kurul tarafından belirlenir.
 b) Lisanslarda asgari olarak yer alacak hükümler:
@@ -38,7 +38,7 @@ formülleri uygulamaya dair yöntemler ve bunların denetlenmesine dair hüküml
 açısından; dağıtım lisansı sahibinin doğal gaz alımlarını en ekonomik kaynaktan yapmasını ve
 gerektiğinde yaptığı alımlarda en ekonomik alımı yaptığını kanıtlamasını sağlayacak hükümler.
 
-4 Anayasa Mahkemesinin 14/3/2024 tarihli ve E.:2022/21; K.:2024/79 sayılı Kararı ile bu bentte yer alan
+3 Anayasa Mahkemesinin 14/3/2024 tarihli ve E.:2022/21; K.:2024/79 sayılı Kararı ile bu bentte yer alan
 “…Kurul tarafından belirlenecek kapsamda,…” ibaresi iptal edilmiştir.
 5) Yönetmelik uyarınca, hizmet maliyetlerinin yansıtılmasına dair kurallar ile işletme
 kayıplarını asgariye indirecek önlemlerin uygulanmasına dair esasları içeren hükümler.

@@ -5,13 +5,15 @@
 olarak;
 a) Üretim faaliyetinde bulunan önlisans veya lisans sahibi özel hukuk tüzel kişilerinin
 önlisans veya lisansa konu faaliyetlerine ilişkin taşınmaz temini taleplerine yönelik işlemler,
+
+19 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Başbakana” ibaresi
+“Cumhurbaşkanına” şeklinde, “Başbakan” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
+20 2/5/2024 tarihli ve 7501 sayılı Kanunun 12 nci maddesiyle bu maddeye dördüncü fıkradan sonra
+gelmek üzere fıkra eklenmiş ve sonraki fıkra buna göre teselsül ettirilmiştir.
 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu ve ilgili mevzuat hükümlerine göre
 Kurum tarafından yürütülür. Taşınmaz temini talepleri Kurum tarafından değerlendirilir ve
 uygun görülmesi halinde Kurul tarafından karar alınır. Bu kapsamda alınan kararlar, kamu
 yararı kararı yerine de geçer ve herhangi bir makamın onayına tabi değildir.
-
-20 2/5/2024 tarihli ve 7501 sayılı Kanunun 12 nci maddesiyle bu maddeye dördüncü fıkradan sonra
-gelmek üzere fıkra eklenmiş ve sonraki fıkra buna göre teselsül ettirilmiştir.
 b) Kamulaştırma ve/veya devir yoluyla elde edilen taşınmazların mülkiyeti ve/veya
 üzerindeki sınırlı ayni haklar üretim tesislerinin mülkiyetine sahip olan ilgili kamu kurum
 veya kuruluşu adına, bunların bulunmaması halinde ise Hazine adına tescil edilir. Hazine

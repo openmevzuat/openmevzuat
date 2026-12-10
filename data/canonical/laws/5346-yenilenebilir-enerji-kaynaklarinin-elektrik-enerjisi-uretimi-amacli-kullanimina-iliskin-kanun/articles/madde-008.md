@@ -1,13 +1,6 @@
-# MADDE 8 — Arazi ihtiyacına ve diğer izin süreçlerine ilişkin uygulamalar 13
+# MADDE 8 — Arazi ihtiyacına ve diğer izin süreçlerine ilişkin uygulamalar 11
 
 (Değişik: 9/7/2008-5784/23 md.)
-
-11 25/11/2020 tarihli ve 7257 sayılı Kanunun 17 nci maddesiyle bu fıkrada yer alan “EİE” ibaresi
-“EİGM” şeklinde değiştirilmiştir.
-12 2/7/2018 tarihli ve 700 sayılı KHK’nin 164 üncü maddesiyle bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
-13 19/7/2025 tarihli ve 7554 sayılı Kanunun 15 inci maddesiyle bu madde başlığı “Arazi ihtiyacına
-ilişkin uygulamalar” iken metne işlendiği şekilde değiştirilmiştir.
 Orman vasıflı olan veya Hazinenin özel mülkiyetinde ya da Devletin hüküm ve
 tasarrufu altında bulunan taşınmazlardan bu Kanun kapsamındaki yenilenebilir enerji
 kaynaklarından elektrik enerjisi üretimi yapılmak amacıyla tesis, ulaşım yolları ve şebekeye
@@ -26,7 +19,7 @@ yenilenebilir enerji kaynaklarına dayalı üretim tesislerinden, ulaşım yolla
 lisanslarında belirtilen sisteme bağlantı noktasına kadarki TEİAŞ ve dağıtım şirketlerine
 devredilecek olanlar da dâhil enerji nakil hatlarından lisans tarihinden itibaren on yıl boyunca
 izin, kira, irtifak hakkı ve kullanma izni bedellerine yüzde seksenbeş indirim uygulanır.
-Orman Köylüleri Kalkındırma Geliri, Ağaçlandırma ve Erozyon Kontrolü Geliri alınmaz.1415
+Orman Köylüleri Kalkındırma Geliri, Ağaçlandırma ve Erozyon Kontrolü Geliri alınmaz.1213
 Bu Kanun kapsamındaki hidroelektrik üretim tesislerinin rezervuar alanında bulunan
 Hazinenin özel mülkiyetindeki ve Devletin hüküm ve tasarrufu altındaki taşınmaz mallar için
 Maliye Bakanlığı tarafından bedelsiz olarak kullanma izni verilir.
@@ -39,17 +32,19 @@ tesislerinin kurulmasına izin verilir.
 enerjisine dayalı elektrik üretim tesislerinin kurulabilmesine ilişkin izin süreci aşağıdaki
 esaslar dahilinde yürütülür:
 a) Ön lisans belgesine istinaden, süre uzatımları dahil olmak üzere, ön lisans süresi
+
+11 19/7/2025 tarihli ve 7554 sayılı Kanunun 15 inci maddesiyle bu madde başlığı “Arazi ihtiyacına
+ilişkin uygulamalar” iken metne işlendiği şekilde değiştirilmiştir.
+12 25/11/2020 tarihli ve 7257 sayılı Kanunun 18 inci maddesiyle bu fıkrada yer alan “31/12/2015”
+ibaresi “31/12/2025” şeklinde, “yatırım ve işletme dönemlerinin ilk on yılında” ibaresi ise “lisans
+tarihinden itibaren on yıl boyunca” şeklinde değiştirilmiştir.
+13 19/7/2025 tarihli ve 7554 sayılı Kanunun 15 inci maddesiyle bu fıkrada yer alan “31/12/2025” ibaresi
+“31/12/2030” şeklinde değiştirilmiştir.
 kadar izin verilebilir. Üretim lisansı aşamasına geçilememesi halinde bu izin ön lisans süresi
 sonunda resen sona erer. Üretim lisansı aşamasına geçildiğinin EPDK tarafından ilgili idareye
 bildirilmesi durumunda, ön lisansa dayalı izin, üretim lisansı süresi sonuna kadar uzatılır.
 b) Proje ve etüt aşamasındaki ölçüm ve sondaj faaliyetleri için, ilgili projenin ön lisans
 veya üretim lisansı almış olması şartı aranmaksızın izin verilebilir. Ancak, (a) bendi
-
-14 25/11/2020 tarihli ve 7257 sayılı Kanunun 18 inci maddesiyle bu fıkrada yer alan “31/12/2015”
-ibaresi “31/12/2025” şeklinde, “yatırım ve işletme dönemlerinin ilk on yılında” ibaresi ise “lisans
-tarihinden itibaren on yıl boyunca” şeklinde değiştirilmiştir.
-15 19/7/2025 tarihli ve 7554 sayılı Kanunun 15 inci maddesiyle bu fıkrada yer alan “31/12/2025” ibaresi
-“31/12/2030” şeklinde değiştirilmiştir.
 kapsamında izin verilen bir saha içerisinde, izne konu projeye yönelik yapılan ölçüm ve
 sondaj faaliyetleri için ayrıca izin aranmaz.
 c) İzin başvuruları, başvuru tarihinden itibaren azami altmış gün içinde sonuçlandırılır.

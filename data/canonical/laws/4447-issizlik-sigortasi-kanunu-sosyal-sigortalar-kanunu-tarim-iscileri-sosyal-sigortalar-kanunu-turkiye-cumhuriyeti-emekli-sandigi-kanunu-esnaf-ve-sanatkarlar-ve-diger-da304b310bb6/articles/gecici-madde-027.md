@@ -1,13 +1,6 @@
 # GEÇİCİ MADDE 27
 
 (Ek:11/11/2020-7256/12 md.)
-
-47 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3246 sayılı Cumhurbaşkanı Kararı
-ile bu fıkrada yer alan üç aylık sürenin altı aya ve 31/12/2020 tarihinin 30/6/2021 tarihine kadar
-uzatılmasına karar verilmiştir.
-48 11/11/2020 tarihli ve 7256 sayılı Kanunun 11 inci maddesiyle bu fıkraya “altı aya kadar uzatmaya”
-ibaresinden sonra gelmek üzere “ve 31/12/2020 tarihini 30/6/2021 tarihine kadar uzatmaya” ibaresi
-eklenmiştir.
 1/10/2020 tarihi itibarıyla Sosyal Güvenlik Kurumuna bildirilen aylık prim ve hizmet
 belgelerinde veya muhtasar ve prim hizmet beyannamelerinde kayıtlı olanlar, sosyal güvenlik
 kuruluşlarından emeklilik veya yaşlılık aylığı almakta olanlar ile yabancılar hariç; 4857 sayılı
@@ -20,7 +13,7 @@ erenler ile hizmetleri Sosyal Güvenlik Kurumuna bildirilmeksizin bu maddenin y�
 girdiği tarih itibarıyla istihdam edilmeye devam edilmekte olanların, iş veya hizmet
 sözleşmelerinin sona erdiği ya da hâlihazırda çalışmakta oldukları en son özel sektör işverenine
 bu maddenin yürürlüğe girdiği tarihi takip eden 30 gün içerisinde başvuruda bulunmaları ve
-işveren tarafından; 49
+işveren tarafından; 50
 a) Fiilen çalıştırılmaları hâlinde, prim ödeme gün sayılarının 44,15 Türk lirası ile
 çarpımı sonucu bulunacak tutar 4857 sayılı Kanunun geçici 10 uncu maddesinde yer alan fesih
 yapılamayacak süreyi geçmemek üzere her ay bu işverenlerin Sosyal Güvenlik Kurumuna
@@ -39,6 +32,13 @@ olmak üzere fiilin işlendiği tarihteki 4857 sayılı Kanunun 39 uncu maddesin
 aylık brüt asgari ücret tutarında çalışma ve iş kurumu il müdürlüklerince idari para cezası
 uygulanır ve ödenen nakdi ücret desteği ödeme tarihinden itibaren işleyecek kanuni faizi ile
 birlikte işverenden tahsil edilir.
+
+49 11/11/2020 tarihli ve 7256 sayılı Kanunun 11 inci maddesiyle bu fıkraya “altı aya kadar uzatmaya”
+ibaresinden sonra gelmek üzere “ve 31/12/2020 tarihini 30/6/2021 tarihine kadar uzatmaya” ibaresi
+eklenmiştir.
+50 13/1/2021 tarihli ve 31363 sayılı Resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı
+ile bu fıkranın (a), (b) ve (c) bentlerinde belirtilen destek tutarlarının, 2021 yılı Ocak döneminden
+itibaren geçerli olmak üzere asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
 c) Başvurusunun kabul edilmediğini Kuruma bildirenler için hanesinde sosyal
 güvenlik kuruluşlarından gelir ya da aylık alan, kısa çalışma ödeneğinden ya da işsizlik
 ödeneğinden faydalanan veya 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (a)
@@ -46,10 +46,6 @@ bendi, (b) bendi ve (c) bendi kapsamında sigortalı olan veya 506 sayılı Kanu
 maddesi kapsamındaki sandıklara tabi olarak çalışan ile düzenli sosyal yardım alan
 bulunmamak şartlarını sağlayanlara 29/5/1986 tarihli ve 3294 sayılı Sosyal Yardımlaşma ve
 Dayanışmayı Teşvik Kanunu kapsamında yapılacak değerlendirme göz önüne alınarak 4857
-
-49 13/1/2021 tarihli ve 31363 sayılı Resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı
-ile bu fıkranın (a), (b) ve (c) bentlerinde belirtilen destek tutarlarının, 2021 yılı Ocak döneminden
-itibaren geçerli olmak üzere asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
 sayılı Kanunun geçici 10 uncu maddesinde yer alan fesih yapılamayacak süreyi geçmemek
 üzere Fondan hane başına günlük 34,34 Türk lirası destek verilir.
 Bu madde uyarınca destekten yararlananlar, geçici 28 inci maddede düzenlenen

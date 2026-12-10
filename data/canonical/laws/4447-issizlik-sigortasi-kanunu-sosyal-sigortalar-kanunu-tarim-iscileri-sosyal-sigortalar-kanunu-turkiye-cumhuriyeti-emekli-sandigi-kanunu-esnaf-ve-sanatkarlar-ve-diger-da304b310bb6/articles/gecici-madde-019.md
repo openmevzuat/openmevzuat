@@ -1,21 +1,21 @@
 # GEÇİCİ MADDE 19
 
-(Ek: 21/3/2018-7103/42 md.)3435
+(Ek: 21/3/2018-7103/42 md.)3536
 Kuruma kayıtlı işsizler arasından 1/1/2018 ila 31/12/2020 tarihleri arasında özel sektör
 işverenlerince 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (a) bendi
+
+35 Bu madde kapsamında bilişim sektöründe prim desteğinden yararlanacak işyerlerinin belirlenmesi
+ile ilgili olarak 20/6/2018 tarihli ve 30454 (Mükerrer) sayılı Resmi Gazete’de yayımlanan 9/4/2018
+tarihli ve 2018/11969 sayılı Bakanlar Kurulu Kararı Eki Karara bakınız.
+36 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3248 sayılı Cumhurbaşkanı Kararı
+ile bu maddenin birinci ve onuncu fıkralarında yer alan 31/12/2020 tarihlerinin 31/12/2022 tarihine
+ve ikinci fıkrada yer alan 2020 yılının 2022 yılına kadar uzatılmasına karar verilmiştir.
 kapsamında işe alınanların; işe girdikleri aydan önceki üç aylık sürede toplam on günden
 fazla 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (a) ve (c) bentleri kapsamında
 Sosyal Güvenlik Kurumuna bildirilmemiş olmaları ve isteğe bağlı sigortalılık hariç 5510
 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendi kapsamında sigortalı
 olmamaları, işe alındıkları yıldan bir önceki takvim yılında işe alındıkları işyerinden bildirilen
 aylık prim ve hizmet belgelerindeki veya muhtasar ve prim hizmet beyannamelerindeki
-
-34 Bu madde kapsamında bilişim sektöründe prim desteğinden yararlanacak işyerlerinin belirlenmesi
-ile ilgili olarak 20/6/2018 tarihli ve 30454 (Mükerrer) sayılı Resmi Gazete’de yayımlanan 9/4/2018
-tarihli ve 2018/11969 sayılı Bakanlar Kurulu Kararı Eki Karara bakınız.
-35 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3248 sayılı Cumhurbaşkanı Kararı
-ile bu maddenin birinci ve onuncu fıkralarında yer alan 31/12/2020 tarihlerinin 31/12/2022 tarihine
-ve ikinci fıkrada yer alan 2020 yılının 2022 yılına kadar uzatılmasına karar verilmiştir.
 sigortalı sayısının ortalamasına ilave olmaları kaydıyla, işyerinin imalat veya bilişim
 sektöründe faaliyet göstermesi halinde ilgili döneme ait günlük brüt asgarî ücretin sigortalının
 prim ödeme gün sayısıyla çarpımı sonucu bulunacak tutarı geçmemek üzere, sigortalının 5510
@@ -32,7 +32,7 @@ itibarıyla 18 yaşından büyük kadın, 18 yaşından büyük 25 yaşından k�
 ile Kuruma engelli olarak kayıtlı sigortalılar için 18 ay olarak uygulanır.
 Birinci fıkrada belirtilen bilişim sektöründe destekten yararlanacak işyerlerini, NACE
 Rev.2 Ekonomik Faaliyet Sınıflamasında belirtilen işkolları arasından belirlemeye Cumhurbaşkanı
-yetkilidir.36
+yetkilidir.37
 İşyeri ile ilgili aylık prim ve hizmet belgelerinin veya muhtasar ve prim hizmet
 beyannamelerinin yasal süresi içerisinde verilmemesi, primlerin yasal süresinde ödenmemesi ve
 Sosyal Güvenlik Kurumuna prim, idari para cezası ve bunlara ilişkin gecikme cezası ve gecikme
@@ -50,15 +50,15 @@ gecikme zammıyla birlikte geri alınır.
 Mahkeme kararıyla veya yapılan kontrol ve denetimlerde çalıştırdığı kişileri sigortalı
 olarak bildirmediği veya bildirilen sigortalıyı fiilen çalıştırmadığı tespit edilen işyerleri
 hakkında, 5510 sayılı Kanunun ek 14 üncü maddesi uyarınca işlem yapılır.
+
+37 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 Bu maddede belirtilen şartların sağlanması kaydıyla ikinci fıkrada belirtilen
 yararlanma süresini aşmamak üzere, destekten yararlanılmış olan sigortalının destek süresini
 tamamlamadan işten ayrılıp yeniden işe başlaması halinde, söz konusu sigortalıdan dolayı
 yeniden işe başladığı tarihteki durumu dikkate alınarak ikinci fıkrada belirtilen sürelerden
 kalan süre kadar bu destekten yararlanmaya devam edilir.
 Bu madde kapsamında Fon tarafından işverene sağlanan, sigortalı hissesine karşılık
-
-36 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 gelen destek tutarının sigortalıya ödenmesi işverenden talep edilemez.
 Bu madde hükümleri; 5335 sayılı Kanunun 30 uncu maddesinin ikinci fıkrası
 kapsamına giren kurum ve kuruluşlara ait işyerleri ile 2886 sayılı Kanuna, 4734 sayılı Kanuna

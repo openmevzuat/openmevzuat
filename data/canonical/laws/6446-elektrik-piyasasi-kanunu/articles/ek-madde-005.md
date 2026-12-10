@@ -49,8 +49,6 @@ dikkate alınarak istasyon kurma zorunluluğu da dâhil olmak üzere ticari ve t
 zorunluluklar dâhil özel şartlar belirleyebilir. Bu fıkra hükmü dairesinde ilgililerden tahsil
 edilen lisans işlemleri ile ilgili tüm bedeller Kuruma gelir kaydedilir.21
 
-21 4/4/2023 tarihli ve 7451 sayılı Kanunun 20 nci maddesiyle bu bende “bedeli,” ibaresinden sonra
-gelmek üzere “sona erdirilmesi, iptali,” ibaresi eklenmiştir.
 b) Şarj istasyonu kurma zorunluluğu getirilen hallerde, şarj ağı işletmecisi lisans sahibi
 özel hukuk tüzel kişilerinin lisanslarına konu şarj hizmeti faaliyetlerine ilişkin taşınmaz temini
 işlemlerini 19 uncu maddenin birinci, üçüncü ve beşinci fıkraları kapsamında yürütür.
@@ -85,10 +83,10 @@ kuruluşları personeli eliyle denetime tabi tutar.
 kişilikte yüzde on veya daha fazla paya sahip ortaklar ile lisans iptal tarihinden önceki bir yıl
 içerisinde görevden ayrılmış olanlar dâhil, yönetim kurulu başkan ve üyeleri, lisans iptalini
 takip eden üç yıl süreyle şarj ağı işletmeci lisansı alamaz, lisans başvurusunda bulunamaz,
+
+21 4/4/2023 tarihli ve 7451 sayılı Kanunun 20 nci maddesiyle bu bende “bedeli,” ibaresinden sonra
+gelmek üzere “sona erdirilmesi, iptali,” ibaresi eklenmiştir.
 lisans başvurusu yapan tüzel kişiliklerde doğrudan veya dolaylı pay sahibi olamaz, yönetim
 kurullarında görev alamaz.22
 (7) Bu maddenin uygulanmasına ilişkin usul ve esaslar, Bakanlık ile Sanayi ve
 Teknoloji Bakanlığının görüşü alınarak Kurum tarafından çıkarılan yönetmelikle düzenlenir.
-
-22 4/4/2023 tarihli ve 32159 sayılı Resmî Gazete’de yayımlanan değişiklikle bu fıkradan sonra gelmek
-üzere altıncı fıkra eklenmiş ve diğer fıkra buna göre teselsül ettirilmiştir.

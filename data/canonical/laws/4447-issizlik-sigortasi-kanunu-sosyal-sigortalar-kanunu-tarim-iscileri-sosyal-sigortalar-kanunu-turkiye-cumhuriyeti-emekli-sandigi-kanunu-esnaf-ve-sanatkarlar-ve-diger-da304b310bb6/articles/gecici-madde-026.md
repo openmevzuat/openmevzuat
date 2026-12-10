@@ -4,14 +4,17 @@
 Geçici 23 üncü madde kapsamında, 1/7/2020 tarihinden önce kısa çalışma başvurusunda
 bulunmuş olan özel sektör işyerlerinde kısa çalışma ödeneğinden yararlanan sigortalıların;
 işyerindeki kısa çalışmanın sona ermesi ve aynı işyerinde haftalık normal çalışma sürelerine
+
+46 13/1/2021 tarihli ve 31363 sayılı Resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı
+ile bu fıkrada belirtilen destek tutarlarının, 2021 yılı Ocak döneminden itibaren geçerli olmak üzere
+asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
+47 15/4/2021 tarihli ve 7316 sayılı Kanunun 6 ncı maddesiyle, bu fıkrada yer alan “Birinci fıkra”
+ibaresi “Bu madde” şeklinde değiştirilmiştir.
 dönmeleri durumunda, 31/12/2020 tarihini geçmemek üzere kısa çalışmanın sona erdiği tarihi
 takip eden aydan itibaren üç ay süreyle, 5510 sayılı Kanunun 82 nci maddesi uyarınca belirlenen
 prime esas kazanç alt sınırı üzerinden hesaplanan sigortalı ve işveren hissesi primlerinin tamamı
 tutarında, her ay bu işverenlerin Sosyal Güvenlik Kurumuna ödeyecekleri tüm primlerden mahsup
-
-46 15/4/2021 tarihli ve 7316 sayılı Kanunun 6 ncı maddesiyle, bu fıkrada yer alan “Birinci fıkra”
-ibaresi “Bu madde” şeklinde değiştirilmiştir.
-edilmek suretiyle işverene prim desteği sağlanır ve destek tutarı Fondan karşılanır.47
+edilmek suretiyle işverene prim desteği sağlanır ve destek tutarı Fondan karşılanır.48
 Geçici 24 üncü madde kapsamında, 1/7/2020 tarihinden önce başvuruda bulunarak
 nakdi ücret desteğinden yararlandırılan sigortalının haftalık normal çalışma süresine dönmesi
 durumunda, işveren söz konusu sigortalı için birinci fıkra kapsamındaki destekten ilgili
@@ -42,5 +45,9 @@ Fondan bu madde kapsamında karşılanan tutarlar, gelir ve kurumlar vergisi
 uygulamalarında gelir, gider veya maliyet unsuru olarak dikkate alınmaz.
 Cumhurbaşkanı, birinci fıkrada yer alan üç aylık süreyi sektörel olarak ayrı ayrı veya bir
 bütün olarak altı aya kadar uzatmaya ve 31/12/2020 tarihini 30/6/2021 tarihine kadar uzatmaya
-yetkilidir.48
+
+48 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3246 sayılı Cumhurbaşkanı Kararı
+ile bu fıkrada yer alan üç aylık sürenin altı aya ve 31/12/2020 tarihinin 30/6/2021 tarihine kadar
+uzatılmasına karar verilmiştir.
+yetkilidir.49
 Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlık tarafından belirlenir.

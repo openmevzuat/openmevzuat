@@ -23,7 +23,7 @@ faaliyeti kapsamındaki tesisler
 II Sayılı Cetvel
 (29/12/2010 tarihli ve 6094 sayılı Kanunun hükmüdür.)
 Yerli Katkı
-Fiyatları17
+Fiyatları15
 Tesis Tipi Yurt İçinde Gerçekleşen İmalat
 (ABD Doları
 cent/kWh)
@@ -37,23 +37,21 @@ B- Rüzgar enerjisine dayalı 3- Türbin kulesi 0,6
 aksamın tamamı (Kanat grubu ile jeneratör ve
 güç elektroniği için yapılan ödemeler hariç.)
 1- PV panel entegrasyonu ve güneş yapısal 0,8
-mekaniği imalatı
-2- PV modülleri 1,3
-C- Fotovoltaik güneş enerjisine
+C- Fotovoltaik güneş enerjisine mekaniği imalatı
+dayalı üretim tesisi 2- PV modülleri 1,3
 3- PV modülünü oluşturan hücreler 3,5
-dayalı üretim tesisi
+
+15 25/11/2020 tarihli ve 7257 sayılı Kanunun 23 üncü maddesiyle bu cetvelin “Yerli Katkı İlavesi
+(ABD Doları cent/kWh)” başlığında yer alan “İlavesi” ibaresi “Fiyatları” şeklinde değiştirilmiştir.
 4- İnvertör 0,6
 5- PV modülü üzerine güneş ışınını 0,5
 odaklayan malzeme
-D- Yoğunlaştırılmış güneş 1- Radyasyon toplama tüpü 2,4
-
-17 25/11/2020 tarihli ve 7257 sayılı Kanunun 23 üncü maddesiyle bu cetvelin “Yerli Katkı İlavesi
-(ABD Doları cent/kWh)” başlığında yer alan “İlavesi” ibaresi “Fiyatları” şeklinde değiştirilmiştir.
-enerjisine dayalı üretim tesisi 2- Yansıtıcı yüzey levhası 0,6
+1- Radyasyon toplama tüpü 2,4
+2- Yansıtıcı yüzey levhası 0,6
 3- Güneş takip sistemi 0,6
 4- Isı enerjisi depolama sisteminin mekanik 1,3
-aksamı
-5- Kulede güneş ışınını toplayarak buhar 2,4
+D- Yoğunlaştırılmış güneş aksamı
+enerjisine dayalı üretim tesisi 5- Kulede güneş ışınını toplayarak buhar 2,4
 üretim sisteminin mekanik aksamı
 6- Stirling motoru 1,3
 7- Panel entegrasyonu ve güneş paneli 0,6

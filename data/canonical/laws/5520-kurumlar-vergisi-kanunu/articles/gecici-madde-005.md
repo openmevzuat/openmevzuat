@@ -1,6 +1,6 @@
 # GEÇİCİ MADDE 5
 
-(Ek: 16/6/2009-5904/7 md.)67
+(Ek: 16/6/2009-5904/7 md.)68
 (1) Küçük ve Orta Büyüklükteki İşletmelerin bu madde kapsamında 31/12/2009
 tarihine kadar yapılan birleşmelerinde;
 a) Birleşilen kurum tarafından münfesih kurumun birleşme tarihindeki sabit
@@ -10,13 +10,13 @@ bilançosuna kaydedilmesi,
 b) Birleşmeden doğan kazançların tamamının birleşme tarihi itibarıyla birleşilen
 şirketin sermayesine eklenmesi,
 
-64 25/12/2015 tarihli ve 6655 sayılı Kanunun 7 nci maddesiyle bu maddenin birinci fıkrasında yer alan
+65 25/12/2015 tarihli ve 6655 sayılı Kanunun 7 nci maddesiyle bu maddenin birinci fıkrasında yer alan
 “31/12/2015” ibaresi “31/12/2020” şeklinde değiştirilmiştir.
-65 11/11/2020 tarihli ve 7256 sayılı Kanunun 36 ncı maddesiyle bu fıkrada yer alan “31/12/2020”
+66 11/11/2020 tarihli ve 7256 sayılı Kanunun 36 ncı maddesiyle bu fıkrada yer alan “31/12/2020”
 ibaresi “31/12/2025” şeklinde değiştirilmiştir.
-66 4/12/2025 tarihli ve 7566 sayılı Kanunun 29 uncu maddesiyle bu fıkrada yer alan “31/12/2025”
+67 4/12/2025 tarihli ve 7566 sayılı Kanunun 29 uncu maddesiyle bu fıkrada yer alan “31/12/2025”
 ibaresi “31/12/2035” şeklinde değiştirilmiştir.
-67 Bu madde kapsamında yapılacak birleşmelerde uygulanacak indirimli kurumlar vergisi oranı ile
+68 Bu madde kapsamında yapılacak birleşmelerde uygulanacak indirimli kurumlar vergisi oranı ile
 ilgili olarak; 5/9/2009 tarihli ve 27340 sayılı Resmi Gazete’de yayımlanan 13/8/2009 tarihli ve
 2009/15386 sayılı Bakanlar Kurulu Kararı Eki Karara bakınız.
 c) Birleşilen kurumun, münfesih kurumun tahakkuk etmiş ve edecek vergi borçlarını

@@ -22,15 +22,15 @@ temsil edilir.8
 TEİAŞ tarafından bu Kanun kapsamında işletilen piyasalar dışındaki organize toptan elektrik
 piyasalarının işletim faaliyetini yürütür. EPİAŞ, TEİAŞ tarafından piyasa işletim lisansı
 kapsamında işletilen organize toptan elektrik piyasalarının mali uzlaştırma işlemleri ile
+
+8 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 birlikte gerekli diğer mali işlemleri de yürütür. Kurum ve Sermaye Piyasası Kurulunun
 görüşleri doğrultusunda EPİAŞ, Sermaye Piyasası Kanununun 65 inci maddesi kapsamındaki
 anlaşmaların tarafı olabilir.
 (6) EPİAŞ tarafından lisansı kapsamında işletilmekte olan veya piyasa faaliyetlerine
 ilişkin mali uzlaştırma ile mali işlemleri yürütülmekte olan organize toptan elektrik
 piyasalarında faaliyet gösteren tüzel kişiler, ilgili yönetmelik hükümlerine göre mali
-
-8 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 uzlaştırma işlemlerinin yürütülebilmesi için gerekli verileri TEİAŞ’a ve EPİAŞ’a vermekle
 yükümlüdür. Sağlanan verilerin gizli tutulması ve kamuoyu ile paylaşılmasıyla ilgili usul ve
 esaslar Kurum tarafından çıkarılan yönetmelikle düzenlenir.

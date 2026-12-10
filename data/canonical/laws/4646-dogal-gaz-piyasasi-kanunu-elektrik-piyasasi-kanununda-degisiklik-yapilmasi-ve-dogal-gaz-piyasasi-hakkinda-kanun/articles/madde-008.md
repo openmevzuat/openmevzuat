@@ -44,4 +44,4 @@ bağlamaya mecburdur.
 BİRİNCİ BÖLÜM
 Yaptırımlar ve Yaptırımların Uygulanmasındaki Usul, Ön Araştırma,
 Soruşturma ve Dava Hakkı ile Tarifeler
-Yaptırımlar ve yaptırımların uygulanmasındaki usul5
+Yaptırımlar ve yaptırımların uygulanmasındaki usul4

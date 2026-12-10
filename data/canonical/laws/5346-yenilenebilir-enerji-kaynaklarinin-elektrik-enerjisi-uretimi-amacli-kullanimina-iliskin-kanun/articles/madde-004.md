@@ -19,12 +19,17 @@ dağıtım şirketi tarafından bağlantı ve sistem kullanımı hakkında gör�
 tahsisi yapılması, yapılacak yarışma, yenilenebilir enerji kaynak alanı tahsisi, teminat alınması,
 yükümlülüklerin yerine getirilmemesi hâlinde teminatın irat kaydedilmesi, yerli malı kullanım
 şartlı aksamın özellikleri ile uygulamaya ilişkin usul ve esaslar Bakanlık tarafından çıkarılan
-yönetmelikle düzenlenir. (Değişik ikinci ve üçüncü cümle:2/5/2024-7501/7 md.) Yarışmaya
-ilişkin usul ve esaslar ilgili yarışma şartnamesinde Bakanlık tarafından belirlenir. Yarışma
-sonucunda oluşan fiyat ve/veya bedel, yarışma şartnamesinde belirlenecek süre boyunca YEK
-Destekleme Mekanizması kapsamında değerlendirilir. Bu madde kapsamında kurulacak üretim
-tesisleri için ön lisans ve lisans verme koşulları, iptali ve tadili ile ilgili hususlar EPDK
-tarafından çıkarılan yönetmelikle düzenlenir.7
+yönetmelikle düzenlenir. (Değişik cümle:3/12/2026-7599/7 md.) Yenilenebilir enerji kaynak
+alanları ve bağlantı kapasitelerinin tahsisi yarışma ile yapılır. (Ek cümle:3/12/2026-7599/7
+md.) Yarışmaya dair kapsam, teknik ve idari şartlar, diğer bilgiler ile yarışmada kapalı teklif,
+açık eksiltme veya açık artırma yöntemlerinden hangisinin ya da hangilerinin uygulanacağı
+yenilenebilir enerji kaynak alanlarının teknik ve idari özellikleri ile bağlantı kapasitesi de
+dikkate alınarak yarışma şartnamesinde belirtilir. (Değişik cümle:2/5/2024-7501/7 md.)
+Yarışmaya ilişkin usul ve esaslar ilgili yarışma şartnamesinde Bakanlık tarafından belirlenir.
+Yarışma sonucunda oluşan fiyat ve/veya bedel, yarışma şartnamesinde belirlenecek süre
+boyunca YEK Destekleme Mekanizması kapsamında değerlendirilir. Bu madde kapsamında
+kurulacak üretim tesisleri için ön lisans ve lisans verme koşulları, iptali ve tadili ile ilgili
+hususlar EPDK tarafından çıkarılan yönetmelikle düzenlenir.
 Özel mülkiyete konu taşınmazların yenilenebilir enerji kaynak alanı olarak belirlenmesi
 hâlinde, söz konusu alanlar üzerinde 2942 sayılı Kanunun 27 nci maddesi uyarınca acele
 kamulaştırma yapılabilir. 9/1/2002 tarihli ve 4737 sayılı Endüstri Bölgeleri Kanunu kapsamında
@@ -32,7 +37,3 @@ belirlenen bölgelerin aynı zamanda bu Kanuna göre yenilenebilir enerji kaynak
 belirlenmesi hâlinde, bu alanların tahsis edileceği tüzel kişilerin belirlenmesi dışındaki diğer
 gerekli işlemler 4737 sayılı Kanuna göre yürütülür. Ancak bu alanları kullanacak tüzel kişiler,
 bu madde hükümleri kapsamında Bakanlık tarafından belirlenir.
-
-7 Anayasa Mahkemesinin 26/11/2025 tarihli ve E.:2024/133; K.:2025/233 sayılı Kararı ile bu fıkranın
-ikinci cümlesi iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra
-(10/12/2026) yürürlüğe gireceği hüküm altına alınmıştır.

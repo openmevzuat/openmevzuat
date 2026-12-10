@@ -85,9 +85,9 @@ net defter değeri 50 milyon avro karşılığı Türk lirasını aşmayan çok 
 için yetersiz vergilendirilen ödemeler esası kapsamında küresel asgari tamamlayıcı kurumlar
 vergisi beş hesap dönemi boyunca sıfır olarak kabul edilir.
 
-ÜÇÜNCÜ BÖLÜM61
+ÜÇÜNCÜ BÖLÜM62
 
-61 28/7/2024 tarihli ve 7524 sayılı Kanunun 43 üncü maddesiyle; bu bölüm başlığı ile birlikte
+62 28/7/2024 tarihli ve 7524 sayılı Kanunun 43 üncü maddesiyle; bu bölüm başlığı ile birlikte
 ek madde 7 eklenmiştir.
 Küresel Asgari Tamamlayıcı Kurumlar Vergisinin Mükellefi, Vergilendirme
 Dönemi,
