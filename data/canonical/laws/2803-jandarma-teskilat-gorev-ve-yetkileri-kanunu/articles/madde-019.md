@@ -8,8 +8,16 @@ bütçesinden karşılar. Ancak Jandarma Genel Komutanlığı, Savunma Sanayi De
 Fonundan Türk Silahlı Kuvvetlerinin tabi olduğu usul ve esaslar dahilinde yararlanır.
 Jandarma Genel Komutanlığının ihtiyaçları, İçişleri Bakanlığı tarafından Savunma Sanayii
 Müsteşarlığına doğrudan teklif edilir. Bu ihtiyaçlar İçişleri Bakanlığının güvenlik önceliklerine
-göre değerlendirilir.17
+göre değerlendirilir.18
 Seferberlik ve savaş hallerinde Kuvvet Komutanlıkları emrine girecek veya İçişleri
+
+16 Bu maddenin başlığı “Açığa alınma ve görevden uzaklaştırma” iken 27/3/2015 tarihli ve 6638 sayılı Kanunun
+51 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
+17 Bu maddenin başlığı “İşten el çektirme ve görevden uzaklaştırma” iken 27/3/2015 tarihli ve 6638 sayılı
+Kanunun 52 nci maddesiyle metne işlendiği şekilde değiştirilmiştir.
+18 20/11/2017 tarihli ve 696 sayılı KHK’nin 49 uncu maddesiyle, bu maddenin birinci fıkrasında yer alan “Milli
+Savunma Bakanlığına” ibaresi “Savunma Sanayii Müsteşarlığına” şeklinde değiştirilmiş, daha sonra bu hüküm
+1/2/2018 tarihli ve 7079 sayılı Kanunun 44 üncü maddesiyle aynen kabul edilerek kanunlaşmıştır.
 Bakanı ya da valilerce askeri görev verilen jandarma birliklerinin her türlü ihtiyacı (sefer
 stokları dahil) emrine gireceği Kuvvet Komutanlıklarının standartlarına uygun olarak Milli
 Savunma Bakanlığınca sağlanır.
@@ -18,14 +26,6 @@ Jandarma Genel Komutanlığının ihtiyaç fazlası ve standart dışı malzemel
 bedelsiz devir işlemleri 12/4/2001 tarihli ve 4645 sayılı Emniyet Genel Müdürlüğüne Ait
 Araç, Gereç, Mal ve Malzemenin Satış, Hibe, Hek ve Hurda Durum ve İşlemleri ile Hizmet
 Satışına Dair Kanun hükümlerine göre yürütülür. Ayrıca, Jandarma Genel Komutanlığı,
-
-15 Bu maddenin başlığı “Açığa alınma ve görevden uzaklaştırma” iken 27/3/2015 tarihli ve 6638 sayılı Kanunun
-51 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
-16 Bu maddenin başlığı “İşten el çektirme ve görevden uzaklaştırma” iken 27/3/2015 tarihli ve 6638 sayılı
-Kanunun 52 nci maddesiyle metne işlendiği şekilde değiştirilmiştir.
-17 20/11/2017 tarihli ve 696 sayılı KHK’nin 49 uncu maddesiyle, bu maddenin birinci fıkrasında yer alan “Milli
-Savunma Bakanlığına” ibaresi “Savunma Sanayii Müsteşarlığına” şeklinde değiştirilmiş, daha sonra bu hüküm
-1/2/2018 tarihli ve 7079 sayılı Kanunun 44 üncü maddesiyle aynen kabul edilerek kanunlaşmıştır.
 30/5/1985 tarihli ve 3212 sayılı Silahlı Kuvvetler İhtiyaç Fazlası Mal ve Hizmetlerinin Satış,
 Hibe, Devir ve Elden Çıkarılması; Diğer Devletler Adına Yurt Dışı ve Yurt İçi Alımların
 Yapılması ve Eğitim Görecek Yabancı Personel Hakkında Kanun kapsamında Türk Silahlı

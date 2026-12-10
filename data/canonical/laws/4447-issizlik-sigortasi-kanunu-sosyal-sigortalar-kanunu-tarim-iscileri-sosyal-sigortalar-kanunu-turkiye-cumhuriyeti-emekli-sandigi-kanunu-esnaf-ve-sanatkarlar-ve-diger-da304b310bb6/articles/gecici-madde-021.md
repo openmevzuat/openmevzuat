@@ -1,17 +1,17 @@
 # GEÇİCİ MADDE 21
 
-(Ek: 21/3/2018-7103/44 md.)38
+(Ek: 21/3/2018-7103/44 md.)39
 Bu Kanunun geçici 19 uncu ve geçici 20 nci maddeleri kapsamında işe alınanların
 ücretlerinin, ilgili yılda uygulanan asgarî ücretin aylık brüt tutarının prim ödeme gün sayısına
+
+39 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3248 sayılı Cumhurbaşkanı Kararı
+ile bu maddenin üçüncü fıkrasında yer alan 2020 yılının 2022 yılına kadar ve yedinci fıkrasında yer
+alan 31/12/2020 tarihinin 31/12/2022 tarihine kadar uzatılmasına karar verilmiştir.
 isabet eden tutarı üzerinden hesaplanan gelir vergisinin asgarî geçim indirimi uygulandıktan sonra
 kalan kısmı, verilecek muhtasar beyanname üzerinden tahakkuk eden vergiden terkin edilir.
 Bu madde kapsamında yapılan ücret ödemelerine ilişkin düzenlenen kâğıtlara ait
 damga vergisinin aylık brüt asgarî ücretin prim ödeme gün sayısına isabet eden kısmı beyan
 edilmez ve ödenmez.
-
-38 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3248 sayılı Cumhurbaşkanı Kararı
-ile bu maddenin üçüncü fıkrasında yer alan 2020 yılının 2022 yılına kadar ve yedinci fıkrasında yer
-alan 31/12/2020 tarihinin 31/12/2022 tarihine kadar uzatılmasına karar verilmiştir.
 Bu maddeyle sağlanan vergi teşvikleri 2020 yılı Aralık ayı aşılmamak üzere, teşvik
 kapsamına giren çalışanlar için 12 ay süreyle uygulanır. Ancak bu süre; işe giriş tarihi itibarıyla
 teşvik kapsamına giren; 18 yaşından büyük kadın, 18 yaşından büyük 25 yaşından küçük erkek

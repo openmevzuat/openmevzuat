@@ -11,12 +11,6 @@ b) Bu Kanun, ikincil mevzuat veya lisans hükümlerine, Kurul kararlarına ve ta
 aykırı hareket edildiğinin saptanması hâlinde, aykırılığın niteliğine göre aykırılığın otuz gün
 içinde giderilmesi veya tekrarlanmaması ihtar edilir ve yapılan yazılı ihtara rağmen aykırı
 durumlarını devam ettiren veya tekrar edenlere beş yüz bin Türk Lirası idari para cezası verilir.
-c) Bu Kanun, ikincil mevzuat veya lisans hükümlerine aykırılık yapılmış olduktan
-sonra niteliği itibarıyla düzeltme imkânı olmayacak şekilde aykırı davranılması durumunda
-ihtara gerek kalmaksızın beş yüz bin Türk Lirası idari para cezası verilir.
-ç) Lisans müracaatında veya lisans yürürlüğü sırasında, lisans verilmesinde aranan
-şartlar konusunda, gerçek dışı belge sunulması veya yanıltıcı bilgi verilmesi veya lisans
-verilmesini etkileyecek lisans şartlarındaki değişikliklerin Kurula bildirilmemesi hâlinde,
 
 12 10/9/2014 tarihli ve 6552 sayılı Kanunun 138 inci maddesiyle, bu fıkrada yer alan “Bakanlık,
 Kurum ve DSİ” ibareleri “Bakanlık ve Kurum” şeklinde değiştirilmiştir.
@@ -24,6 +18,12 @@ Kurum ve DSİ” ibareleri “Bakanlık ve Kurum” şeklinde değiştirilmişti
 olarak Kanunun sonundaki tabloya bakınız.
 14 2/7/2025 tarihli ve 7552 sayılı Kanunun 18 inci maddesiyle bu maddeye sekizinci fıkradan sonra
 gelmek üzere dokuzuncu fıkra eklenmiş ve sonraki fıkra buna göre teselsül ettirilmiştir.
+c) Bu Kanun, ikincil mevzuat veya lisans hükümlerine aykırılık yapılmış olduktan
+sonra niteliği itibarıyla düzeltme imkânı olmayacak şekilde aykırı davranılması durumunda
+ihtara gerek kalmaksızın beş yüz bin Türk Lirası idari para cezası verilir.
+ç) Lisans müracaatında veya lisans yürürlüğü sırasında, lisans verilmesinde aranan
+şartlar konusunda, gerçek dışı belge sunulması veya yanıltıcı bilgi verilmesi veya lisans
+verilmesini etkileyecek lisans şartlarındaki değişikliklerin Kurula bildirilmemesi hâlinde,
 sekiz yüz bin Türk Lirası idari para cezası verilir. Anılan gerçek dışı belge veya yanıltıcı bilgi
 veya lisans şartlarındaki değişikliğin düzeltilmesinin mümkün olmaması veya otuz gün içinde
 düzeltilmesi için yapılacak yazılı ihtara rağmen aykırı durumlarını devam ettirenlerin lisansı

@@ -18,13 +18,6 @@ olanlar hakkında Orman ve Su İşleri Bakanlığı veya Maliye Bakanlığı tar
 karşılığında izin verilir, kiralama yapılır, irtifak hakkı tesis edilir veya kullanma izni verilir.
 (3) İkinci fıkrada belirtilen amaçlarda kullanılacak olan taşınmazların 25/2/1998 tarihli
 ve 4342 sayılı Mera Kanunu kapsamında bulunan mera, yaylak, kışlak ile kamuya ait otlak ve
-çayır olması hâlinde, 4342 sayılı Kanun hükümleri uyarınca bu taşınmazlar, tahsis amacı
-değiştirilerek Hazine adına tescil edilir. Bu taşınmazlara ilişkin olarak, Maliye Bakanlığı
-tarafından bedeli karşılığında kiralama yapılır veya irtifak hakkı tesis edilir.
-(4) Bu Kanunun yayımı tarihinden itibaren 31/12/2030 tarihine kadar işletmeye
-girecek olan ve Bakanlık tarafından düzenlenen bir maden işletme ruhsatı ve izni kapsamında
-3213 sayılı Kanunun 2 nci maddesinin IV. Grup (b) bendinde yer alan madenlerin girdi olarak
-kullanıldığı elektrik üretim tesislerinden, ulaşım yollarından ve lisanslarında belirtilen sisteme
 
 24 24/12/2015 tarihli ve 29572 sayılı Resmi Gazete’de yayımlanan 14/12/2015 tarihli ve 2015/8317
 sayılı Bakanlar Kurulu Kararı Eki Kararın 2 nci maddesiyle, bu maddenin birinci fıkrasında yer alan
@@ -32,6 +25,13 @@ ilk defa işletmeye girecek üretim lisansı sahibi tüzel kişilere teşvik sa�
 31/12/2020 tarihine kadar uzatılmıştır.
 25 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu maddenin birinci ve dördüncü
 fıkralarında yer alan “Bakanlar Kurulu” ibareleri “Cumhurbaşkanı” şeklinde değiştirilmiştir.
+çayır olması hâlinde, 4342 sayılı Kanun hükümleri uyarınca bu taşınmazlar, tahsis amacı
+değiştirilerek Hazine adına tescil edilir. Bu taşınmazlara ilişkin olarak, Maliye Bakanlığı
+tarafından bedeli karşılığında kiralama yapılır veya irtifak hakkı tesis edilir.
+(4) Bu Kanunun yayımı tarihinden itibaren 31/12/2030 tarihine kadar işletmeye
+girecek olan ve Bakanlık tarafından düzenlenen bir maden işletme ruhsatı ve izni kapsamında
+3213 sayılı Kanunun 2 nci maddesinin IV. Grup (b) bendinde yer alan madenlerin girdi olarak
+kullanıldığı elektrik üretim tesislerinden, ulaşım yollarından ve lisanslarında belirtilen sisteme
 bağlantı noktasına kadarki TEİAŞ ve dağıtım şirketlerine devredilecek olanlar da dâhil enerji
 nakil hatlarından, lisans tarihinden itibaren on beş yıl boyunca izin, kira, irtifak hakkı ve
 kullanma izni bedellerine yüzde seksen beş indirim uygulanır. Bunlardan Orman Köylüleri

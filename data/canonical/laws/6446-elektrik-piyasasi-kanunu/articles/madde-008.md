@@ -15,17 +15,17 @@ ortamına uygun şekilde işletmek ve gerektiğinde iletim sisteminde ikame ve k
 yatırımı yapmak.
 b) Bu Kanun kapsamında yürüttüğü faaliyetlere ilişkin tarife tekliflerini Kurumun
 belirlediği ilke ve standartlar çerçevesinde hazırlamak ve Kurumun onayına sunmak.
+
+5 4/4/2023 tarihli ve 7451 sayılı Kanunun 18 inci maddesiyle bu fıkranın son cümlesinde yer alan son
+cümlesine “6 ncı maddesi” ibaresinden sonra gelmek üzere “ile 6/B maddesi” ibaresi eklenmiştir.
+6 25/11/2020 tarihli ve 7257 sayılı Kanunun 33 üncü maddesiyle ikinci fıkraya (ç) bendinden sonra
+gelmek üzere bent eklenmiş ve sonraki bentler buna göre teselsül ettirilmiştir.
 c) Şebeke, dengeleme ve uzlaştırma ve yan hizmetler hakkındaki yönetmeliklerin
 uygulanmasını gözetmek, bu amaçla gerekli incelemeleri yapmak, sonuçları hakkında
 Kuruma rapor sunmak ve gerekli tedbirlerin alınmasını talep etmek.
 ç) Yük dağıtımı ve frekans kontrolünü gerçekleştirmek, piyasa işletim lisansı
 kapsamında yan hizmetler piyasasını ve dengeleme güç piyasasını işletmek, gerçek zamanlı
 sistem güvenilirliğini izlemek, sistem güvenilirliğini ve elektrik enerjisinin öngörülen kalite
-
-5 4/4/2023 tarihli ve 7451 sayılı Kanunun 18 inci maddesiyle bu fıkranın son cümlesinde yer alan son
-cümlesine “6 ncı maddesi” ibaresinden sonra gelmek üzere “ile 6/B maddesi” ibaresi eklenmiştir.
-6 25/11/2020 tarihli ve 7257 sayılı Kanunun 33 üncü maddesiyle ikinci fıkraya (ç) bendinden sonra
-gelmek üzere bent eklenmiş ve sonraki bentler buna göre teselsül ettirilmiştir.
 koşullarında sunulmasını sağlamak üzere gerekli yan hizmetleri belirlemek ve bu hizmetleri
 ilgili yönetmelik hükümleri doğrultusunda sağlamak.
 d) (Ek:25/11/2020-7257/33 md.) İletim sisteminin normal işletme koşulları içerisinde
@@ -57,17 +57,17 @@ sözleşmesi ile bağlantı ve sistem kullanım anlaşmaları çerçevesinde ile
 bedelinden mahsup edilmek suretiyle geri ödenir. Geri ödeme süresi üretim ve tüketim
 tesisleri için en fazla beş yıldır. Bu konuya ilişkin usul ve esaslar Kurum tarafından çıkarılan
 yönetmelikle düzenlenir.7
-(6) TEİAŞ elektrik sistemi işletimine yönelik Kurulca düzenlenen usul ve esaslara
-uygun olarak bilgileri toplar, raporlar ve 10/11/2005 tarihli ve 5429 sayılı Türkiye İstatistik
-Kanunu hükümleri çerçevesinde yayımlar.
-(7) TEİAŞ iletim sisteminin işletilmesi için ihtiyaç duyulan telsiz sistemi de dâhil her
-türlü iletişim ve bilgi sistemleri altyapısını kurar ve işletir. Fiber optik kablo altyapısının bir
 
 7 25/11/2020 tarihli ve 7257 sayılı Kanunun 33 üncü maddesiyle bu fıkranın birinci cümlesinde yer
 alan “tesislerinin sisteme” ibaresi “tesislerinin iletim sistemine” şeklinde değiştirilmiş, ikinci
 cümlesine “çerçevesinde” ibaresinden sonra gelmek üzere “iletim sistem kullanım bedelinden mahsup
 edilmek suretiyle” ibaresi eklenmiş ve üçüncü cümlesinde yer alan “on” ibaresi “beş” şeklinde
 değiştirilmiştir.
+(6) TEİAŞ elektrik sistemi işletimine yönelik Kurulca düzenlenen usul ve esaslara
+uygun olarak bilgileri toplar, raporlar ve 10/11/2005 tarihli ve 5429 sayılı Türkiye İstatistik
+Kanunu hükümleri çerçevesinde yayımlar.
+(7) TEİAŞ iletim sisteminin işletilmesi için ihtiyaç duyulan telsiz sistemi de dâhil her
+türlü iletişim ve bilgi sistemleri altyapısını kurar ve işletir. Fiber optik kablo altyapısının bir
 kısmını, kendi faaliyetlerini aksatmayacak şekilde ilgili mevzuat çerçevesinde Kurum
 görüşleri doğrultusunda üçüncü kişilere kullandırabilir.
 (8) İletim şebekesi dışında, ulusal iletim sistemi için geçerli standartlara uygun olan ve

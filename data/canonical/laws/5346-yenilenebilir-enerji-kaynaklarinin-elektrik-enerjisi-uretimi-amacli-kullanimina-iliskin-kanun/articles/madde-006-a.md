@@ -9,5 +9,5 @@ vermeleri halinde I sayılı Cetveldeki fiyatlardan on yıl süre ile faydalanab
 iletim veya dağıtım sistemine verilen elektrik enerjisinin görevli tedarik şirketi tarafından
 satın alınması zorunludur. İlgili şirketlerin bu madde gereğince satın aldıkları elektrik enerjisi,
 ilgili görevli tedarik şirketi tarafından YEK Destekleme Mekanizması kapsamında üretilmiş
-ve sisteme verilmiş kabul edilir.10
+ve sisteme verilmiş kabul edilir.8
 Yerli ürün kullanımı

@@ -29,7 +29,7 @@ etmeye, verginin beyan ve ödeme zamanı ile tahsiline ilişkin usul ve esaslar�
 bildirim ve belgelendirme yükümlülüğü getirmeye ve buna ilişkin usul ve esasları belirlemeye
 yetkilidir.
 
-DÖRDÜNCÜ BÖLÜM62
+DÖRDÜNCÜ BÖLÜM63
 Yerel Asgari Tamamlayıcı Kurumlar Vergisinin Mükellefi, Vergilendirme
 Dönemi, Beyanı, Tarhı ve Ödenmesi
 

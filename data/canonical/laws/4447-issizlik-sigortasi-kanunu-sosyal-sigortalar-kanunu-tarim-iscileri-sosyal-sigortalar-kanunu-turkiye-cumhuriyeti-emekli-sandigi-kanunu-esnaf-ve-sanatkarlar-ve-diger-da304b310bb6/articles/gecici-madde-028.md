@@ -16,7 +16,7 @@ hâlinde, prim ödeme gün sayısının 44,15 Türk lirası ile çarpımı sonuc
 sayılı Kanunun geçici 10 uncu maddesinde yer alan fesih yapılamayacak süreyi geçmemek üzere,
 her ay bu işverenlerin Sosyal Güvenlik Kurumuna ödeyecekleri tüm primlerden mahsup edilmek
 suretiyle işverene Fondan destek sağlanır. Bu maddeyle sağlanan destekten yararlananlar geçici
-27 nci maddede düzenlenen destekten yararlanamaz.50
+27 nci maddede düzenlenen destekten yararlanamaz.51
 Bu madde kapsamında işe başlatılıp 4857 sayılı Kanunun geçici 10 uncu maddesi
 uyarınca işveren tarafından ücretsiz izne ayrılan ve kısa çalışma ödeneğinden yararlanamayan
 sigortalılara 4857 sayılı Kanunun geçici 10 uncu maddesinde yer alan fesih yapılamayacak
@@ -25,16 +25,16 @@ günlük 39,24 Türk lirası nakdi ücret desteği verilir. Yapılan ödemelerde
 herhangi bir kesinti yapılamaz. Bu fıkra kapsamında nakdi ücret desteğinden yararlananlar
 5510 sayılı Kanunun 60 ıncı maddesinin birinci fıkrasının (g) bendi kapsamında genel sağlık
 sigortalısı sayılırlar ve genel sağlık sigortasına ilişkin primleri Fondan karşılanır. Bu fıkra
+
+51 13/1/2021 tarihli ve 31363 sayılı resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı ile
+bu fıkralarda belirtilen destek tutarlarının, 2021 yılı Ocak döneminden itibaren geçerli olmak üzere
+asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
 kapsamında nakdi ücret desteğinden yararlanan işçinin başvuruda bulunduğu işveren
 tarafından fiilen çalıştırıldığının tespiti hâlinde işverene, bu şekilde çalıştırılan her işçi ve
 çalıştırıldığı her ay için ayrı ayrı olmak üzere fiilin işlendiği tarihteki 4857 sayılı Kanunun 39
 uncu maddesince belirlenen aylık brüt asgari ücret tutarında çalışma ve iş kurumu il
 müdürlüklerince idari para cezası uygulanır ve ödenen nakdi ücret desteği ödeme tarihinden
-
-50 13/1/2021 tarihli ve 31363 sayılı resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı ile
-bu fıkralarda belirtilen destek tutarlarının, 2021 yılı Ocak döneminden itibaren geçerli olmak üzere
-asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
-itibaren işleyecek kanuni faizi ile birlikte işverenden tahsil edilir.51
+itibaren işleyecek kanuni faizi ile birlikte işverenden tahsil edilir.52
 Mevcut bir işletmenin kapatılarak değişik bir ad, unvan ya da bir iş birimi olarak
 açılması veya yönetim ve kontrolü elinde bulunduracak şekilde doğrudan veya dolaylı
 ortaklık ilişkisi bulunan şirketler arasında istihdamın kaydırılması, şahıs işletmelerinde
@@ -66,4 +66,8 @@ destekten yararlanılan süre boyunca, bu Kanun ile diğer kanunlarda diğer sig
 destek ve indirimlerinden yararlanamaz.
 Bakanlık, bu madde uyarınca verilecek desteklere ilişkin ödeme usul ve esaslarını
 belirlemeye ve bu maddenin uygulanmasına ilişkin ortaya çıkabilecek tereddütleri gidermeye
+
+52 13/1/2021 tarihli ve 31363 sayılı resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı ile
+bu fıkralarda belirtilen destek tutarlarının, 2021 yılı Ocak döneminden itibaren geçerli olmak üzere
+asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
 yetkilidir.

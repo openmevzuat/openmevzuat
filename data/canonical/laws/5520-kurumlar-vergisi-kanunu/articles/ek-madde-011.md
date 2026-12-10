@@ -11,7 +11,7 @@ için ek 1 inci madde kapsamındaki hasılat sınırını aştığı kabul edili
 döneminde bir işletme veya grupla birleşmesi durumunda, birleşen veya birleşilen işletme
 veya birleşilen grubun, birleşmeden önceki dört hesap döneminden en az birindeki finansal
 
-63 28/7/2024 tarihli ve 7524 sayılı Kanunun 47 nci maddesiyle, bu bölüm başlığı ile birlikte ek
+64 28/7/2024 tarihli ve 7524 sayılı Kanunun 47 nci maddesiyle, bu bölüm başlığı ile birlikte ek
 madde 11 eklenmiştir.
 veya konsolide finansal tablolarında yer alan hasılatları toplamının 750 milyon avro karşılığı
 Türk lirasını aşması durumunda, birleşilen veya ortaya çıkan çok uluslu işletme grubunun

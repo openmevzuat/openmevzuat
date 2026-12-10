@@ -13,7 +13,7 @@ Bu madde kapsamında kısa çalışma uygulamasından yararlanabilmek için, iş
 kısa çalışma uygulanan dönemde 4857 sayılı Kanunun 25 inci maddesinin birinci fıkrasının
 (II) numaralı bendinde yer alan sebepler hariç olmak kaydıyla işveren tarafından işçi
 çıkarılmaması gerekir. Bu madde kapsamında yapılan başvurular, uygunluk tespitleri hariç
-olmak üzere başvuru tarihinden itibaren 60 gün içinde sonuçlandırılır.42
+olmak üzere başvuru tarihinden itibaren 60 gün içinde sonuçlandırılır.43
 Bu madde kapsamında yapılan başvuru tarihini ve/veya kısa çalışma ödeneğinin
 süresini sektörel olarak ayrı ayrı veya bir bütün olarak 30/6/2021 tarihine kadar uzatmaya ve
-birinci fıkrada belirlenen günleri farklılaştırmaya Cumhurbaşkanı yetkilidir.4344
+birinci fıkrada belirlenen günleri farklılaştırmaya Cumhurbaşkanı yetkilidir.4445

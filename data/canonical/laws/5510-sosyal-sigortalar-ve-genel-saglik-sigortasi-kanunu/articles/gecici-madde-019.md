@@ -8,4 +8,7 @@ veya sağlık sigortası veya genel sağlık sigortası primi ödememiş olanlar
 sağlık sigortası ve genel sağlık sigortası primi kesilmiş olan süreler düşülmek kaydıyla,
 aylıklarının %10’u oranında ve 10 yılı tamamlayacak süreyle genel sağlık sigortası primi
 kesilir. Ancak, bu maddenin yürürlük tarihinden önce yapılan kesintiler iade edilmez.
+
+233 9/8/2026 tarihli ve 7594 sayılı Kanunun 6 ncı maddesiyle bu fıkrada yer alan “askerlik çağı dışına
+çıktıkları” ibaresi “55 yaşını doldurdukları” şeklinde değiştirilmiştir.
 506 sayılı Kanunun geçici 20 nci maddesi kapsamındaki sandıklar ve ilgili hükümler

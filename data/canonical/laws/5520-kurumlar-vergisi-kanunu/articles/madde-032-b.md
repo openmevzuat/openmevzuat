@@ -1,4 +1,4 @@
-# MADDE 32/B
+# MADDE 32/B — Sermaye azaltımında vergileme
 
 (Ek:3/11/2022-7420/22 md.)
 (1) Kurumlar tarafından sermayeye eklenen öz sermaye kalemlerinin, sermayeye

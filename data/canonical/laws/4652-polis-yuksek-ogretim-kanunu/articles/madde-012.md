@@ -29,11 +29,11 @@ bildirilecek esaslara göre bölümlere ayrılmaları, eğitim-öğretim ve sın
 hakkında karar vermek,
 f) Öğretim elemanlarının dersleri ile ilgili raporlarını inceleyerek alınacak tedbirleri
 karara bağlamak,
-g) Dekanın, fakülte yönetimi ile ilgili olarak kurula getireceği yönetime ilişkin diğer
-işleri görüşerek karara bağlamak,
-ile görevlidir.
 
 7 22/2/2018 tarihli ve 7100 sayılı Kanunun 21 inci maddesiyle, bu fıkrada yer alan “yardımcı
 doçentlerin” ibaresi “doktor öğretim üyelerinin” şeklinde değiştirilmiştir.
 8 22/2/2018 tarihli ve 7100 sayılı Kanunun 21 inci maddesiyle, bu fıkrada yer alan “yardımcı
 doçentler” ibaresi “doktor öğretim üyeleri” şeklinde değiştirilmiştir.
+g) Dekanın, fakülte yönetimi ile ilgili olarak kurula getireceği yönetime ilişkin diğer
+işleri görüşerek karara bağlamak,
+ile görevlidir.

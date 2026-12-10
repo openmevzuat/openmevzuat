@@ -66,11 +66,12 @@ cümle:27/12/2023-7491/62 md.) Aracılı ihracat sözleşmesine dayanarak imalat
 tedarikçi kurumların, dış ticaret sermaye şirketleri veya sektörel dış ticaret şirketleri üzerinden
 gerçekleştirdikleri ihracat faaliyetlerinden elde ettikleri kazançlarına da bu indirim uygulanır.
 (8) (Ek:19/1/2022-7351/15 md.) (Değişik:21/5/2026-7582/8 md.) Kurumlar vergisi
-oranı, sanayi sicil belgesini haiz ve fiilen üretim faaliyetiyle iştigal eden kurumların
+oranı, (kıymetli maden rafinerileri, petrol rafinerileri, tütün mamulleri ve alkollü içki
+üreticileri hariç) sanayi sicil belgesini haiz ve fiilen üretim faaliyetiyle iştigal eden kurumların
 münhasıran üretim faaliyetlerinden elde ettikleri kazançları ile zirai üretim faaliyetiyle iştigal
 eden kurumların münhasıran bu üretim faaliyetlerinden elde ettikleri kazançlarına %12,5
 olarak uygulanır. Bu fıkra kapsamında indirimli orandan faydalanılan kazançlar için yedinci
-fıkra kapsamında ayrıca indirim uygulanmaz.
+fıkra kapsamında ayrıca indirim uygulanmaz.53
 (9) (Ek:19/1/2022-7351/15 md.) Yedinci ve sekizinci fıkralardaki indirimli oranlar,
 bu madde kapsamındaki diğer indirimler uygulandıktan sonraki kurumlar vergisi oranı
 üzerine uygulanır.

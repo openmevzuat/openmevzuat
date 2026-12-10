@@ -1,7 +1,7 @@
 # GEÇİCİ MADDE 2
 
 (Ek: 4/6/2008-5766/22 md.)
-(1) 1/1/2008-31/12/2035 tarihleri arasında; 646566
+(1) 1/1/2008-31/12/2035 tarihleri arasında; 656667
 a) Dernek veya vakıflarca elde edilen Gelir Vergisi Kanununun 94 üncü maddesinin
 (5) numaralı bendi ve geçici 67 nci maddesi kapsamında kesinti suretiyle vergilendirilmiş
 kazanç ve iratlar,

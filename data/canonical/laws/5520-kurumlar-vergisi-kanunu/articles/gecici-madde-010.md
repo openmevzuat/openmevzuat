@@ -6,4 +6,4 @@
 için ilgili yıl içinde başlayan hesap dönemlerine) ait kurum kazançları için %22 olarak
 uygulanır.
 (2) Cumhurbaşkanı, birinci fıkrada yazılı %22 oranını %20 oranına kadar indirmeye
-yetkilidir.70
+yetkilidir.71

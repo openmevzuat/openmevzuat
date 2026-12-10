@@ -1,9 +1,6 @@
 # EK MADDE 1 — İmar ve ruhsat işlemleri
 
 (Ek:19/7/2025-7554/16 md.)
-
-16 21/12/2021 tarihli ve 7346 sayılı Kanunun 22 nci maddesiyle bu fıkrada yer alan “4628” ibaresi
-“6446” şeklinde ve “11 inci” ibaresi “16 ncı” şeklinde değiştirilmiştir.
 3/5/1985 tarihli ve 3194 sayılı İmar Kanununun 4 üncü maddesi hükmü saklı kalmak
 kaydıyla, ön lisans veya üretim lisansı bulunan rüzgâr veya güneş enerjisine dayalı elektrik
 üretim tesislerinin imar planları, parselasyon planları ve bunların değişiklikleri Bakanlıkça da

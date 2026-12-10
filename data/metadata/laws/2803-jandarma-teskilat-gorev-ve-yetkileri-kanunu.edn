@@ -6,12 +6,12 @@
  :document/path
  "data/canonical/laws/2803-jandarma-teskilat-gorev-ve-yetkileri-kanunu",
  :document/sha256
- "df559833dad0862dfe62ce464afdcff942377f8f5da8908be64a0f88083bd9ad",
+ "936101c7d015ae154d912069320e949f48038ed59a2bd502c74569aa3b3d6038",
  :source/name "Mevzuat Bilgi Sistemi",
  :source/url "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2803.pdf",
- :source/fetched-at #inst "2026-07-16T02:19:38.981-00:00",
- :openmevzuat/baseline-date "2026-07-16",
- :openmevzuat/generated-at #inst "2026-07-16T02:09:52.122-00:00",
+ :source/fetched-at #inst "2026-12-10T20:24:47.140-00:00",
+ :openmevzuat/baseline-date "2026-12-10",
+ :openmevzuat/generated-at #inst "2026-12-10T20:24:45.067-00:00",
  :content/language "tr",
  :content/format :markdown,
  :content/granularity :article,
@@ -113,7 +113,7 @@
    :article/title "Jandarma ve Sahil Güvenlik Akademisi",
    :article/path "articles/madde-013-a.md",
    :article/sha256
-   "22f75ff9fb6e98f4a4692b040c96ccbb3d761516c51bfb94b80f61b9851e8c5d"}
+   "90c3a1ba5ea96ef789a1744b787a4bb8a16db7f6f2b1cf20e80b5b46323e5b89"}
   {:article/id "law/2803/article/14",
    :article/type :normal,
    :article/no "14",
@@ -127,14 +127,14 @@
    :article/title nil,
    :article/path "articles/madde-015.md",
    :article/sha256
-   "2fdba848082bef2db0b94e726e5f8fbaabebf6f9b14208dfea8738d1e9de3d95"}
+   "e719dd3c5fde2452b45ba54f7144b66abb10f6c0ab2450534b286e30c961c42b"}
   {:article/id "law/2803/article/15/A",
    :article/type :normal,
    :article/no "15/A",
    :article/title nil,
    :article/path "articles/madde-015-a.md",
    :article/sha256
-   "d05d1d2ecb1fe13687f1dcc8920806580e0b441bddcfe6f929db430045b25365"}
+   "68a8a62ec5e552773c603c5e9543d4639d016e73067f3343c1f43b9ef542ed70"}
   {:article/id "law/2803/article/16",
    :article/type :normal,
    :article/no "16",
@@ -146,10 +146,10 @@
    :article/type :normal,
    :article/no "17",
    :article/title
-   "Görevden uzaklaştırmanın hukuki ve mali sonuçları:16",
+   "Görevden uzaklaştırmanın hukuki ve mali sonuçları:17",
    :article/path "articles/madde-017.md",
    :article/sha256
-   "3a55f2d687729a58ecb727cbc2d2a15597ab6e47c965b35516fbf0f0cba9c24c"}
+   "15ffeb83e58a662d57cdb1eaf8ced8287b0f4c1180ed073422120a20f7ab5c6a"}
   {:article/id "law/2803/article/18",
    :article/type :normal,
    :article/no "18",
@@ -163,7 +163,7 @@
    :article/title nil,
    :article/path "articles/madde-019.md",
    :article/sha256
-   "ff43151b1f605613707c1cf0cd777494036a8cf267192b89fb2b95174db1afa3"}
+   "bdb285a8debf5dd9fe8441b9df273400575eba0a0997a5d349585168cd0f5a80"}
   {:article/id "law/2803/article/20",
    :article/type :normal,
    :article/no "20",
@@ -174,14 +174,49 @@
   {:article/id "law/2803/article/21",
    :article/type :normal,
    :article/no "21",
-   :article/title "Asayiş Tazminatı:18",
+   :article/title "Asayiş Tazminatı:19",
    :article/path "articles/madde-021.md",
    :article/sha256
-   "1cd3903ad175c32f71a4fb039b4303eb649f425c5f2988d9e7d9635710c45d2a"}
+   "a643f4edaf8684113ae6c6e368faa4095d1cbcddec655209b91e900a2b5c4caf"}
   {:article/id "law/2803/article/22",
    :article/type :normal,
    :article/no "22",
    :article/title nil,
    :article/path "articles/madde-022.md",
    :article/sha256
-   "3b7fba1f1c9df35981688dddf527061f93192c821f3aab8f03ff2343b7817a78"}]}
+   "24233325443c4441fb4a9eb12e403806cca677fe81b35f0993ff2ef337aa885a"}
+  {:article/id "law/2803/article/23",
+   :article/type :normal,
+   :article/no "23",
+   :article/title nil,
+   :article/path "articles/madde-023.md",
+   :article/sha256
+   "5d53dcaaeed3e8e30da71cfb7bf57f636424354ef6af28b8cfeef24fc0566707"}
+  {:article/id "law/2803/article/24",
+   :article/type :normal,
+   :article/no "24",
+   :article/title nil,
+   :article/path "articles/madde-024.md",
+   :article/sha256
+   "644a756b59cd5688c16f95c8c67bbc9d7d8138994ffce74cf5069c6b73515a48"}
+  {:article/id "law/2803/article/25",
+   :article/type :normal,
+   :article/no "25",
+   :article/title nil,
+   :article/path "articles/madde-025.md",
+   :article/sha256
+   "a8eccc24cd7e8b7cf03399f572b906ad4b05daaaf13cb75b7496cac92da3bb8b"}
+  {:article/id "law/2803/article/1",
+   :article/type :additional,
+   :article/no "1",
+   :article/title nil,
+   :article/path "articles/ek-madde-001.md",
+   :article/sha256
+   "67195021bda211ae553143a2d17d304fe5124b28586be9e0d04cc11459e4a64a"}
+  {:article/id "law/2803/article/2",
+   :article/type :additional,
+   :article/no "2",
+   :article/title nil,
+   :article/path "articles/ek-madde-002.md",
+   :article/sha256
+   "8f107a8a4584d40cf48e624ec3d14e1b63d1ecc1455e264e1ce7c101d7c60a96"}]}

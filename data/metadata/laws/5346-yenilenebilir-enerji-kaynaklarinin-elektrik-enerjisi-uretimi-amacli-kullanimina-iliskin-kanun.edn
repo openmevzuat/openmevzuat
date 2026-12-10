@@ -8,12 +8,12 @@
  :document/path
  "data/canonical/laws/5346-yenilenebilir-enerji-kaynaklarinin-elektrik-enerjisi-uretimi-amacli-kullanimina-iliskin-kanun",
  :document/sha256
- "2a7a100ef1bf704e6aa474e2de5b43709828e0054344c9cb47ee1bccfabff461",
+ "71a7a72831dc13e367a30806d363402f17b4eb0b70e513c9ba3e3ffb82130506",
  :source/name "Mevzuat Bilgi Sistemi",
  :source/url "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5346.pdf",
- :source/fetched-at #inst "2026-07-16T02:38:35.485-00:00",
- :openmevzuat/baseline-date "2026-07-16",
- :openmevzuat/generated-at #inst "2026-07-16T02:09:52.122-00:00",
+ :source/fetched-at #inst "2026-12-10T20:25:08.009-00:00",
+ :openmevzuat/baseline-date "2026-12-10",
+ :openmevzuat/generated-at #inst "2026-12-10T20:24:45.067-00:00",
  :content/language "tr",
  :content/format :markdown,
  :content/granularity :article,
@@ -45,7 +45,7 @@
    :article/title nil,
    :article/path "articles/madde-004.md",
    :article/sha256
-   "2edd06caf060ae970ff661081964891c548195e6a986b79409fb5dbbd15f5ad4"}
+   "1b1fa536e870218b610056817cd983cb48bd21de0831f3367f669f0a6e982fbe"}
   {:article/id "law/5346/article/5",
    :article/type :normal,
    :article/no "5",
@@ -59,14 +59,14 @@
    :article/title nil,
    :article/path "articles/madde-006.md",
    :article/sha256
-   "0afe2b9f5e4c15f5a67a33c4af4576bcced24015fa5cb1c34f2661e3c6c6d2fb"}
+   "5e337f49989c15a7ebfd45b7afcf41ddd402b3b97a974cf0c1bb0fdfb3c566dd"}
   {:article/id "law/5346/article/6/A",
    :article/type :normal,
    :article/no "6/A",
    :article/title "Lisanssız elektrik üretim faaliyeti",
    :article/path "articles/madde-006-a.md",
    :article/sha256
-   "3e7e4c2eaf258c140d8844f4f968d8d8b84a46d47c129dee12d0c2a1429c0960"}
+   "b4c146e950e1972cc62aca15f256d0e1a82e33c26555cc4736d80ea39d57b0bc"}
   {:article/id "law/5346/article/6/B",
    :article/type :normal,
    :article/no "6/B",
@@ -80,22 +80,22 @@
    :article/title "Diğer uygulamalar",
    :article/path "articles/madde-006-c.md",
    :article/sha256
-   "971b89f403170acdfe41b96104b54680be0694bacb1dcdd134136d8029366049"}
+   "5f1da3735a5133c47f50750f4c36dc8f4c83280fd55f8019eb8f891abf07240b"}
   {:article/id "law/5346/article/7",
    :article/type :normal,
    :article/no "7",
    :article/title nil,
    :article/path "articles/madde-007.md",
    :article/sha256
-   "cf4b79d0a55285d18fb8119696a61a81d12b26590f44660cfaa3a514ef043cbc"}
+   "59969d1073bfcf5c2f236bc4640a031b3554a5ea9064a098ad9af88bee022337"}
   {:article/id "law/5346/article/8",
    :article/type :normal,
    :article/no "8",
    :article/title
-   "Arazi ihtiyacına ve diğer izin süreçlerine ilişkin uygulamalar 13",
+   "Arazi ihtiyacına ve diğer izin süreçlerine ilişkin uygulamalar 11",
    :article/path "articles/madde-008.md",
    :article/sha256
-   "4c3807fe2ae9fc13c8df310cb3268d253820383b1ae3aeee2aa4fb7f5714e916"}
+   "1690f8e2e7fb6d9c8be3f50b068871577638fce0fc6af22734f8841d937b155b"}
   {:article/id "law/5346/article/9",
    :article/type :normal,
    :article/no "9",
@@ -109,7 +109,7 @@
    :article/title "Yaptırımlar",
    :article/path "articles/madde-010.md",
    :article/sha256
-   "90a40166f89323456367abee0a58d5eeeaa8fd5a04cda6299f3efcff30f24afd"}
+   "e1a1cae29aeea277f1c1c53753bcb6df8ac0a1dc310784140be58f02d1f93213"}
   {:article/id "law/5346/article/11",
    :article/type :normal,
    :article/no "11",
@@ -123,7 +123,7 @@
    :article/title nil,
    :article/path "articles/madde-012.md",
    :article/sha256
-   "709b1210f88028e2b8afb55358dc199ed8c1cc4283d7b49eee6bd1c90fb24683"}
+   "43ddc2d7ba3a19d54bdb966eab2a08cbf12ba4191d7dd92d8775bccc7f2d4d8c"}
   {:article/id "law/5346/article/13",
    :article/type :normal,
    :article/no "13",
@@ -137,7 +137,7 @@
    :article/title "İmar ve ruhsat işlemleri",
    :article/path "articles/ek-madde-001.md",
    :article/sha256
-   "1a45a541119cc9b5fe577d436171ba3d2c928e16df0ab97d201b34a0935e2bd4"}
+   "1da9ac2baa0a44a7362365d10674ee002435dee3e579b15b0d9618c9a7c4485b"}
   {:article/id "law/5346/article/1",
    :article/type :temporary,
    :article/no "1",
@@ -214,4 +214,4 @@
    :article/title "Yürütme",
    :article/path "articles/madde-015.md",
    :article/sha256
-   "1e6e0adcbd00147dc795738bf3745bf0493e5174c9b2ce26418386f71db7c4f8"}]}
+   "486a15e67a8b7ad5dd7b103ccec034e309f9c49b1403943856bf865a82f9a888"}]}

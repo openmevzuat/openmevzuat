@@ -14,14 +14,14 @@ tarife konusu faaliyetine ilişkin tüm maliyet ve hizmet bedelleri dışında p
 doğrudan ilişkili olmayan hiçbir unsur yer alamaz. İletim ek ücreti bu hükmün istisnasını oluşturur.
 (4) (Değişik: 4/6/2016-6719/21 md.) İlgili faaliyete ilişkin tüm maliyet ve hizmet
 bedellerini içeren Kurul onaylı tarifelerin hüküm ve şartları, bu tarifelere tabi olan tüm gerçek
+
+15 28/11/2017 tarihli ve 7061 sayılı Kanunun 112 nci maddesiyle yedinci fıkrasından sonra gelmek
+üzere sekizinci fıkra eklenmiş ve mevcut sekizinci fıkrası buna göre teselsül ettirilmiştir.
 ve tüzel kişileri bağlar. Bir gerçek veya tüzel kişinin tabi olduğu tarifede öngörülen
 ödemelerden herhangi birini yapmaması hâlinde, söz konusu hizmetin durdurulabilmesini de
 içeren usul ve esaslar Kurum tarafından çıkarılan yönetmelikle düzenlenir. Kurul tarafından
 tüketici özelliklerine göre abone grupları, bu abone grupları için elektrik enerjisi tüketim
 miktarına göre farklı veya yenilenebilir enerji kaynaklarının desteklenmesi amacıyla ayrı
-
-15 28/11/2017 tarihli ve 7061 sayılı Kanunun 112 nci maddesiyle yedinci fıkrasından sonra gelmek
-üzere sekizinci fıkra eklenmiş ve mevcut sekizinci fıkrası buna göre teselsül ettirilmiştir.
 tarifeler belirlenebilir. (Ek cümle:25/3/2020-7226/36 md.) Tüketiciler talep etmeleri halinde
 yenilenebilir enerji kaynaklarının desteklenmesi amacıyla belirlenen tarifelerden faydalanabilir.
 Kurulca düzenlemeye tabi tarifeler, doğrudan nihai tüketiciye veya nihai tüketiciye yansıtılmak
@@ -54,11 +54,6 @@ hazırlanacak olan dağıtım tarifeleri, elektrik enerjisinin dağıtım sistem
 yararlanan tüm gerçek ve tüzel kişilere eşit taraflar arasında ayrım gözetmeksizin uygulanacak
 hizmetlere ilişkin fiyatları, hükümleri ve şartları içerir. Dağıtım tarifeleri; dağıtım sistemi
 yatırım harcamaları, sistem işletim maliyeti, teknik ve teknik olmayan kayıp maliyeti, kesme-
-bağlama hizmet maliyeti, sayaç okuma maliyeti, reaktif enerji maliyeti gibi dağıtım faaliyetinin
-yürütülmesi kapsamındaki tüm maliyet ve hizmetleri karşılayacak bedellerden oluşur. Dağıtım
-şirketlerinin tarifelerine esas alınacak teknik ve teknik olmayan kayıplara ilişkin hedef oranlar
-bu kayıpları düşürmeyi teşvik edecek şekilde Kurul tarafından belirlenir. Kurulca belirlenen
-hedef oranlarını geçmemek kaydı ile teknik ve teknik olmayan kayıplara ilişkin maliyetler
 
 16 25/3/2020 tarihli ve 7226 sayılı Kanunun 36 ncı maddesiyle bu fıkranın üçüncü cümlesine
 “grupları” ibaresinden sonra gelmek üzere “veya yenilenebilir enerji kaynaklarının desteklenmesi
@@ -66,6 +61,11 @@ amacıyla ayrı tarifeler” ibaresi eklenmiştir.
 17 21/12/2021 tarihli ve 7346 sayılı Kanunun 31 inci maddesiyle bu fıkranın üçüncü cümlesine “abone
 grupları” ibaresinden sonra gelmek üzere “, bu abone grupları için elektrik enerjisi tüketim miktarına
 göre farklı” ibaresi eklenmiştir.
+bağlama hizmet maliyeti, sayaç okuma maliyeti, reaktif enerji maliyeti gibi dağıtım faaliyetinin
+yürütülmesi kapsamındaki tüm maliyet ve hizmetleri karşılayacak bedellerden oluşur. Dağıtım
+şirketlerinin tarifelerine esas alınacak teknik ve teknik olmayan kayıplara ilişkin hedef oranlar
+bu kayıpları düşürmeyi teşvik edecek şekilde Kurul tarafından belirlenir. Kurulca belirlenen
+hedef oranlarını geçmemek kaydı ile teknik ve teknik olmayan kayıplara ilişkin maliyetler
 dağıtım tarifelerinde yer alır ve tüketicilere yansıtılır. Teknik ve teknik olmayan kayıplara
 ilişkin hedef oranlarının tespiti ve değiştirilmesi ile oluşacak maliyetin tarifelerde yer alması ve
 tüketicilere yansıtılmasına ilişkin usul ve esaslar Kurul tarafından düzenlenir.
@@ -100,14 +100,14 @@ kurumun bütçesinden ödenir.18
 (8) Elektrik enerjisinin kalitesizliğinden veya kesintilerinden kaynaklanan zarar ve
 hasarların ilgililerinden tazminine ilişkin usul ve esaslar Kurum tarafından çıkarılan yönetmelikle
 düzenlenir.
+
+18 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “ilgili bakanlığın
+teklifi üzerine Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 (9) İletim veya dağıtım lisansı sahibi tüzel kişiler tarafından yapılacak altyapı
 çalışmaları, altyapı kazı ruhsat harcına tabi değildir. Ruhsat başvuruları dâhil olmak üzere
 altyapı çalışmalarında teminat sunulması koşulu aranmaz. Altyapı çalışmaları nedeniyle
 doğacak zemin tahrip bedellerinin belirlenmesine esas birim fiyatlar, Çevre ve Şehircilik
 Bakanlığınca yayımlanan birim fiyatları aşamaz. İletim ve dağıtım lisansı sahibi tüzel
-
-18 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “ilgili bakanlığın
-teklifi üzerine Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 kişilerce yapılan altyapı kazı ruhsat başvuruları ilgili kamu tüzel kişilerince ivedilikle
 sonuçlandırılır.
 (10) (Ek: 4/6/2016-6719/21 md.; İptal: Anayasa Mahkemesinin 28/12/2017 tarihli

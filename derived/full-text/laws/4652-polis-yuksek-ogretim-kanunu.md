@@ -255,6 +255,49 @@ ve dengi okulları bitirenler” şeklinde değiştirilmiştir.
 Öğrenimlerini süresi içerisinde başarı ile tamamlayanlar, Emniyet Teşkilatı kadrolarına
 aday polis memuru olarak atanırlar.
 
+MADDE 10/A — Polis meslek yüksek okullarına başvuru yapacak adaylarda aranılacak şartlar
+
+(Ek:3/12/2026-7599/6 md.)
+Polis meslek yüksek okullarına başvuru yapacak adaylarda aşağıdaki şartlar aranır:
+a) Türk vatandaşı olmak.
+b) Lise ve dengi okullardan mezun olmak.
+c) Silah taşımaya veya silahlı görev yapmaya bir engeli bulunmamak.
+d) 18 yaşını tamamladıktan sonra yaptırılan yaş düzeltmelerinde düzeltmeden önceki
+yaş dikkate alınmak şartıyla, sınavın yapıldığı yılın ekim ayının ilk günü itibarıyla 18 yaşını
+tamamlamış ve sınavın yapıldığı yılın 1 Ocak tarihi itibarıyla 26 yaşından gün almamış
+olmak.
+e) İlgili mevzuatta belirtilen sağlık şartlarını taşımak.
+f) İlgili mevzuatta belirtilen sağlık sebepleri hariç, herhangi bir nedenle polis eğitim
+kurumlarından çıkarılmamış olmak.
+g) Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı tarafından yapılan
+Yükseköğretim Kurumları Sınavından Bakanlıkça belirlenen taban puan veya üzerinde puan
+almış olmak.
+h) Alkol, uyuşturucu veya uyarıcı madde kullanımı nedeniyle tedavi görmüş veya
+görüyor olmamak.
+ı) 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanununun İkinci Kitap Üçüncü Kısım
+Yedinci Bölümünde tanımlanan suçlardan ve uyuşturucu veya uyarıcı madde imal ve ticareti,
+kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak
+ya da uyuşturucu veya uyarıcı madde kullanmak suçlarından dolayı hakkında herhangi bir adli
+kovuşturma devam ediyor olmamak veya bu suçlardan dolayı mahkûm olmamak veya bu
+suçlardan hakkında hükmün açıklanmasının geri bırakılması kararı verilmemiş olmak.
+i) Kumar oynamaktan dolayı idari yaptırım uygulanmamış olmak.
+j) Terör örgütleri ile bu örgütlerle bağlantılı yapıların eylemlerine, toplantılarına,
+yürüyüş ve mitinglerine karışmamış, desteklememiş, katılmamış olmak.
+k) 5237 sayılı Kanunun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile;
+1) Kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına
+mahkûm olmamak,
+2) Affa uğramış olsa bile 5237 sayılı Kanunun İkinci Kitap Birinci Kısım Birinci ve
+İkinci Bölümünde tanımlanan suçlar, Devletin güvenliğine karşı suçlar, anayasal düzene ve
+bu düzenin işleyişine karşı suçlar, millî savunmaya karşı suçlar, Devlet sırlarına karşı suçlar
+ve casusluk suçları ile yabancı devletlerle olan ilişkilere karşı suçlardan veya zimmet, irtikap,
+rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat
+karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama,
+kaçakçılık veya cinsel dokunulmazlığa karşı suçlar nedeniyle mahkûm olmamak veya bu
+suçlardan hakkında hükmün açıklanmasının geri bırakılması kararı verilmemiş olmak.
+l) Kamu haklarını kullanmaktan yoksun bırakılmış olmamak.
+m) Başvuru tarihinde herhangi bir siyasi partiye veya siyasi partilerin yan
+kuruluşlarına üye olmamak.
+
 MADDE 11 — Başkan ve dekanın görev, yetki ve sorumlulukları
 
 Akademi Başkanı;
@@ -287,12 +330,12 @@ da önerilerini dikkate alarak fakültenin eğitim ve bilimsel araştırma işle
 sağlamak,6
 c) Her eğitim-öğretim yılı sonunda fakültenin eğitim-öğretim, bilimsel araştırma ve
 yayın faaliyetleri hakkında Başkana rapor sunmak,
-d) Bu Kanunla ve diğer kanunlarla belirlenen görevleri yapmak,
-İle görevli ve bunlarla ilgili çalışma düzeni kurmaya yetkilidir.
-Dekan, yukarıda belirlenen görevlerin düzenli bir şekilde yerine getirilmesinde,
 
 6 2/7/2018 tarihli ve 703 sayılı KHK’nin 154 üncü maddesiyle, bu bentte yer alan “, tüzük ve
 yönetmelikleri,” ibaresi “ve diğer mevzuatı” şeklinde değiştirilmiştir.
+d) Bu Kanunla ve diğer kanunlarla belirlenen görevleri yapmak,
+İle görevli ve bunlarla ilgili çalışma düzeni kurmaya yetkilidir.
+Dekan, yukarıda belirlenen görevlerin düzenli bir şekilde yerine getirilmesinde,
 gözetim ve denetiminin yapılmasında, takip ve kontrol edilmesinde, sonuçlarının alınmasında,
 Başkana karşı birinci derecede sorumludur.
 
@@ -327,14 +370,14 @@ bildirilecek esaslara göre bölümlere ayrılmaları, eğitim-öğretim ve sın
 hakkında karar vermek,
 f) Öğretim elemanlarının dersleri ile ilgili raporlarını inceleyerek alınacak tedbirleri
 karara bağlamak,
-g) Dekanın, fakülte yönetimi ile ilgili olarak kurula getireceği yönetime ilişkin diğer
-işleri görüşerek karara bağlamak,
-ile görevlidir.
 
 7 22/2/2018 tarihli ve 7100 sayılı Kanunun 21 inci maddesiyle, bu fıkrada yer alan “yardımcı
 doçentlerin” ibaresi “doktor öğretim üyelerinin” şeklinde değiştirilmiştir.
 8 22/2/2018 tarihli ve 7100 sayılı Kanunun 21 inci maddesiyle, bu fıkrada yer alan “yardımcı
 doçentler” ibaresi “doktor öğretim üyeleri” şeklinde değiştirilmiştir.
+g) Dekanın, fakülte yönetimi ile ilgili olarak kurula getireceği yönetime ilişkin diğer
+işleri görüşerek karara bağlamak,
+ile görevlidir.
 
 MADDE 13 — Diğer kurullar ve genel yönetim birimleri
 
@@ -911,9 +954,9 @@ Eğitim Merkezi Müdürü kadro veya unvanlarına atama yapılır.
 Polis Akademisi Başkanlığında görevi sona eren öğretim üyesi, öğretim görevlisi,
 okutman, araştırma görevlisi, uzman ve idari personelden Başkanın teklif ettiği ve Bakanın
 uygun gördüğü personel, bu maddenin yürürlüğe girdiği tarihten itibaren en geç iki ay içinde
-Polis Akademisi Başkanlığında durumlarına uygun kadrolara atanır. İdari personelden
 
 19 Bu maddede sözü edilen kadrolar, 9/5/2001 tarihli ve 24397 sayılı Resmî Gazete’de yayımlanmıştır.
+Polis Akademisi Başkanlığında durumlarına uygun kadrolara atanır. İdari personelden
 Başkanlığa yeniden ataması yapılmayanlar, Genel Müdürlüğün diğer birimlerinde
 durumlarına uygun kadrolara aynı süre içinde atanır. Ataması yapılmayan personelden
 akademik kadroda bulunanlar ise başka yükseköğretim kurumlarına atamaları yapılmak üzere

@@ -20,10 +20,10 @@ sermaye piyasası araçları ile taşınmazlar, 31/3/2023 tarihine kadar vergi d
 edilir.
 (5) Birinci ve dördüncü fıkra kapsamında bildirilen veya beyan edilen varlıklar 213
 
-76 29/7/2023 tarihli ve 32263 sayılı Resmî Gazete’de yayımlanan 7408 sayılı Cumhurbaşkanı Kararı ile bu
+77 29/7/2023 tarihli ve 32263 sayılı Resmî Gazete’de yayımlanan 7408 sayılı Cumhurbaşkanı Kararı ile bu
 fıkrada yer alan istisnanın, kurumların 30/6/2023 tarihli bilançolarında yer alan yabancı paralar itibarıyla da
 uygulanmasına karar verilmiştir.
-77 Anayasa Mahkemesinin 23/1/2024 Tarihli ve E: 2022/34, K: 2024/16 Sayılı Kararı ile bu fıkrada yer alan
+78 Anayasa Mahkemesinin 23/1/2024 Tarihli ve E: 2022/34, K: 2024/16 Sayılı Kararı ile bu fıkrada yer alan
 “…vergi ziyaı cezası kesilmek suretiyle…” ibaresi iptal edilmiştir.
 sayılı Kanun uyarınca defter tutan mükellefler tarafından bildirim veya beyan tarihi itibarıyla
 kanuni defterlere kaydedilir. Bilanço esasına göre defter tutan mükellefler, bu madde

@@ -25,8 +25,6 @@ devredebilir. Atama yetkileri de dâhil olmak üzere Hazine Müsteşarlığını
 Bakanın bu fıkra kapsamına giren işlemlere ilişkin 8/6/1984 tarihli ve 233 sayılı Kamu
 İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararnamede yer alan yetkileri saklıdır.19
 
-19 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Başbakana” ibaresi
-“Cumhurbaşkanına” şeklinde, “Başbakan” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 (4) Bu Kanun uyarınca yapılacak özelleştirme, satış ve hisse devriyle ilgili işlemler
 aşamasında, Hazine Müsteşarlığının taraf olduğu veya garantör olduğu iç ve dış ikraz
 anlaşmaları çerçevesinde, ilgili elektrik üretim ve iletim tesislerinin finansmanı amacıyla

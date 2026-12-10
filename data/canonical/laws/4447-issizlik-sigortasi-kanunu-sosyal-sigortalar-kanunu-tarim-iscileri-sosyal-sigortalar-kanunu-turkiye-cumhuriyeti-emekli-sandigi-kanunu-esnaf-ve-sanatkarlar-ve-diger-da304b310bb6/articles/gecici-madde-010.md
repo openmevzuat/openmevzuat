@@ -71,7 +71,7 @@ Bu maddede düzenlenen teşvik, 5510 sayılı Kanun kapsamında bulunanlarla ayn
 statülerine tabi personeli için de uygulanır.
 Fondan karşılanan prim tutarları, gelir ve kurumlar vergisi uygulamalarında gider veya
 maliyet unsuru olarak dikkate alınmaz.
-(Değişik fıkra: 25/1/2024-7495/2 md.) Bu madde hükümleri 31/12/2025 tarihine
+(Değişik fıkra: 25/1/2024-7495/2 md.) Bu madde hükümleri 31/12/2028 tarihine
 kadar uygulanmaya devam edilir. Cumhurbaşkanı, bu maddenin uygulanma süresini
-31/12/2026 tarihine kadar uzatmaya yetkilidir.
+31/12/2029 tarihine kadar uzatmaya yetkilidir.32
 Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlık tarafından belirlenir.

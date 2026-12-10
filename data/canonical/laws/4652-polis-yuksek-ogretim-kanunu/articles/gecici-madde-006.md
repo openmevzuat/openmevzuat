@@ -14,9 +14,9 @@ Eğitim Merkezi Müdürü kadro veya unvanlarına atama yapılır.
 Polis Akademisi Başkanlığında görevi sona eren öğretim üyesi, öğretim görevlisi,
 okutman, araştırma görevlisi, uzman ve idari personelden Başkanın teklif ettiği ve Bakanın
 uygun gördüğü personel, bu maddenin yürürlüğe girdiği tarihten itibaren en geç iki ay içinde
-Polis Akademisi Başkanlığında durumlarına uygun kadrolara atanır. İdari personelden
 
 19 Bu maddede sözü edilen kadrolar, 9/5/2001 tarihli ve 24397 sayılı Resmî Gazete’de yayımlanmıştır.
+Polis Akademisi Başkanlığında durumlarına uygun kadrolara atanır. İdari personelden
 Başkanlığa yeniden ataması yapılmayanlar, Genel Müdürlüğün diğer birimlerinde
 durumlarına uygun kadrolara aynı süre içinde atanır. Ataması yapılmayan personelden
 akademik kadroda bulunanlar ise başka yükseköğretim kurumlarına atamaları yapılmak üzere

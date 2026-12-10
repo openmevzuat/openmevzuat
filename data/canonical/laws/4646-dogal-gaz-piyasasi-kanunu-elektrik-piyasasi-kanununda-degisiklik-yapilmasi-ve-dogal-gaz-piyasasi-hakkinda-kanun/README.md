@@ -35,5 +35,6 @@
 - [GEÇİCİ MADDE 7](articles/gecici-madde-007.md)
 - [GEÇİCİ MADDE 8](articles/gecici-madde-008.md)
 - [GEÇİCİ MADDE 9](articles/gecici-madde-009.md)
+- [GEÇİCİ MADDE 10](articles/gecici-madde-010.md)
 - [MADDE 21 — Yürürlük](articles/madde-021.md)
 - [MADDE 22 — Yürütme](articles/madde-022.md)

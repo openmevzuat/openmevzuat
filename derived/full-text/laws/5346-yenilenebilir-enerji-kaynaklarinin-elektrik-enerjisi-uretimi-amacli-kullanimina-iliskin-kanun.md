@@ -107,12 +107,17 @@ dağıtım şirketi tarafından bağlantı ve sistem kullanımı hakkında gör�
 tahsisi yapılması, yapılacak yarışma, yenilenebilir enerji kaynak alanı tahsisi, teminat alınması,
 yükümlülüklerin yerine getirilmemesi hâlinde teminatın irat kaydedilmesi, yerli malı kullanım
 şartlı aksamın özellikleri ile uygulamaya ilişkin usul ve esaslar Bakanlık tarafından çıkarılan
-yönetmelikle düzenlenir. (Değişik ikinci ve üçüncü cümle:2/5/2024-7501/7 md.) Yarışmaya
-ilişkin usul ve esaslar ilgili yarışma şartnamesinde Bakanlık tarafından belirlenir. Yarışma
-sonucunda oluşan fiyat ve/veya bedel, yarışma şartnamesinde belirlenecek süre boyunca YEK
-Destekleme Mekanizması kapsamında değerlendirilir. Bu madde kapsamında kurulacak üretim
-tesisleri için ön lisans ve lisans verme koşulları, iptali ve tadili ile ilgili hususlar EPDK
-tarafından çıkarılan yönetmelikle düzenlenir.7
+yönetmelikle düzenlenir. (Değişik cümle:3/12/2026-7599/7 md.) Yenilenebilir enerji kaynak
+alanları ve bağlantı kapasitelerinin tahsisi yarışma ile yapılır. (Ek cümle:3/12/2026-7599/7
+md.) Yarışmaya dair kapsam, teknik ve idari şartlar, diğer bilgiler ile yarışmada kapalı teklif,
+açık eksiltme veya açık artırma yöntemlerinden hangisinin ya da hangilerinin uygulanacağı
+yenilenebilir enerji kaynak alanlarının teknik ve idari özellikleri ile bağlantı kapasitesi de
+dikkate alınarak yarışma şartnamesinde belirtilir. (Değişik cümle:2/5/2024-7501/7 md.)
+Yarışmaya ilişkin usul ve esaslar ilgili yarışma şartnamesinde Bakanlık tarafından belirlenir.
+Yarışma sonucunda oluşan fiyat ve/veya bedel, yarışma şartnamesinde belirlenecek süre
+boyunca YEK Destekleme Mekanizması kapsamında değerlendirilir. Bu madde kapsamında
+kurulacak üretim tesisleri için ön lisans ve lisans verme koşulları, iptali ve tadili ile ilgili
+hususlar EPDK tarafından çıkarılan yönetmelikle düzenlenir.
 Özel mülkiyete konu taşınmazların yenilenebilir enerji kaynak alanı olarak belirlenmesi
 hâlinde, söz konusu alanlar üzerinde 2942 sayılı Kanunun 27 nci maddesi uyarınca acele
 kamulaştırma yapılabilir. 9/1/2002 tarihli ve 4737 sayılı Endüstri Bölgeleri Kanunu kapsamında
@@ -120,10 +125,6 @@ belirlenen bölgelerin aynı zamanda bu Kanuna göre yenilenebilir enerji kaynak
 belirlenmesi hâlinde, bu alanların tahsis edileceği tüzel kişilerin belirlenmesi dışındaki diğer
 gerekli işlemler 4737 sayılı Kanuna göre yürütülür. Ancak bu alanları kullanacak tüzel kişiler,
 bu madde hükümleri kapsamında Bakanlık tarafından belirlenir.
-
-7 Anayasa Mahkemesinin 26/11/2025 tarihli ve E.:2024/133; K.:2025/233 sayılı Kararı ile bu fıkranın
-ikinci cümlesi iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra
-(10/12/2026) yürürlüğe gireceği hüküm altına alınmıştır.
 
 MADDE 5 — YEK belgesi
 
@@ -146,29 +147,28 @@ girmiş veya girecek olan YEK Destekleme Mekanizmasına tabi üretim lisansı sa
 Kanuna ekli I sayılı Cetvelde yer alan fiyatlar, on yıl süre ile uygulanır. 31/12/2020 tarihinden
 sonra işletmeye girecek olan YEK Belgeli üretim tesisleri için bu Kanuna göre uygulanacak
 fiyat ve süreler Cetveldeki fiyatları geçmemek üzere Cumhurbaşkanı tarafından belirlenir.
-(Değişik ikinci fıkra:2/5/2024-7501/8 md.) On yıllık süresini bitiren lisanssız üretim
-faaliyeti kapsamındaki tesisler için tesis sahibi tarafından talep edilmesi ve lisans alma bedeli
-ile lisans süresi boyunca elektrik piyasasında oluşan saatlik piyasa takas fiyatının, bu madde
-kapsamında tesis tipi bazında uygulanan güncel YEK Destekleme Mekanizması fiyatından
-fazla olması halinde aradaki fiyat farkının YEK Destekleme Mekanizmasına katkı bedeli
-olarak ödenmesi koşullarıyla lisanslı üretim faaliyetine geçilebilir. Bu kapsamdaki başvurular
-için uygulanacak lisans alma bedeli, lisans süresi ve lisanslı üretim faaliyetine geçilmesine
-ilişkin diğer hususlar EPDK tarafından ayrıca belirlenir. Lisanssız üretime devam edecek
-üretim tesislerinde üretilecek ihtiyaç fazlası elektrik enerjisi için, elektrik piyasasında oluşan
-piyasa takas fiyatını geçmemek üzere uygulanacak fiyat ve uygulamaya ilişkin usul ve esaslar
-Cumhurbaşkanı tarafından belirlenir.8
+(Değişik ikinci fıkra:2/5/2024-7501/8 md.) (Değişik birinci ve ikinci
+cümle:3/12/2026-7599/8 md.) On yıllık süresini bitiren ve elektriksel kurulu gücü asgari 750
+kilovat olan lisanssız üretim faaliyeti kapsamındaki tesisler ile aynı kişiye ait birbirine bitişik
+tesislerin birleştirilmesiyle oluşan ve bu suretle elektriksel kurulu gücü asgari 750 kilovat olan
+lisanssız üretim faaliyeti kapsamındaki tesisler için tesis sahibi tarafından talep edilmesi
+durumunda, lisans süresi boyunca elektrik piyasasında oluşan saatlik piyasa takas fiyatının bu
+madde kapsamında tesis tipi bazında uygulanan güncel YEK Destekleme Mekanizması
+fiyatından fazla olması halinde aradaki fiyat farkının ve lisans alma bedelinin YEK
+Destekleme Mekanizmasına katkı bedeli olarak ödenmesi koşullarıyla lisanslı üretim
+faaliyetine geçilebilir. Bu kapsamdaki başvurular için EPDK tarafından belirlenen kaynak
+bazında güncel birim yatırım tutarının yüzde otuzunu aşmayacak şekilde megavat başına
+uygulanacak lisans alma bedeli, lisans süresi ve lisanslı üretim faaliyetine geçilmesine ilişkin
+diğer hususlar EPDK tarafından belirlenir. Lisanssız üretime devam edecek üretim
+tesislerinde üretilecek ihtiyaç fazlası elektrik enerjisi için, elektrik piyasasında oluşan piyasa
+takas fiyatını geçmemek üzere uygulanacak fiyat ve uygulamaya ilişkin usul ve esaslar
+Cumhurbaşkanı tarafından belirlenir.
 Bu Kanuna ekli I sayılı Cetvelde hidroelektrik üretim tesisleri için yer alan fiyatlardan
 pompaj depolamalı, nehir tipi veya rezervuar alanı on beş kilometrekarenin altında olan
 hidroelektrik üretim tesisleri ile dalga, akıntı ve gel-git enerjisine dayalı elektrik üretim
-tesisleri faydalanabilir.9
+tesisleri faydalanabilir.7
 30/6/2021 tarihinden sonra işletmeye girecek olan elektrik üretim tesisleri için Türk
 lirası olarak uygulanacak YEK Destekleme Mekanizmasına ve fiyatların güncellenmesine
-
-8 Anayasa Mahkemesinin 26/11/2025 tarihli ve E.:2024/133; K.:2025/233 sayılı Kararı ile bu fıkranın
-birinci ve ikinci cümleleri iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak
-dokuz ay sonra (10/12/2026) yürürlüğe gireceği hüküm altına alınmıştır.
-9 4/4/2023 tarihli ve 7451 sayılı Kanunun 15 inci maddesiyle bu fıkrada yer alan “fiyatlardan”
-ibaresinden sonra gelmek üzere “pompaj depolamalı,” ibaresi eklenmiştir.
 ilişkin usul ve esaslar Cumhurbaşkanı tarafından belirlenir. İşletmeye giren lisanslı elektrik
 üretim tesislerinden YEK Destekleme Mekanizmasına bir sonraki takvim yılında tabi olmak
 isteyenler YEK Belgesi almak ve EPDK tarafından belirlenecek tarihe kadar EPDK’ya
@@ -205,6 +205,9 @@ dengeleme güç piyasası ve/veya yan hizmetler piyasası dâhilinde faaliyette 
 belirlenmesi ve bu piyasalarda faaliyette bulunacak tüzel kişilere ilişkin hak ve yükümlülükler
 EPDK tarafından yürürlüğe konulan yönetmelikle düzenlenir.
 Yenilenebilir enerji kaynaklarına dayalı elektrik üretiminin desteklenmesi amacıyla
+
+7 4/4/2023 tarihli ve 7451 sayılı Kanunun 15 inci maddesiyle bu fıkrada yer alan “fiyatlardan”
+ibaresinden sonra gelmek üzere “pompaj depolamalı,” ibaresi eklenmiştir.
 uygulanan tarifeler ile YEK Destekleme Mekanizması kapsamındaki diğer gelirlerin
 değerlendirilmesine ilişkin usul ve esaslar EPDK tarafından çıkarılacak yönetmelikle düzenlenir.
 
@@ -219,7 +222,7 @@ vermeleri halinde I sayılı Cetveldeki fiyatlardan on yıl süre ile faydalanab
 iletim veya dağıtım sistemine verilen elektrik enerjisinin görevli tedarik şirketi tarafından
 satın alınması zorunludur. İlgili şirketlerin bu madde gereğince satın aldıkları elektrik enerjisi,
 ilgili görevli tedarik şirketi tarafından YEK Destekleme Mekanizması kapsamında üretilmiş
-ve sisteme verilmiş kabul edilir.10
+ve sisteme verilmiş kabul edilir.8
 Yerli ürün kullanımı
 
 MADDE 6/B
@@ -248,15 +251,15 @@ işletme anında sisteme verilen gücün lisanslarında belirtilen kurulu gücü
 ek kapasite kurabilirler.
 (Ek fıkra:14/2/2019-7164/39 md.) Yenilenebilir enerji kaynaklarına dayalı elektrik
 üretim lisansları için bu fıkranın yürürlüğe girdiği tarihten sonra 14/3/2013 tarihli ve 6446
+
+8 21/12/2021 tarihli ve 7346 sayılı Kanunun 21 inci maddesiyle bu fıkranın birinci cümlesine
+“ihtiyaçlarının üzerinde ürettikleri elektrik enerjisini” ibaresinden sonra gelmek üzere ve ikinci
+cümlesine “Bu kapsamda” ibaresinden sonra gelmek üzere “iletim veya” ibareleri eklenmiştir.
 sayılı Elektrik Piyasası Kanununun 7 nci maddesi kapsamında yapılacak kapasite artışı lisans
 tadili EPDK tarafından uygun görülenler söz konusu kapasite artışı için YEK Destekleme
 Mekanizmasından yararlanamaz. (Ek cümle:6/1/2022-7350/5 md.) Ancak, 30/6/2021
 tarihinden sonra işletmeye giren söz konusu kapasite artışları işletmeye giriş tarihinden
 itibaren 6/B maddesi kapsamında yerli katkı fiyatından yararlanır. Uygulamaya ilişkin usul ve
-
-10 21/12/2021 tarihli ve 7346 sayılı Kanunun 21 inci maddesiyle bu fıkranın birinci cümlesine
-“ihtiyaçlarının üzerinde ürettikleri elektrik enerjisini” ibaresinden sonra gelmek üzere ve ikinci
-cümlesine “Bu kapsamda” ibaresinden sonra gelmek üzere “iletim veya” ibareleri eklenmiştir.
 esaslar EPDK tarafından çıkarılan yönetmelikle düzenlenir.
 (Ek fıkra:14/2/2019-7164/39 md.) İkinci fıkra kapsamında işletmeye alınan kapasite
 için 4628 sayılı Kanun ve 6446 sayılı Kanun uyarınca ödenmesi taahhüt edilen katkı payı
@@ -279,7 +282,7 @@ Yenilenebilir enerji kaynaklarını kullanarak sadece kendi ihtiyaçlarını
 karşılamak amacıyla azami bin kilovatlık kurulu güce sahip izole elektrik üretim tesisi ve
 şebeke destekli elektrik üretim tesisi kuran gerçek ve tüzel kişilerden kesin projesi,
 planlaması, master planı, ön incelemesi veya ilk etüdü DSİ veya EİGM tarafından hazırlanan
-projeler için hizmet bedelleri alınmaz.11
+projeler için hizmet bedelleri alınmaz.9
 Bu Kanun kapsamında;
 a) Enerji üretim tesis yatırımları,
 b) Kullanılacak elektro-mekanik sistemlerin yurt içinde imalat olarak temini,
@@ -287,21 +290,19 @@ c) Güneş pilleri ve odaklayıcılı üniteler kullanan elektrik üretim sistem
 yapılacak AR-GE ve imalat yatırımları,
 d) Biyokütle kaynaklarını kullanarak elektrik enerjisi veya yakıt üretimine yönelik
 AR-GE tesis yatırımları,
-Cumhurbaşkanı kararı ile teşviklerden yararlandırılabilir.12
+Cumhurbaşkanı kararı ile teşviklerden yararlandırılabilir.10
 Yeterli jeotermal kaynakların bulunduğu bölgelerdeki valilik ve belediyelerin sınırları
 içinde kalan yerleşim birimlerinin ısı enerjisi ihtiyaçlarını öncelikle jeotermal ve güneş termal
 kaynaklarından karşılamaları esastır.
 
-MADDE 8 — Arazi ihtiyacına ve diğer izin süreçlerine ilişkin uygulamalar 13
+9 25/11/2020 tarihli ve 7257 sayılı Kanunun 17 nci maddesiyle bu fıkrada yer alan “EİE” ibaresi
+“EİGM” şeklinde değiştirilmiştir.
+10 2/7/2018 tarihli ve 700 sayılı KHK’nin 164 üncü maddesiyle bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
+
+MADDE 8 — Arazi ihtiyacına ve diğer izin süreçlerine ilişkin uygulamalar 11
 
 (Değişik: 9/7/2008-5784/23 md.)
-
-11 25/11/2020 tarihli ve 7257 sayılı Kanunun 17 nci maddesiyle bu fıkrada yer alan “EİE” ibaresi
-“EİGM” şeklinde değiştirilmiştir.
-12 2/7/2018 tarihli ve 700 sayılı KHK’nin 164 üncü maddesiyle bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
-13 19/7/2025 tarihli ve 7554 sayılı Kanunun 15 inci maddesiyle bu madde başlığı “Arazi ihtiyacına
-ilişkin uygulamalar” iken metne işlendiği şekilde değiştirilmiştir.
 Orman vasıflı olan veya Hazinenin özel mülkiyetinde ya da Devletin hüküm ve
 tasarrufu altında bulunan taşınmazlardan bu Kanun kapsamındaki yenilenebilir enerji
 kaynaklarından elektrik enerjisi üretimi yapılmak amacıyla tesis, ulaşım yolları ve şebekeye
@@ -320,7 +321,7 @@ yenilenebilir enerji kaynaklarına dayalı üretim tesislerinden, ulaşım yolla
 lisanslarında belirtilen sisteme bağlantı noktasına kadarki TEİAŞ ve dağıtım şirketlerine
 devredilecek olanlar da dâhil enerji nakil hatlarından lisans tarihinden itibaren on yıl boyunca
 izin, kira, irtifak hakkı ve kullanma izni bedellerine yüzde seksenbeş indirim uygulanır.
-Orman Köylüleri Kalkındırma Geliri, Ağaçlandırma ve Erozyon Kontrolü Geliri alınmaz.1415
+Orman Köylüleri Kalkındırma Geliri, Ağaçlandırma ve Erozyon Kontrolü Geliri alınmaz.1213
 Bu Kanun kapsamındaki hidroelektrik üretim tesislerinin rezervuar alanında bulunan
 Hazinenin özel mülkiyetindeki ve Devletin hüküm ve tasarrufu altındaki taşınmaz mallar için
 Maliye Bakanlığı tarafından bedelsiz olarak kullanma izni verilir.
@@ -333,17 +334,19 @@ tesislerinin kurulmasına izin verilir.
 enerjisine dayalı elektrik üretim tesislerinin kurulabilmesine ilişkin izin süreci aşağıdaki
 esaslar dahilinde yürütülür:
 a) Ön lisans belgesine istinaden, süre uzatımları dahil olmak üzere, ön lisans süresi
+
+11 19/7/2025 tarihli ve 7554 sayılı Kanunun 15 inci maddesiyle bu madde başlığı “Arazi ihtiyacına
+ilişkin uygulamalar” iken metne işlendiği şekilde değiştirilmiştir.
+12 25/11/2020 tarihli ve 7257 sayılı Kanunun 18 inci maddesiyle bu fıkrada yer alan “31/12/2015”
+ibaresi “31/12/2025” şeklinde, “yatırım ve işletme dönemlerinin ilk on yılında” ibaresi ise “lisans
+tarihinden itibaren on yıl boyunca” şeklinde değiştirilmiştir.
+13 19/7/2025 tarihli ve 7554 sayılı Kanunun 15 inci maddesiyle bu fıkrada yer alan “31/12/2025” ibaresi
+“31/12/2030” şeklinde değiştirilmiştir.
 kadar izin verilebilir. Üretim lisansı aşamasına geçilememesi halinde bu izin ön lisans süresi
 sonunda resen sona erer. Üretim lisansı aşamasına geçildiğinin EPDK tarafından ilgili idareye
 bildirilmesi durumunda, ön lisansa dayalı izin, üretim lisansı süresi sonuna kadar uzatılır.
 b) Proje ve etüt aşamasındaki ölçüm ve sondaj faaliyetleri için, ilgili projenin ön lisans
 veya üretim lisansı almış olması şartı aranmaksızın izin verilebilir. Ancak, (a) bendi
-
-14 25/11/2020 tarihli ve 7257 sayılı Kanunun 18 inci maddesiyle bu fıkrada yer alan “31/12/2015”
-ibaresi “31/12/2025” şeklinde, “yatırım ve işletme dönemlerinin ilk on yılında” ibaresi ise “lisans
-tarihinden itibaren on yıl boyunca” şeklinde değiştirilmiştir.
-15 19/7/2025 tarihli ve 7554 sayılı Kanunun 15 inci maddesiyle bu fıkrada yer alan “31/12/2025” ibaresi
-“31/12/2030” şeklinde değiştirilmiştir.
 kapsamında izin verilen bir saha içerisinde, izne konu projeye yönelik yapılan ölçüm ve
 sondaj faaliyetleri için ayrıca izin aranmaz.
 c) İzin başvuruları, başvuru tarihinden itibaren azami altmış gün içinde sonuçlandırılır.
@@ -373,7 +376,7 @@ MADDE 10 — Yaptırımlar
 
 (Değişik: 29/12/2010-6094/6 md.)
 Bu Kanunun 6 ve 6/A maddelerine aykırı faaliyet gösterdiği tespit edilenler hakkında,
-6446 sayılı Kanunun 16 ncı maddesi hükümleri uygulanır.16
+6446 sayılı Kanunun 16 ncı maddesi hükümleri uygulanır.14
 
 Yönetmelikler
 
@@ -388,6 +391,9 @@ MADDE 12
 (18.12.1953 tarihli ve 6200 sayılı Devlet Su İşleri Umum Müdürlüğü
 Teşkilat ve Vazifeleri Hakkında Kanun ile ilgili olup yerine işlenmiştir.)
 
+14 21/12/2021 tarihli ve 7346 sayılı Kanunun 22 nci maddesiyle bu fıkrada yer alan “4628” ibaresi
+“6446” şeklinde ve “11 inci” ibaresi “16 ncı” şeklinde değiştirilmiştir.
+
 MADDE 13
 
 (4.12.1984 tarihli ve 3096 sayılı Kanun ile ilgili olup yerine işlenmiştir.)
@@ -395,9 +401,6 @@ MADDE 13
 EK MADDE 1 — İmar ve ruhsat işlemleri
 
 (Ek:19/7/2025-7554/16 md.)
-
-16 21/12/2021 tarihli ve 7346 sayılı Kanunun 22 nci maddesiyle bu fıkrada yer alan “4628” ibaresi
-“6446” şeklinde ve “11 inci” ibaresi “16 ncı” şeklinde değiştirilmiştir.
 3/5/1985 tarihli ve 3194 sayılı İmar Kanununun 4 üncü maddesi hükmü saklı kalmak
 kaydıyla, ön lisans veya üretim lisansı bulunan rüzgâr veya güneş enerjisine dayalı elektrik
 üretim tesislerinin imar planları, parselasyon planları ve bunların değişiklikleri Bakanlıkça da
@@ -519,7 +522,7 @@ faaliyeti kapsamındaki tesisler
 II Sayılı Cetvel
 (29/12/2010 tarihli ve 6094 sayılı Kanunun hükmüdür.)
 Yerli Katkı
-Fiyatları17
+Fiyatları15
 Tesis Tipi Yurt İçinde Gerçekleşen İmalat
 (ABD Doları
 cent/kWh)
@@ -533,23 +536,21 @@ B- Rüzgar enerjisine dayalı 3- Türbin kulesi 0,6
 aksamın tamamı (Kanat grubu ile jeneratör ve
 güç elektroniği için yapılan ödemeler hariç.)
 1- PV panel entegrasyonu ve güneş yapısal 0,8
-mekaniği imalatı
-2- PV modülleri 1,3
-C- Fotovoltaik güneş enerjisine
+C- Fotovoltaik güneş enerjisine mekaniği imalatı
+dayalı üretim tesisi 2- PV modülleri 1,3
 3- PV modülünü oluşturan hücreler 3,5
-dayalı üretim tesisi
+
+15 25/11/2020 tarihli ve 7257 sayılı Kanunun 23 üncü maddesiyle bu cetvelin “Yerli Katkı İlavesi
+(ABD Doları cent/kWh)” başlığında yer alan “İlavesi” ibaresi “Fiyatları” şeklinde değiştirilmiştir.
 4- İnvertör 0,6
 5- PV modülü üzerine güneş ışınını 0,5
 odaklayan malzeme
-D- Yoğunlaştırılmış güneş 1- Radyasyon toplama tüpü 2,4
-
-17 25/11/2020 tarihli ve 7257 sayılı Kanunun 23 üncü maddesiyle bu cetvelin “Yerli Katkı İlavesi
-(ABD Doları cent/kWh)” başlığında yer alan “İlavesi” ibaresi “Fiyatları” şeklinde değiştirilmiştir.
-enerjisine dayalı üretim tesisi 2- Yansıtıcı yüzey levhası 0,6
+1- Radyasyon toplama tüpü 2,4
+2- Yansıtıcı yüzey levhası 0,6
 3- Güneş takip sistemi 0,6
 4- Isı enerjisi depolama sisteminin mekanik 1,3
-aksamı
-5- Kulede güneş ışınını toplayarak buhar 2,4
+D- Yoğunlaştırılmış güneş aksamı
+enerjisine dayalı üretim tesisi 5- Kulede güneş ışınını toplayarak buhar 2,4
 üretim sisteminin mekanik aksamı
 6- Stirling motoru 1,3
 7- Panel entegrasyonu ve güneş paneli 0,6

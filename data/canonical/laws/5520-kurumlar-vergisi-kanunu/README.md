@@ -44,7 +44,7 @@
 - [MADDE 31 — Muhtasar beyanname](articles/madde-031.md)
 - [MADDE 32](articles/madde-032.md)
 - [MADDE 32/A — İndirimli kurumlar vergisi](articles/madde-032-a.md)
-- [MADDE 32/B](articles/madde-032-b.md)
+- [MADDE 32/B — Sermaye azaltımında vergileme](articles/madde-032-b.md)
 - [MADDE 32/C — Yurt içi asgari kurumlar vergisi](articles/madde-032-c.md)
 - [MADDE 33 — Yurt dışında ödenen vergilerin mahsubu](articles/madde-033.md)
 - [MADDE 34 — Yurt içinde kesilen vergilerin mahsubu](articles/madde-034.md)

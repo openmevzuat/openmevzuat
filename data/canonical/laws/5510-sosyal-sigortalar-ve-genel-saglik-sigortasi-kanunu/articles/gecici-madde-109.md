@@ -2,7 +2,7 @@
 
 (Ek:31/1/2025-7539/5 md.)
 
-253 4/12/2025 tarihli ve 7566 sayılı Kanunun 27 nci maddesiyle bu fıkrada yer alan “dört” ibaresi
+255 4/12/2025 tarihli ve 7566 sayılı Kanunun 27 nci maddesiyle bu fıkrada yer alan “dört” ibaresi
 “iki” şeklinde değiştirilmiştir.
 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında haklarında uzun vadeli
 sigorta kolları hükümleri uygulanan sigortalıları çalıştıran işverenlerce;

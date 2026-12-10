@@ -6,6 +6,9 @@ EÜAŞ veya bağlı ortaklık, iştirak, işletme ve işletme birimleri ile varl
 sayılı Kanun kapsamında oluşturulacak kamu üretim şirketlerine ve kamu üretim şirketlerine
 ait üretim tesislerine, bunlardan bu maddede yapılan değişikliğin yürürlüğe girdiği tarihten
 önce özelleştirilmiş olanlarla, yürürlük tarihinden sonra özelleştirilecek olanlar için de geçerli
+
+35 4/4/2023 tarihli ve 7451 sayılı Kanunun 21 inci maddesiyle bu fıkranın son cümlesinde yer alan “Maliye
+Bakanlığının” ibaresi “Hazine ve Maliye Bakanlığının” şeklinde değiştirilmiştir.
 olmak üzere, çevre mevzuatına uyumuna yönelik yatırımların gerçekleştirilmesi ve çevre
 mevzuatı açısından gerekli izinlerin tamamlanması amacıyla 31/12/2019 tarihine kadar süre
 tanınır. Bu süre zarfında ve önceki dönemlere ilişkin olarak bu gerekçeyle, EÜAŞ veya bağlı

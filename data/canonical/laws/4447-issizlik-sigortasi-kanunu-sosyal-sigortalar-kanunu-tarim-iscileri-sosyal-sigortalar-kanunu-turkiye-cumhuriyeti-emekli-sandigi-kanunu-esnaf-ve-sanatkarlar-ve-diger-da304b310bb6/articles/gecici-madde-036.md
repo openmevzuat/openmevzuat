@@ -27,15 +27,15 @@ birlikte işverenden tahsil edilir.
 2026 yılı Mayıs ila Aralık ayları/dönemleri için mahkeme kararıyla veya denetim ve
 kontrolle görevli memurlarca yapılan soruşturma ve incelemelerde; çalıştırdığı kişileri
 sigortalı olarak bildirmediği veya bildirilen sigortalıyı fiilen çalıştırmadığı tespit edilen
+
+53 24/7/2026 tarihli ve 7590 sayılı Kanunun 10 uncu maddesiyle bu fıkranın birinci cümlesinde yer alan
+“31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiş ve cümleye “2025” ibaresinden sonra gelmek üzere
+“, 2026 ve 2027” ibaresi eklenmiştir.
 işyerleri ile sigortalıların prime esas kazançlarını Sosyal Güvenlik Kurumuna bildirmediği
 veya eksik bildirdiği tespit edilen işyerlerinden Fondan karşılanan tutar, gecikme cezası ve
 gecikme zammıyla birlikte geri alınır ve bu işyerleri hakkında bu madde hükümleri
 uygulanmaz. Ancak, ilgili ayda 2026 yılı Mayıs ila Aralık aylarına/dönemlerine ait aylık brüt
 asgari ücretin onda birini geçmeyecek tutarda eksik prime esas kazanç bildirimi yapıldığının
-
-52 24/7/2026 tarihli ve 7590 sayılı Kanunun 10 uncu maddesiyle bu fıkranın birinci cümlesinde yer alan
-“31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiş ve cümleye “2025” ibaresinden sonra gelmek üzere
-“, 2026 ve 2027” ibaresi eklenmiştir.
 tespiti durumunda Sosyal Güvenlik Kurumunca yapılacak ihtar üzerine on beş günlük süre
 içinde söz konusu eksikliği gideren işyerleri hakkında bu madde hükümleri uygulanmaya
 devam eder. Bu maddenin uygulanmasında 5510 sayılı Kanunun ek 14 üncü maddesi

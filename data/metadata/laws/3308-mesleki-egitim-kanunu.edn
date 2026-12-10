@@ -5,12 +5,12 @@
  :document/slug "3308-mesleki-egitim-kanunu",
  :document/path "data/canonical/laws/3308-mesleki-egitim-kanunu",
  :document/sha256
- "019d39499823409c2873c4a58d1ca95f4b3bf9fb242c81963c67e6f52d50be09",
+ "8f2cd28a16ba47a84051fba0910450c026074dcab35bdd6ebae23a94c5bc233d",
  :source/name "Mevzuat Bilgi Sistemi",
  :source/url "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3308.pdf",
- :source/fetched-at #inst "2026-07-16T02:24:23.114-00:00",
- :openmevzuat/baseline-date "2026-07-16",
- :openmevzuat/generated-at #inst "2026-07-16T02:09:52.122-00:00",
+ :source/fetched-at #inst "2026-12-10T20:24:55.020-00:00",
+ :openmevzuat/baseline-date "2026-12-10",
+ :openmevzuat/generated-at #inst "2026-12-10T20:24:45.067-00:00",
  :content/language "tr",
  :content/format :markdown,
  :content/granularity :article,
@@ -423,7 +423,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-012.md",
    :article/sha256
-   "feecc730a5a99c3f78d4ea84871f809e5cd9e24c39000bc2b6077065735709ad"}
+   "5a9595a6fa4e3ecaf066d0a3e90c51c9a19a2cc63beebc18f83828dcc586b70f"}
   {:article/id "law/3308/article/13",
    :article/type :temporary,
    :article/no "13",
@@ -437,7 +437,7 @@
    :article/title "Yürürlük",
    :article/path "articles/madde-045.md",
    :article/sha256
-   "5725871002bafd8356ebdb44612956b41df3f6a4792597b0f953ffc46cc74e84"}
+   "1dc4485678b211c4d4a86f31ae5beeb9d130709f6bd686a2a3c6050ee6f8148c"}
   {:article/id "law/3308/article/46",
    :article/type :normal,
    :article/no "46",

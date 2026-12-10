@@ -1,4 +1,4 @@
-# GEÇİCİ MADDE 3 — Önceki mevzuat hükümlerinin uygulanması213
+# GEÇİCİ MADDE 3 — Önceki mevzuat hükümlerinin uygulanması214
 
 (Değişik: 17/4/2008-5754/68 md.)
 Bu Kanuna göre çıkarılması gereken yönetmelikler ile diğer düzenlemeler yürürlüğe

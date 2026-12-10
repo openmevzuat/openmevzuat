@@ -1,11 +1,11 @@
 # MADDE 13/A — Jandarma ve Sahil Güvenlik Akademisi
 
 (Ek: 25/7/2016-KHK-669/113 md.; Değiştirilerek kabul: 9/11/2016-
+6756/112 md.)
 
 8 2/7/2018 tarihli ve 703 sayılı KHK’nin 128 inci maddesiyle, bu fıkranın birinci cümlesinde yer alan “ve terfi”
 ibaresi madde metninden çıkarılmış, dördüncü cümlesinde yer alan “müşterek kararname” ibaresi
 “Cumhurbaşkanı onayı” şeklinde değiştirilmiştir.
-6756/112 md.)
 Jandarma ve Sahil Güvenlik Teşkilatlarının subay ve astsubay ve diğer personel
 ihtiyacını karşılamak, önlisans, lisans ve lisansüstü eğitim-öğretim, bilimsel araştırma, yayın
 yapmak üzere bünyesinde fakülte, enstitü, astsubay meslek yüksekokulları, eğitim ve
@@ -42,10 +42,10 @@ Sınıfı ve Sahil Güvenlik Hizmetleri Sınıfı dışında olan öğretim elem
 herhangi bir vergiye tabi tutulmaz.
 (Ek fıkra: 2/1/2017-KHK-680/44 md.; Aynen kabul: 1/2/2018-7072/43 md.)
 Akademide görevli Jandarma Hizmetleri Sınıfı ile Sahil Güvenlik Hizmetleri Sınıfından öğretim
+elemanlarının özlük haklarına ilişkin ödemelerde 926 sayılı Kanun hükümleri uygulanır. Ancak
 
 9 Anayasa Mahkemesi’nin 20/7/2022 tarihli ve E.: 2022/62, K.: 2022/95 sayılı Kararı ile bu fıkrada yer alan
 “disiplin” ve “ve” ibareleri iptal edilmiştir.
-elemanlarının özlük haklarına ilişkin ödemelerde 926 sayılı Kanun hükümleri uygulanır. Ancak
 bu kapsamdaki öğretim elemanlarına, 2914 sayılı Kanunun 12 nci maddesine göre hesaplanacak
 üniversite ödeneği ile Türk Silahlı Kuvvetleri hizmet tazminatından hangisi fazla ise o ödenir.
 Öğretim elemanlarından 28/2/1982 tarihli ve 2629 sayılı Uçuş, Paraşüt, Denizaltı, Dalgıç ve
@@ -81,33 +81,111 @@ mezunlarıdır. İlgili devletlerle yapılacak uluslararası anlaşmalara bağl�
 öğrencilerin Akademiye kabul edilmeleri Bakan onayı ile olur. Yabancı uyruklu öğrenciler
 eğitim-öğretimi izleyebilecek Türkçe dil yeterliklerinin sınav ile tespit edilmesinden sonra
 öğretime başlatılır. Yabancı uyruklu öğrenciler Akademi öğrencilerine uygulanan kurallara
-uymakla yükümlüdür. Akademiye alınacak öğrencilerin nitelikleri ile giriş usul ve esasları
-yönetmelikle belirlenir.10
-Akademi bünyesindeki tüm birimlerde öğrenim gören öğrencilerden öğrenim süresini
+uymakla yükümlüdür. Akademiye alınacak öğrencilerin (…)10 giriş usul ve esasları
+yönetmelikle belirlenir.
 
-10 Anayasa Mahkemesinin 12/2/2026 tarihli ve E.: 2025/257, K.: 2026/44 sayılı Kararı ile bu fıkrada
-yer alan “nitelikleri” ibaresi iptal edilmiştir. Bu Karar Resmî Gazete’de yayımlanmasından
-başlayarak dokuz ay sonra (4/2/2027) yürürlüğe girer.
+10 3/12/2026 tarihli ve 7599 sayılı Kanunun 1 inci maddesi ile bu fıkranın beşinci cümlesinde yer alan
+“nitelikleri ile” ibaresi madde metninden çıkarılmıştır.
+Akademi bünyesindeki tüm birimlerde öğrenim gören öğrencilerden öğrenim süresini
 başarıyla tamamlayanların subay ve astsubay nasbedilmeleri için Akademi tarafından yapılacak
 yeterlilik sınavında başarılı olması gerekmektedir. Yeterlilik sınavına ilişkin usul ve esaslar
 İçişleri Bakanlığınca çıkarılan yönetmelikle belirlenir.
-En az dört yıl süreli fakülte bitirenlerden muvazzaf subay olmak için başvuranlar ile
-fakülte veya yüksekokul bitirenlerden muvazzaf astsubay olmak için başvuranlar düzeltilmemiş
-nüfus kaydına göre müracaat yapılan yılın ocak ayının ilk günü itibarıyla yirmi yedi yaşını,
-lisansüstü öğrenimi tamamlamış olanlar ise otuz iki yaşını bitirmemiş olmak, yönetmelikte
-öngörülen sınavlar ile uygulanacak temel askerlik veya kolluk eğitiminde başarılı olmak ve diğer
-nitelikleri de haiz bulunmak şartıyla Jandarma Genel Komutanlığı veya Sahil Güvenlik
-Komutanlığı tarafından gösterilecek lüzum ve İçişleri Bakanının uygun görmesi halinde ilgili
-branşlara nasbedilebilirler. (Ek cümle:21/11/2024-7533/21 md.) Bu fıkra kapsamında olanlardan
-temel askerlik veya kolluk eğitimine alınanlar, yemin ettikten itibaren subay veya
-astsubay nasbedilinceye kadar geçecek süre içinde kendilerine yapılan masrafları kanuni faiziyle
-birlikte tazminat olarak ödemek suretiyle istifa edebilirler. Jandarma Genel Komutanlığı ve Sahil
-Güvenlik Komutanlığı bünyesinde 13/6/2001 tarihli ve 4678 sayılı Türk Silahlı Kuvvetlerinde
-İstihdam Edilecek Sözleşmeli Subay ve Astsubaylar Hakkında Kanun kapsamında istihdam
-edilecek sözleşmeli subay ve astsubaylar hakkında muvazzaf subay ve astsubaylar için
-belirlenmiş esaslar aynen uygulanır. Meslek içinden alınanlar için yaş sınırları veya hizmet
-sürelerine ilişkin hususlarda, 926 sayılı Kanun, 3466 sayılı Kanun ve 3269 sayılı Kanunda
-belirlenmiş olan esaslar uygulanır.
+ (Ek fıkra:3/12/2026-7599/1 md.) Fakülte ve Meslek Yüksekokuluna alınacak adaylarda
+aşağıdaki şartlar aranır:
+a) Yalnızca Türk vatandaşı olmak.
+b) Düzeltilmemiş nüfus kaydına göre, müracaat yapılan yılın ocak ayının biri itibarıyla
+yirmi bir yaşını bitirmemiş olmak.
+c) Lise ve dengi okullardan mezun olmak.
+ç) İlgili mevzuattaki sağlık şartlarını taşımak.
+d) Silah taşımaya veya silahlı görev yapmaya engeli bulunmamak.
+e) Kamu haklarını kullanmaktan yoksun bırakılmış olmamak.
+f) Alkol, uyuşturucu veya uyarıcı madde kullanımı nedeniyle tedavi görmüş veya görüyor
+olmamak.
+g) Terör örgütleri ile bu örgütlerle bağlantılı yapıların eylemlerine, toplantılarına, yürüyüş
+ve mitinglerine karışmamış, desteklememiş, katılmamış olmak.
+ğ) Başvuru tarihinde herhangi bir siyasi partiye veya siyasi partilerin yan kuruluşlarına üye
+olmamak.
+h) 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen
+süreler geçmiş olsa bile;
+1) Kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına mahkûm
+olmamak.
+2) Affa uğramış olsa bile 5237 sayılı Kanunun İkinci Kitap Birinci Kısım Birinci ve İkinci
+Bölümünde tanımlanan suçlar, Devletin güvenliğine karşı suçlar, anayasal düzene ve bu düzenin
+işleyişine karşı suçlar, millî savunmaya karşı suçlar, Devlet sırlarına karşı suçlar ve casusluk
+suçları ile yabancı devletlerle olan ilişkilere karşı suçlardan veya zimmet, irtikap, rüşvet, hırsızlık,
+dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin
+ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel
+dokunulmazlığa karşı suçlar nedeniyle mahkûm olmamak veya bu suçlardan hakkında hükmün
+açıklanmasının geri bırakılması kararı verilmemiş olmak.
+ı) 5237 sayılı Kanunun İkinci Kitap Üçüncü Kısım Yedinci Bölümünde tanımlanan
+suçlardan ve uyuşturucu veya uyarıcı madde imal ve ticareti, kullanmak için uyuşturucu veya
+uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da uyuşturucu veya uyarıcı madde
+kullanmak suçlarından dolayı hakkında herhangi bir adli kovuşturma devam ediyor olmamak
+veya bu suçlardan dolayı mahkûm olmamak veya bu suçlardan hakkında hükmün açıklanmasının
+geri bırakılması kararı verilmemiş olmak.
+i) Kumar oynamaktan dolayı idarî yaptırım uygulanmamak.
+j) İlgili mevzuata göre sağlık nedeniyle ilişiği kesilenler hariç olmak üzere;
+1) Herhangi bir nedenle askeri okullardan, Emniyet Genel Müdürlüğü, Jandarma Genel
+Komutanlığı, Sahil Güvenlik Komutanlığı ile Jandarma ve Sahil Güvenlik Akademisi
+Başkanlığına bağlı okul ve eğitim kurumlarından çıkarılmamış olmak.
+2) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik
+Komutanlığında subay, astsubay, uzman jandarma, uzman erbaş ve sözleşmeli erbaş ve er iken
+çıkmamış veya çıkarılmamış olmak.
+3) Kamu görevinden çıkarılmamış olmak.
+ (Ek fıkra:3/12/2026-7599/1 md.) Kendi nam ve hesabına fakülte, yüksekokul veya
+meslek yüksekokullarını bitirenlerden muvazzaf subay veya astsubay olmak için başvuruda
+bulunanlarda aşağıdaki şartlar aranır:
+a) Muvazzaf subay adayları için;
+1) En az dört yıl süreli yükseköğretim kurumlarından mezun olmak veya geçici kayıt
+tarihine kadar mezun olabilecek durumda olmak.
+2) Düzeltilmemiş nüfus kaydına göre, müracaat yapılan yılın ocak ayının biri itibarıyla
+yirmi yedi yaşını, tabipler için otuz iki yaşını, uzmanlığını tamamlamış tabipler için otuz beş
+yaşını bitirmemiş olmak.
+b) Muvazzaf astsubay adayları için;
+1) En az iki yıl süreli yükseköğretim kurumlarından mezun olmak veya geçici kayıt
+tarihine kadar mezun olabilecek durumda olmak.
+2) Düzeltilmemiş nüfus kaydına göre, müracaat yapılan yılın ocak ayının biri itibarıyla
+yirmi dört yaşını, dört yıl veya daha fazla süreli yükseköğretim kurumlarından mezun veya geçici
+kayıt tarihine kadar mezun olabilecek durumda olanlar için yirmi yedi yaşını bitirmemiş olmak.
+c) Bu maddenin ondördüncü fıkrasının (a), (ç), (d), (e), (f), (g), (ğ), (h), (ı), (i), (j)
+bentlerindeki şartlara sahip olmak.
+ (Ek fıkra:3/12/2026-7599/1 md.) Başvuranlar için sıralamaya esas alınacak puan türleri
+ve taban puanlar, ilgili kurumların ihtiyaçları dikkate alınmak suretiyle İçişleri Bakanlığınca
+belirlenir. Başvuru sıralamasına esas puan;
+a) Fakülte ve Meslek Yüksekokuluna başvuran adaylar için yükseköğretim kurumları
+sınav puanıdır. Bu puan yüz tam puan üzerinden orantı yapılarak hesaplanır.
+b) Kendi nam ve hesabına fakülte, yüksekokul veya meslek yüksekokullarını bitiren
+muvazzaf subay ve astsubay adaylarından;
+1) Subaylar için Kamu Personeli Seçme Sınavı puanının %60’ı ve Akademik Personel ve
+Lisansüstü Eğitimi Giriş Sınavı puanının %40’ının toplamı, astsubaylar için Kamu Personeli
+Seçme Sınavı puanıdır.
+2) Öğretmen branşının yabancı dil alt branşları için; Kamu Personeli Seçme Sınavı
+puanının %40’ı, Yabancı Dil Sınavı puanının %40’ı ve Akademik Personel ve Lisansüstü Eğitimi
+Giriş Sınavı puanının %20’sinin toplamıdır.
+ (Ek fıkra:3/12/2026-7599/1 md.) Başvuranlar arasından eğitime alınacak aday sayısının
+en fazla on katı kadar aday fiziki yeterlilik ve mülakat sınavı olmak üzere iki aşamalı seçme
+sınavına tabi tutulur. Başarılı olmak için fiziki yeterlilik sınavından ve mülakat sınavından yüz
+tam puan üzerinden en az altmış puan almak şarttır. Adayların başarı sıralamasına esas puanı;
+başvuru sıralamasına esas puanın %50’si, fiziki yeterlilik sınavı puanının %25’i ve mülakat sınavı
+puanının %25’inin toplamıdır.
+ (Ek fıkra:3/12/2026-7599/1 md.) Kendi nam ve hesabına fakülte, yüksekokul veya
+meslek yüksekokullarını bitiren muvazzaf subay ve astsubay adaylarından, Tabip, Diş Tabibi,
+Güverte ve Makine branşları için başvurusu kabul edilen tüm adaylar seçme sınavlarına çağrılır.
+Bu branşlar için başarı sıralamasına esas puan; fiziki yeterlilik sınavı puanının %50’si ve mülakat
+sınavı puanının %50’sinin toplamıdır.
+ (Değişik cümle:3/12/2026-7599/1 md.) Muvazzaf subay veya astsubay olmak için
+başvuranlar, onbeşinci fıkradaki şartları taşımak, bu maddede öngörülen sınavlar ile uygulanacak
+temel askerlik veya kolluk eğitiminde başarılı olmak şartıyla Jandarma Genel Komutanlığı veya
+Sahil Güvenlik Komutanlığı tarafından gösterilecek lüzum ve İçişleri Bakanının uygun görmesi
+halinde ilgili branşlara nasbedilebilirler. (Ek cümle:21/11/2024-7533/21 md.) Bu fıkra
+kapsamında olanlardan temel askerlik veya kolluk eğitimine alınanlar, yemin ettikten itibaren
+subay veya astsubay nasbedilinceye kadar geçecek süre içinde kendilerine yapılan masrafları
+kanuni faiziyle birlikte tazminat olarak ödemek suretiyle istifa edebilirler. Jandarma Genel
+Komutanlığı ve Sahil Güvenlik Komutanlığı bünyesinde 13/6/2001 tarihli ve 4678 sayılı Türk
+Silahlı Kuvvetlerinde İstihdam Edilecek Sözleşmeli Subay ve Astsubaylar Hakkında Kanun
+kapsamında istihdam edilecek sözleşmeli subay ve astsubaylar hakkında muvazzaf subay ve
+astsubaylar için belirlenmiş esaslar aynen uygulanır. Meslek içinden alınanlar için ilgisine göre
+926 sayılı Kanun, 3466 sayılı Kanun ve 3269 sayılı Kanunda belirlenmiş olan esaslar uygulanır.11
 Jandarma ve Sahil Güvenlik Akademisi tarafından Akademide yetiştirilemeyen veya az
 yetiştirilen sınıf ve branşlara yönelik olarak diğer yükseköğretim kurumlarıyla protokoller
 yapılarak öğrenci yetiştirilebilir, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı
@@ -122,6 +200,10 @@ tarihidir.
 yönetmelikte tespit edilecek ihtiyaçları Devletçe karşılanır. Akademi öğrencilerine, ayrıca, Milli
 Savunma Bakanlığına bağlı okullarda bulunan askeri öğrencilere ödenen miktarda harçlık
 ödenir. (Ek cümle: 2/1/2017-KHK-680/44 md.; Aynen kabul: 1/2/2018-7072/43 md.)
+
+11 3/12/2026 tarihli ve 7599 sayılı Kanunun 1 inci maddesi ile bu fıkranın dördüncü cümlesinde yer
+alan “yaş sınırları veya hizmet sürelerine ilişkin hususlarda,” ibaresi “ilgisine göre” şeklinde
+değiştirilmiştir.
 25/6/2019 tarihli ve 7179 sayılı Askeralma Kanunu çerçevesinde askerlik hizmetine başlamadan
 Jandarma ve Sahil Güvenlik Akademisine alınanların sevkleri, Akademinin teklifine istinaden,
 subay ve astsubay nasbedilinceye kadar, Milli Savunma Bakanlığı tarafından tehir edilir.
@@ -134,10 +216,10 @@ gördükleri bölümleri/programları veya okumakta oldukları yükseköğretim 
 değiştiremezler veya yatay geçiş yapamazlar. (Ek cümle:21/11/2024-7533/21 md.) Ancak
 Akademide eğitim alan öğrencilerden meslek yüksek okulunda eğitim görenler, Akademi
 senatosu tarafından belirlenen dikey geçiş koşulları ve esaslarına göre fakülteye dikey geçiş
-yapabilirler.11
+yapabilirler.12
 Akademide öğrenim gören öğrencilerin aşağıdaki hallerde öğrenimlerine son verilir:
 a) Bu Kanun hükümlerine göre çıkarılacak yönetmelikle belirlenecek disiplin notu
-yetersiz olanlar.11
+yetersiz olanlar.12
 b) Haklarında öğrenim gördükleri kurumdan çıkarma cezası verilerek, cezası kesinleşenler.
 c) Öğrenimlerini, mevzuatta belirlenen azami süre içerisinde tamamlayamayanlar.
 d) 657 sayılı Devlet Memurları Kanununa göre memur olma niteliğini kaybedenler.
@@ -159,14 +241,14 @@ disiplinsizlik nedeniyle ilişiği kesilenler dört katını kanuni faizi ile bi
 ödemek zorundadırlar.
 (Ek fıkra:21/11/2024-7533/21 md.) Akademide önlisans, lisans, lisansüstü eğitimi veya
 eğitim merkezlerinde subay ve astsubay nasbedilmek üzere eğitim alan şehit veya vazife malulü
+
+12 21/11/2024 tarihli ve 7533 sayılı Kanunun 21 inci maddesi ile bu maddenin onaltıncı fıkrasının üçüncü
+cümlesinde yer alan “21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu” ibaresi “25/6/2019 tarihli ve 7179
+sayılı Askeralma Kanunu” şeklinde
 eş veya çocukları, akademik başarısızlık sebebiyle ilişiklerinin kesilmesi hallerinde tazminat
 yükümlülüğünden muaf tutulurlar.
 (Ek fıkra: 2/1/207-KHK-680/44 md.; Değişik fıkra: 15/8/2017-KHK-694/54 md.;
 Değiştirilerek kabul: 1/2/2018-7072/43 md.) Akademi bünyesindeki faaliyetlere yönelik
-
-11 21/11/2024 tarihli ve 7533 sayılı Kanunun 21 inci maddesi ile bu maddenin onaltıncı fıkrasının üçüncü
-cümlesinde yer alan “21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu” ibaresi “25/6/2019 tarihli ve 7179
-sayılı Askeralma Kanunu” şeklinde
 olarak döner sermaye işletmesi kurulmuştur. İşletmeye onmilyon Türk Lirası sermaye tahsis
 edilmiştir. Bu tutar, Maliye Bakanlığının uygun görüşü ile artırılabilir. Başlangıç sermayesi
 Jandarma Genel Komutanlığı bütçesinden karşılanır. İşletmenin sermayesi, Jandarma Genel

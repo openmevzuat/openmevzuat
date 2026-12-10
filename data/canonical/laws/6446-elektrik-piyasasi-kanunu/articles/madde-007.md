@@ -54,7 +54,13 @@ verilmesine ilişkin usul ve esaslar Bakanlık tarafından çıkarılan yönetme
 tesisi kurmak amacıyla alınan lisanslar ve/veya bu lisanslar kapsamındaki tesisler için
 lisanslarında belirlenen sahaların dışına çıkılmaması ve TEİAŞ ve/veya ilgili dağıtım
 şirketinden alınan tadil kapsamındaki bağlantı görüşünün olumlu olması hâlinde kapasite
-artışı, modernizasyon, yenileme yatırımları ve tadilatlara izin verilir.
+artışı, modernizasyon, yenileme yatırımları ve tadilatlara izin verilir. (Ek
+cümleler:3/12/2026-7599/12 md.) Rüzgâr veya güneş enerjisine dayalı olan üretim lisansı
+sahipleri tarafından yapılan elektriksel kapasite artışlarında megavat başına alınacak bedeller,
+kaynak bazında Kurum tarafından belirlenen güncel birim yatırım tutarının yüzde ellisini
+aşmayacak şekilde arz güvenliğinin temini ilkeleri çerçevesinde TEİAŞ tarafından belirlenir.
+Belirlenen bedeller lisans tadilinden önce defaten TEİAŞ tarafından tahsil edilir. Tahsil edilen
+bedeller TEİAŞ’a gelir kaydedilir.
 (8) (Ek:14/2/2019-7164/43 md.) Birden çok kaynaklı elektrik üretim tesisleri ile
 üretim faaliyetinde bulunacak tüzel kişilerin ön lisans ve lisanslarının verilmesi, tadili, sona
 erdirilmesi, iptali, süreleri, süre uzatımı, yenilenmesi ve lisans kapsamındaki hak ve

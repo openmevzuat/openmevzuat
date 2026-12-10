@@ -7,12 +7,12 @@
  :document/path
  "data/canonical/laws/5510-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanunu",
  :document/sha256
- "ac492d9e36bffa402906b501af1305af2928b076de78252db70d6c8e6a18cea6",
+ "54329d463108fd710acce63d268206b13c335762d5f08fc9f83090e2eb7e6b5c",
  :source/name "Mevzuat Bilgi Sistemi",
  :source/url "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5510.pdf",
- :source/fetched-at #inst "2026-08-05T07:33:17.685-00:00",
- :openmevzuat/baseline-date "2026-08-05",
- :openmevzuat/generated-at #inst "2026-08-05T07:31:50.290-00:00",
+ :source/fetched-at #inst "2026-12-10T20:25:12.888-00:00",
+ :openmevzuat/baseline-date "2026-12-10",
+ :openmevzuat/generated-at #inst "2026-12-10T20:24:45.067-00:00",
  :content/language "tr",
  :content/format :markdown,
  :content/granularity :article,
@@ -773,36 +773,35 @@
    :article/title "Uygulanmayacak hükümler187",
    :article/path "articles/madde-105.md",
    :article/sha256
-   "29818f59fb956515b552c78af2cab064e88296abdf61d1b742f1b40bf26ee259"}
+   "cc754a47482a3004e42258585d6a0453ce915a9bb43ac73330cace35d3f592fd"}
   {:article/id "law/5510/article/106",
    :article/type :normal,
    :article/no "106",
-   :article/title "Yürürlükten kaldırılan hükümler",
+   :article/title nil,
    :article/path "articles/madde-106.md",
    :article/sha256
-   "83236b17126ab2fd40b2e8a982381077ca28090274e01679d46e42bc56433afd"}
+   "885800e3b05fd247f8a6aa27c64416189c11bf0bb939eff81637eb8556d60303"}
   {:article/id "law/5510/article/107",
    :article/type :normal,
    :article/no "107",
    :article/title nil,
    :article/path "articles/madde-107.md",
    :article/sha256
-   "719a6d925c6573164366aca1352188ed62a07a6e973ac2caeb5623b3c04f0f7c"}
+   "5bfe3bc409c185008c6ed49e5c689ca8280ab0317674b9e36c63b56ac912f7f9"}
   {:article/id "law/5510/article/1",
    :article/type :additional,
    :article/no "1",
-   :article/title
-   "Kuruma yapılan bazı bildirimlerin yeterli sayılması",
+   :article/title nil,
    :article/path "articles/ek-madde-001.md",
    :article/sha256
-   "c4b1a1a24b7d084a4f36195337fdde5985c72965c241ab1eb2e8c54b10671d36"}
+   "8c418c6e3ed8edc767b01fbdff2d70ccdeab5de4a836153cae5146d4cc2531dc"}
   {:article/id "law/5510/article/2",
    :article/type :additional,
    :article/no "2",
    :article/title nil,
    :article/path "articles/ek-madde-002.md",
    :article/sha256
-   "62df66f18be7be6c535bf859b4a36d97f448cd2dbc9b58d4c441013503cb68c2"}
+   "6c373927af7178decea565768499a279bb42d37fac84e8137eed611a07283dda"}
   {:article/id "law/5510/article/3",
    :article/type :additional,
    :article/no "3",
@@ -824,14 +823,14 @@
    "Tarım veya orman işlerinde hizmet akdiyle süreksiz olarak çalışanların sigortalılığı",
    :article/path "articles/ek-madde-005.md",
    :article/sha256
-   "c735133d159b37ffcf2b2179764361cdbd248fdfb8b3e089dcf4cc051bbcabcd"}
+   "9674089dc260ac4843672b44d419faa8e2fc3be2462bded41b0da4472a885544"}
   {:article/id "law/5510/article/6",
    :article/type :additional,
    :article/no "6",
-   :article/title "Bazı kısmi süreli çalışanların sigortalılıkları",
+   :article/title nil,
    :article/path "articles/ek-madde-006.md",
    :article/sha256
-   "4429ba900315c4e8202b580b5854cfbff809dfcf84b528e0a5e0c825c22be2f8"}
+   "9085d52121f147eb815ec160397f43e53849bae32c918adbdb24891a8e8828db"}
   {:article/id "law/5510/article/7",
    :article/type :additional,
    :article/no "7",
@@ -850,10 +849,10 @@
    :article/type :additional,
    :article/no "9",
    :article/title
-   "Ev hizmetlerinde çalışanların sigortalılığı ve konut kapıcılığı194",
+   "Ev hizmetlerinde çalışanların sigortalılığı ve konut kapıcılığı195",
    :article/path "articles/ek-madde-009.md",
    :article/sha256
-   "fd73cc3c013cdb7a3b9f08177535ae279459dff3035ea562aef6b7e55ae16706"}
+   "ed59eff927a0b35332bb1888f7961cfa5a391cacdc03516e620b71008287119d"}
   {:article/id "law/5510/article/10",
    :article/type :additional,
    :article/no "10",
@@ -916,14 +915,14 @@
    :article/title nil,
    :article/path "articles/ek-madde-018.md",
    :article/sha256
-   "7b89144a6eb09fb6daac82d028ab53000f96f8cfb55148018c1996b05da808cc"}
+   "526aa330f608e4aa6dcbe876ad294e3284a331b2a289d80d4bd8741b4e39bfc8"}
   {:article/id "law/5510/article/19",
    :article/type :additional,
    :article/no "19",
    :article/title nil,
    :article/path "articles/ek-madde-019.md",
    :article/sha256
-   "9a17db27ed54bf89b9582f8cfa681079fd1fa6969c18059aa648de35240bc8ae"}
+   "6f8497795f17765ae6cc73da87833116feb4b50d6d57734f16ee139ac0c024a3"}
   {:article/id "law/5510/article/20",
    :article/type :additional,
    :article/no "20",
@@ -937,7 +936,7 @@
    :article/title nil,
    :article/path "articles/ek-madde-021.md",
    :article/sha256
-   "143888995b8b440b31e14100757899ba616581988b7223e1524782b3b36a0643"}
+   "696e7eb282990a9334328097fbe97c202c5b8c0fd217aee6e43618c87de87cf3"}
   {:article/id "law/5510/article/22",
    :article/type :additional,
    :article/no "22",
@@ -976,17 +975,17 @@
   {:article/id "law/5510/article/3",
    :article/type :temporary,
    :article/no "3",
-   :article/title "Önceki mevzuat hükümlerinin uygulanması213",
+   :article/title "Önceki mevzuat hükümlerinin uygulanması214",
    :article/path "articles/gecici-madde-003.md",
    :article/sha256
-   "26536e437748f91740c392cf6b72d8a2e50e1b0343e1ad4bab7ccf670fd76b3f"}
+   "2ab216f7107a2c7adbd7ccc425ade70b6750644f28556360f543787d87d7133c"}
   {:article/id "law/5510/article/4",
    :article/type :temporary,
    :article/no "4",
    :article/title nil,
    :article/path "articles/gecici-madde-004.md",
    :article/sha256
-   "c9e3d122f3bd063f7630dc8ee616bb563581f8ffc7b6d80425a5b6e7f49eb0f5"}
+   "b88793ea928e90c9c3a18c30b69c86c136a22a0f7dba259b0341e8881ae4f0e6"}
   {:article/id "law/5510/article/5",
    :article/type :temporary,
    :article/no "5",
@@ -1018,31 +1017,31 @@
   {:article/id "law/5510/article/9",
    :article/type :temporary,
    :article/no "9",
-   :article/title "Emeklilik yaşına ilişkin bazı geçiş hükümleri216",
+   :article/title "Emeklilik yaşına ilişkin bazı geçiş hükümleri217",
    :article/path "articles/gecici-madde-009.md",
    :article/sha256
-   "de2cab84220396aa27f588b65125f7f86d2b09424691465fa44430730775d210"}
+   "25c8870a9ec9fba3c19d3c02c396a5b98e5fd60bce57eddd7b25bb07f6ca8bc1"}
   {:article/id "law/5510/article/10",
    :article/type :temporary,
    :article/no "10",
    :article/title nil,
    :article/path "articles/gecici-madde-010.md",
    :article/sha256
-   "4298860e59c0123ce8855648f304caeb4233899a7c082e6a2e935cde93614071"}
+   "c9bb5b2fdec721a2e780d0a1b19cde47168d5984e5e3e26a0dae3da0c117521e"}
   {:article/id "law/5510/article/11",
    :article/type :temporary,
    :article/no "11",
    :article/title nil,
    :article/path "articles/gecici-madde-011.md",
    :article/sha256
-   "d3067f0ddf60c5548101680fdbd30d8427241c1b942e945aba260b6d9078e7b9"}
+   "8b30fae3b36f2fac3735f124095f3bdb758bd44be3e80e043aa93b96afab656a"}
   {:article/id "law/5510/article/12",
    :article/type :temporary,
    :article/no "12",
    :article/title "Genel sağlık sigortası geçiş hükümleri",
    :article/path "articles/gecici-madde-012.md",
    :article/sha256
-   "cdedac37a93de5df9b95f82b4d086747bf060eba9ba7faf5ac35c9cc30351654"}
+   "b620d52e822aea8beaf4cd0b128ed99c4c4664236a6a5222f53a4fd728246e8d"}
   {:article/id "law/5510/article/13",
    :article/type :temporary,
    :article/no "13",
@@ -1057,49 +1056,49 @@
    "Sosyal güvenlik destek primine ilişkin geçiş hükümleri",
    :article/path "articles/gecici-madde-014.md",
    :article/sha256
-   "ee1bb313536c3c3f0dd56c5bd868abb675af7fd1370f9795ae6f4c4e65c3c279"}
+   "2f913fb60e31e530afddab3bc8ab9ee8af0e59d896a6507c7b4c1c28b50fd985"}
   {:article/id "law/5510/article/15",
    :article/type :temporary,
    :article/no "15",
-   :article/title "Prime esas kazancın beyanına ilişkin geçiş hükmü",
+   :article/title nil,
    :article/path "articles/gecici-madde-015.md",
    :article/sha256
-   "466552c9b8aa4e7a5f6dd535fb934b0bca62e309abafa2ddce2777b4ddf766fa"}
+   "f609f8a3653f0aa1d34dff772d02c9d3722ca9492aa1bd4a6e34e239f91cd34b"}
   {:article/id "law/5510/article/16",
    :article/type :temporary,
    :article/no "16",
    :article/title nil,
    :article/path "articles/gecici-madde-016.md",
    :article/sha256
-   "472997c465c0e618cdab9dcf96a9dd8445e3fccd11f8672c1a56fb173e4d688e"}
+   "1881fb081675f59e6271cbe7402496461f0421672ea2a380659b896a6b97ce7e"}
   {:article/id "law/5510/article/17",
    :article/type :temporary,
    :article/no "17",
    :article/title nil,
    :article/path "articles/gecici-madde-017.md",
    :article/sha256
-   "8ae2e03e3a8fc2f6b90638df66741fd5fbab3d4cd5bfd38a24f28ab117ddfbde"}
+   "37eb8a363ae3b91c0d7e0abbb5830e7455ee144e2e97a385dc78ed096a81446f"}
   {:article/id "law/5510/article/19",
    :article/type :temporary,
    :article/no "19",
    :article/title "Aylık alanlardan kesilecek sağlık sigortası primi",
    :article/path "articles/gecici-madde-019.md",
    :article/sha256
-   "80f9f4e48d0ad41db01ffa7c793ec7a0eb456cbc47578415e892f66706588554"}
+   "eac93a06fb971b3e3c484f9c9a104347c1ebd1611489fe62fdb17b39b981a3fc"}
   {:article/id "law/5510/article/20",
    :article/type :temporary,
    :article/no "20",
    :article/title nil,
    :article/path "articles/gecici-madde-020.md",
    :article/sha256
-   "81223a90f99399c3eeab5edf16df71ca75c74b194bc1bd0ac24a7a703d4524ae"}
+   "c616affece027fa7f3cbd3163f70048aa3479dc0bf9e51482aa53775a1c27b5d"}
   {:article/id "law/5510/article/21",
    :article/type :temporary,
    :article/no "21",
    :article/title nil,
    :article/path "articles/gecici-madde-021.md",
    :article/sha256
-   "ebd53692dc547066795206d6c01b1f42308c5f917dbee646da8c7030df1c634f"}
+   "f6e3c360320d499ff6d1511b3070187ad0277216117dfafbd030e5f7f698795f"}
   {:article/id "law/5510/article/22",
    :article/type :temporary,
    :article/no "22",
@@ -1171,14 +1170,14 @@
    :article/title nil,
    :article/path "articles/gecici-madde-031.md",
    :article/sha256
-   "ca380ff395313a7fc435046e0f32881bfc7f92746bf93688f657a2ebc3a3e9f2"}
+   "1b98326bc32341a80fb3f49a3279f0427211eddb964efbecb3037d2afef03f49"}
   {:article/id "law/5510/article/32",
    :article/type :temporary,
    :article/no "32",
    :article/title nil,
    :article/path "articles/gecici-madde-032.md",
    :article/sha256
-   "32cbbd8319e61c67b3078475d695304f0570781e30296e064681f3e452f97c95"}
+   "474db8531feacfec6423fc3e594d2cb4d70e51ca9d48cec35220233b25d3268c"}
   {:article/id "law/5510/article/33",
    :article/type :temporary,
    :article/no "33",
@@ -1206,28 +1205,28 @@
    :article/title nil,
    :article/path "articles/gecici-madde-036.md",
    :article/sha256
-   "e0d9374e0f55376530a953e09ba0f930b6661980960648a486049a08cc2fb309"}
+   "8e53f9555ceee72a5ef39d9b331c6552937572f1d78503fa58b13dfa2cfee869"}
   {:article/id "law/5510/article/37",
    :article/type :temporary,
    :article/no "37",
    :article/title nil,
    :article/path "articles/gecici-madde-037.md",
    :article/sha256
-   "9fbf3be9ec0ca5b94b50d4b3b3c149a5c9aa98a1ec77b71345e80d3ca07946b2"}
+   "7f46820e3321d6ccd8182aa6a76fb2217ac3de4efa423d28935c023cc9d2b28b"}
   {:article/id "law/5510/article/38",
    :article/type :temporary,
    :article/no "38",
    :article/title nil,
    :article/path "articles/gecici-madde-038.md",
    :article/sha256
-   "1f253f2486b2c55cde2ac4fa66c2017456356dbad685a08a29dcf17560492aae"}
+   "4ff12b7ba5bc86cab3fbd71808c843b4532015f64aac30127b1e8b096f38d642"}
   {:article/id "law/5510/article/39",
    :article/type :temporary,
    :article/no "39",
    :article/title nil,
    :article/path "articles/gecici-madde-039.md",
    :article/sha256
-   "923b53cd0453730dfe290758592131677b8319b395df170a1f1764b89b4539ac"}
+   "6cd77c76cc524c3f6eeef8462dfe66925c94bc81e3c88ddbd55168bb698ef8ed"}
   {:article/id "law/5510/article/40",
    :article/type :temporary,
    :article/no "40",
@@ -1241,7 +1240,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-041.md",
    :article/sha256
-   "e02c13499c6963a75dcd460b67a09a3471cf5979f29af543fc4e2ee37794adb8"}
+   "9fec0406d55d699bf650b83b3840c616fa9b77ff5f669dc1a0647341f9652324"}
   {:article/id "law/5510/article/42",
    :article/type :temporary,
    :article/no "42",
@@ -1255,14 +1254,14 @@
    :article/title nil,
    :article/path "articles/gecici-madde-043.md",
    :article/sha256
-   "208a5e631bccacb7d736a8b378eb182cd12578f1a067d41e37d87019d60d612d"}
+   "52b1c0528b2de16674fe844ba0284380ca3f69add2fa4eeb6b2883f39f3fc6c4"}
   {:article/id "law/5510/article/44",
    :article/type :temporary,
    :article/no "44",
    :article/title nil,
    :article/path "articles/gecici-madde-044.md",
    :article/sha256
-   "03b8f0c753afc8db2664e172982183c24f0d627e1ab58fa39d2b1af4f3087a52"}
+   "3dc8ea769a64fd59660c4ed6f71b38028dbd9f92da2f49bdf9c074991db2d066"}
   {:article/id "law/5510/article/45",
    :article/type :temporary,
    :article/no "45",
@@ -1326,7 +1325,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-053.md",
    :article/sha256
-   "dc9023f970d472db20c2d0f07c3bec95231d2ca26066ee349395ff3d42a469e5"}
+   "b370277ca12be4ecde6f9ae73d98889b87a8753d6ae33d7489195ff063889d96"}
   {:article/id "law/5510/article/54",
    :article/type :temporary,
    :article/no "54",
@@ -1375,7 +1374,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-060.md",
    :article/sha256
-   "8287da013827929585fab7f18748ebb9d47dc7ee2142f9b813f26f3b68b4b8ef"}
+   "3b7be99e222260e45cddff233dec59e833dc3ef396aff5ff9bc44457e5ec2d06"}
   {:article/id "law/5510/article/61",
    :article/type :temporary,
    :article/no "61",
@@ -1431,7 +1430,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-068.md",
    :article/sha256
-   "f484e844d12bf70394f136308551980b9fe52bc445f7f1e89874d87982487794"}
+   "2b0400247c915adea842b842becdf650682c4b8c5e8f63fe4996c6626b3b8e8c"}
   {:article/id "law/5510/article/69",
    :article/type :temporary,
    :article/no "69",
@@ -1452,7 +1451,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-071.md",
    :article/sha256
-   "57bdaafbb7bf534ca2297adaacd3498708996633e9096289cbdd02419c1606f2"}
+   "51f0dca14909cbbfda5a8dc46665ca5908454327dfad6614a15292bc1f954cf1"}
   {:article/id "law/5510/article/72",
    :article/type :temporary,
    :article/no "72",
@@ -1480,7 +1479,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-075.md",
    :article/sha256
-   "92d9f8a2c6639612b8523c11d972355ad7da7c56c57776589086bda659536d38"}
+   "d08228138d65c19578c068733e93a99763ca67f002e99fdc509b95bcbd7abcb0"}
   {:article/id "law/5510/article/76",
    :article/type :temporary,
    :article/no "76",
@@ -1550,7 +1549,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-084.md",
    :article/sha256
-   "5bba6a5f8d3b9980cff89deba26525158d0444d5187de0c7a98cd19975bcc25f"}
+   "8037dc1e7b069c20dcda7947e1e087f69d21913d932ff469d8f9b2e02314bb54"}
   {:article/id "law/5510/article/85",
    :article/type :temporary,
    :article/no "85",
@@ -1718,14 +1717,14 @@
    :article/title nil,
    :article/path "articles/gecici-madde-108.md",
    :article/sha256
-   "c3586250177543c383252ff9bb59bba621ddeaf38fba0374301b793e39c00744"}
+   "19607583a19109bb61807310b4c9f7a8412c7fb95232805df7b6274172f8454b"}
   {:article/id "law/5510/article/109",
    :article/type :temporary,
    :article/no "109",
    :article/title nil,
    :article/path "articles/gecici-madde-109.md",
    :article/sha256
-   "64f0f219b5e490561aed505afdd866f138a802058f3e0e596cd6dae39a8631d0"}
+   "5bff86ce4afb140d22c9f1032bce0a0e99adfa1586bd0f57890a6a7f4f466b3d"}
   {:article/id "law/5510/article/110",
    :article/type :temporary,
    :article/no "110",
@@ -1747,6 +1746,20 @@
    :article/path "articles/gecici-madde-112.md",
    :article/sha256
    "094de512f24ada51ea002bf6507979c25378f61fc6cc7874a9cca5acf1d742d7"}
+  {:article/id "law/5510/article/113",
+   :article/type :temporary,
+   :article/no "113",
+   :article/title nil,
+   :article/path "articles/gecici-madde-113.md",
+   :article/sha256
+   "43e3cfd4521600dd5387de5a1a5061f91ac03a624f88c790bc5e8583656d8770"}
+  {:article/id "law/5510/article/114",
+   :article/type :temporary,
+   :article/no "114",
+   :article/title nil,
+   :article/path "articles/gecici-madde-114.md",
+   :article/sha256
+   "24ab83bc47e0232d4ebacc91732349324a5683a949a780bc16eab2b70fd40c24"}
   {:article/id "law/5510/article/108",
    :article/type :normal,
    :article/no "108",

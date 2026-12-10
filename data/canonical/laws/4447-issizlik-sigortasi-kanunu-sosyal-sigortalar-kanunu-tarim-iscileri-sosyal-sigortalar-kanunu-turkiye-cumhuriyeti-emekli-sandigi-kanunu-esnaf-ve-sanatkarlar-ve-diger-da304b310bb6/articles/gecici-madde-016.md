@@ -11,14 +11,14 @@ kişilerin veya bunlara bağlı müstakil bütçeli ve kamu tüzel kişiliğini 
 Güvenlik Kurumuna bağlı tahsil dairelerince 6183 sayılı Kanun kapsamında takip edilen
 işsizlik sigortası prim borçlarına karşılık, mülkiyeti bu idarelere ait ve üzerinde herhangi bir
 takyidat bulunmayan taşınmazlardan Kurum tarafından uygun görülenler Sosyal Güvenlik
+
+34 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 Kurumunun görevlendireceği üç temsilci ile taşınmazın bulunduğu yerdeki defterdarlık
 tarafından görevlendirilecek iki temsilciden oluşan komisyon tarafından ve gerektiğinde
 bilirkişi mütalaası alınmak suretiyle takdir edilecek değeri üzerinden, borçlu kurumun da
 uygun görüşü alınarak Kurum bütçesinin gelir ve gider hesaplarıyla ilişkilendirilmeksizin
 Kurumca satın alınabilir.
-
-33 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 Bu idarelerin satın alınan taşınmazlarının tapu işlemlerine esas olan ve birinci fıkrada
 belirtilen şekilde tespit edilen değerine eşit tutarda Kuruma ait olan ve Sosyal Güvenlik
 Kurumuna bağlı tahsil dairelerince 6183 sayılı Kanun kapsamında takip edilen işsizlik sigortası

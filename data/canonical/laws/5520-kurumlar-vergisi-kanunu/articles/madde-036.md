@@ -3,7 +3,7 @@
 3/6/1949 tarihli ve 5422 sayılı Kurumlar Vergisi Kanunu ile ek ve
 değişiklikleri yürürlükten kaldırılmıştır.
 
-BEŞİNCİ KISIM59
+BEŞİNCİ KISIM60
 Yerel ve Küresel Asgari Tamamlayıcı Kurumlar Vergisi ve Geçici Maddeler
 
 BİRİNCİ BÖLÜM

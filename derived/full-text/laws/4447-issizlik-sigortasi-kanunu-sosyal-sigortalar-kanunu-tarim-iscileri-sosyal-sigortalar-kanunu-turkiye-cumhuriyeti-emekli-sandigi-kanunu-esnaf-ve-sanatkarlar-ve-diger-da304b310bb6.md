@@ -1152,9 +1152,9 @@ Bu maddede düzenlenen teşvik, 5510 sayılı Kanun kapsamında bulunanlarla ayn
 statülerine tabi personeli için de uygulanır.
 Fondan karşılanan prim tutarları, gelir ve kurumlar vergisi uygulamalarında gider veya
 maliyet unsuru olarak dikkate alınmaz.
-(Değişik fıkra: 25/1/2024-7495/2 md.) Bu madde hükümleri 31/12/2025 tarihine
+(Değişik fıkra: 25/1/2024-7495/2 md.) Bu madde hükümleri 31/12/2028 tarihine
 kadar uygulanmaya devam edilir. Cumhurbaşkanı, bu maddenin uygulanma süresini
-31/12/2026 tarihine kadar uzatmaya yetkilidir.
+31/12/2029 tarihine kadar uzatmaya yetkilidir.32
 Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlık tarafından belirlenir.
 
 GEÇİCİ MADDE 11
@@ -1196,6 +1196,10 @@ Ayrıca, aynı mevkide faaliyette bulunan ve bu maddenin yayımı tarihinden ön
 sayılı Kanunun 25 inci maddesi gereği kapalı olan diğer işyerlerinde çalışan ve 28/10/2014
 tarihi itibarıyla 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (a) bendi
 kapsamındaki sigortalılara; işverenin başka bir iş verip vermediğine bakılmaksızın kanuni ve
+
+32 3/12/2026 tarihli ve 7599 sayılı Kanunun 3 üncü maddesi ile bu fıkrada yer alan “31/12/2025”
+ibaresi “31/12/2028” şeklinde ve “31/12/2026” ibaresi “31/12/2029” şeklinde değiştirilmiştir.
+
 özel kesintileri hariç ödenmeyen net ücretleri, işyerlerinin kapalı olduğu dönemle sınırlı
 olmak, bu maddenin yayımı tarihini takip eden aydan başlamak ve üç ayı geçmemek üzere
 Fondan aylık olarak ödenir ve yapılan bu ödemeler yasal faiz uygulanmak suretiyle
@@ -1215,7 +1219,7 @@ Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlık tarafından belirl
 
 GEÇİCİ MADDE 15
 
-(Ek: 4/4/2015-6645/28 md.)32
+(Ek: 4/4/2015-6645/28 md.)33
 18 yaşından büyük, 29 yaşından küçük olanlardan Türkiye İş Kurumu tarafından
 31/12/2016 tarihine kadar başlatılan işbaşı eğitim programlarını tamamlayanların;
 a) Programın bitimini müteakip en geç üç ay içinde programı tamamladıkları meslek
@@ -1234,16 +1238,16 @@ gösteren işyerleri, işkollarına göre Avrupa Topluluğu Ekonomik Faaliyetler
 Sınıflaması dikkate alınarak Bakanlık tarafından belirlenir.
 İşveren hissesine ait primlerin Fondan karşılanabilmesi için işverenlerin çalıştırdıkları
 sigortalılarla ilgili olarak; 5510 sayılı Kanun uyarınca aylık prim ve hizmet belgelerini yasal
+
+33 20/12/2016 tarihli ve 2016/9643 sayılı Bakanlar Kurulu Kararı eki Karar ile bu maddenin
+uygulanma süresi 31/12/2017 tarihine kadar uzatılmış olup daha sonra; 25/12/2017 tarihli ve
+2017/11174 sayılı Bakanlar Kurulu Kararı eki Karar ile bu maddenin uygulanma süresi 31/12/2018
+tarihine kadar uzatılmıştır.
 süresi içinde Sosyal Güvenlik Kurumuna vermesi, sigortalıların tamamına ait sigorta
 primlerinin sigortalı hissesine isabet eden tutarı ile Hazine ve Fon tarafından karşılanmayan
 işveren hissesine ait tutarı yasal süresi içinde ödemesi ve kapsama giren sigortalının işe
 alındığı işyerinden dolayı Sosyal Güvenlik Kurumuna prim, idari para cezası ve bunlara
 ilişkin gecikme cezası ve gecikme zammı borcu bulunmaması şarttır.
-
-32 20/12/2016 tarihli ve 2016/9643 sayılı Bakanlar Kurulu Kararı eki Karar ile bu maddenin
-uygulanma süresi 31/12/2017 tarihine kadar uzatılmış olup daha sonra; 25/12/2017 tarihli ve
-2017/11174 sayılı Bakanlar Kurulu Kararı eki Karar ile bu maddenin uygulanma süresi 31/12/2018
-tarihine kadar uzatılmıştır.
 Sosyal Güvenlik Kurumuna olan prim, idari para cezası ve bunlara ilişkin gecikme
 cezası ve gecikme zammı borçlarının 6183 sayılı Kanunun 48 inci maddesine göre tecil ve
 taksitlendirilmiş veya ilgili diğer kanunlar uyarınca prim borçlarının yeniden yapılandırılmış
@@ -1261,7 +1265,7 @@ uygulanmaz.
 Fondan karşılanan prim tutarları, gelir ve kurumlar vergisi uygulamalarında gider veya
 maliyet unsuru olarak dikkate alınmaz.
 Cumhurbaşkanı, birinci fıkrada belirtilen tarihi birer yıl süreyle ve en çok 31/12/2018’e
-kadar ertelemeye yetkilidir.33
+kadar ertelemeye yetkilidir.34
 Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlık tarafından belirlenir.
 
 GEÇİCİ MADDE 16
@@ -1277,14 +1281,14 @@ kişilerin veya bunlara bağlı müstakil bütçeli ve kamu tüzel kişiliğini 
 Güvenlik Kurumuna bağlı tahsil dairelerince 6183 sayılı Kanun kapsamında takip edilen
 işsizlik sigortası prim borçlarına karşılık, mülkiyeti bu idarelere ait ve üzerinde herhangi bir
 takyidat bulunmayan taşınmazlardan Kurum tarafından uygun görülenler Sosyal Güvenlik
+
+34 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 Kurumunun görevlendireceği üç temsilci ile taşınmazın bulunduğu yerdeki defterdarlık
 tarafından görevlendirilecek iki temsilciden oluşan komisyon tarafından ve gerektiğinde
 bilirkişi mütalaası alınmak suretiyle takdir edilecek değeri üzerinden, borçlu kurumun da
 uygun görüşü alınarak Kurum bütçesinin gelir ve gider hesaplarıyla ilişkilendirilmeksizin
 Kurumca satın alınabilir.
-
-33 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 Bu idarelerin satın alınan taşınmazlarının tapu işlemlerine esas olan ve birinci fıkrada
 belirtilen şekilde tespit edilen değerine eşit tutarda Kuruma ait olan ve Sosyal Güvenlik
 Kurumuna bağlı tahsil dairelerince 6183 sayılı Kanun kapsamında takip edilen işsizlik sigortası
@@ -1361,22 +1365,22 @@ belirlemeye Maliye Bakanlığı yetkilidir.
 
 GEÇİCİ MADDE 19
 
-(Ek: 21/3/2018-7103/42 md.)3435
+(Ek: 21/3/2018-7103/42 md.)3536
 Kuruma kayıtlı işsizler arasından 1/1/2018 ila 31/12/2020 tarihleri arasında özel sektör
 işverenlerince 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (a) bendi
+
+35 Bu madde kapsamında bilişim sektöründe prim desteğinden yararlanacak işyerlerinin belirlenmesi
+ile ilgili olarak 20/6/2018 tarihli ve 30454 (Mükerrer) sayılı Resmi Gazete’de yayımlanan 9/4/2018
+tarihli ve 2018/11969 sayılı Bakanlar Kurulu Kararı Eki Karara bakınız.
+36 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3248 sayılı Cumhurbaşkanı Kararı
+ile bu maddenin birinci ve onuncu fıkralarında yer alan 31/12/2020 tarihlerinin 31/12/2022 tarihine
+ve ikinci fıkrada yer alan 2020 yılının 2022 yılına kadar uzatılmasına karar verilmiştir.
 kapsamında işe alınanların; işe girdikleri aydan önceki üç aylık sürede toplam on günden
 fazla 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (a) ve (c) bentleri kapsamında
 Sosyal Güvenlik Kurumuna bildirilmemiş olmaları ve isteğe bağlı sigortalılık hariç 5510
 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (b) bendi kapsamında sigortalı
 olmamaları, işe alındıkları yıldan bir önceki takvim yılında işe alındıkları işyerinden bildirilen
 aylık prim ve hizmet belgelerindeki veya muhtasar ve prim hizmet beyannamelerindeki
-
-34 Bu madde kapsamında bilişim sektöründe prim desteğinden yararlanacak işyerlerinin belirlenmesi
-ile ilgili olarak 20/6/2018 tarihli ve 30454 (Mükerrer) sayılı Resmi Gazete’de yayımlanan 9/4/2018
-tarihli ve 2018/11969 sayılı Bakanlar Kurulu Kararı Eki Karara bakınız.
-35 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3248 sayılı Cumhurbaşkanı Kararı
-ile bu maddenin birinci ve onuncu fıkralarında yer alan 31/12/2020 tarihlerinin 31/12/2022 tarihine
-ve ikinci fıkrada yer alan 2020 yılının 2022 yılına kadar uzatılmasına karar verilmiştir.
 sigortalı sayısının ortalamasına ilave olmaları kaydıyla, işyerinin imalat veya bilişim
 sektöründe faaliyet göstermesi halinde ilgili döneme ait günlük brüt asgarî ücretin sigortalının
 prim ödeme gün sayısıyla çarpımı sonucu bulunacak tutarı geçmemek üzere, sigortalının 5510
@@ -1393,7 +1397,7 @@ itibarıyla 18 yaşından büyük kadın, 18 yaşından büyük 25 yaşından k�
 ile Kuruma engelli olarak kayıtlı sigortalılar için 18 ay olarak uygulanır.
 Birinci fıkrada belirtilen bilişim sektöründe destekten yararlanacak işyerlerini, NACE
 Rev.2 Ekonomik Faaliyet Sınıflamasında belirtilen işkolları arasından belirlemeye Cumhurbaşkanı
-yetkilidir.36
+yetkilidir.37
 İşyeri ile ilgili aylık prim ve hizmet belgelerinin veya muhtasar ve prim hizmet
 beyannamelerinin yasal süresi içerisinde verilmemesi, primlerin yasal süresinde ödenmemesi ve
 Sosyal Güvenlik Kurumuna prim, idari para cezası ve bunlara ilişkin gecikme cezası ve gecikme
@@ -1411,15 +1415,15 @@ gecikme zammıyla birlikte geri alınır.
 Mahkeme kararıyla veya yapılan kontrol ve denetimlerde çalıştırdığı kişileri sigortalı
 olarak bildirmediği veya bildirilen sigortalıyı fiilen çalıştırmadığı tespit edilen işyerleri
 hakkında, 5510 sayılı Kanunun ek 14 üncü maddesi uyarınca işlem yapılır.
+
+37 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 Bu maddede belirtilen şartların sağlanması kaydıyla ikinci fıkrada belirtilen
 yararlanma süresini aşmamak üzere, destekten yararlanılmış olan sigortalının destek süresini
 tamamlamadan işten ayrılıp yeniden işe başlaması halinde, söz konusu sigortalıdan dolayı
 yeniden işe başladığı tarihteki durumu dikkate alınarak ikinci fıkrada belirtilen sürelerden
 kalan süre kadar bu destekten yararlanmaya devam edilir.
 Bu madde kapsamında Fon tarafından işverene sağlanan, sigortalı hissesine karşılık
-
-36 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 gelen destek tutarının sigortalıya ödenmesi işverenden talep edilemez.
 Bu madde hükümleri; 5335 sayılı Kanunun 30 uncu maddesinin ikinci fıkrası
 kapsamına giren kurum ve kuruluşlara ait işyerleri ile 2886 sayılı Kanuna, 4734 sayılı Kanuna
@@ -1485,7 +1489,7 @@ Bu maddeyle sağlanan prim ve ücret desteği 2018 yılı Aralık ayı/dönemini
 üzere, sigortalının işe alındığı ayı takip eden ilk aydan başlamak üzere her ikinci ay için uygulanır.
 Bu madde kapsamına giren işyerleri en fazla iki sigortalı için destekten yararlanır.
 İşyerlerinde destekten yararlanılacak azami sigortalı sayısını değiştirmeye ve destekten
-yararlanılacak toplam sigortalı sayısını belirlemeye Cumhurbaşkanı yetkilidir.37
+yararlanılacak toplam sigortalı sayısını belirlemeye Cumhurbaşkanı yetkilidir.38
 İşyeri ile ilgili aylık prim ve hizmet belgelerinin veya muhtasar ve prim hizmet
 beyannamelerinin yasal süresi içerisinde verilmemesi, primlerin yasal süresinde ödenmemesi ve
 Sosyal Güvenlik Kurumuna prim, idari para cezası ve bunlara ilişkin gecikme cezası ve
@@ -1494,14 +1498,14 @@ Ancak Sosyal Güvenlik Kurumuna olan prim, idari para cezası ve bunlara ilişki
 cezası ve gecikme zammı borçlarını 6183 sayılı Kanunun 48 inci maddesine göre tecil ettiren ve
 taksitlendiren veya ilgili diğer kanunlar uyarınca yapılandıran işverenler bu taksitlendirme veya
 yapılandırma devam ettiği sürece bu madde hükmünden yararlandırılır.
+
+38 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 Bu madde kapsamında destekten yararlanılmış olan sigortalının işten ayrılıp yeniden
 işe başlaması halinde, bu maddede belirtilen şartların sağlanması kaydıyla 2018 yılı Aralık
 ayı/dönemini geçmemek üzere söz konusu sigortalıdan dolayı bu destekten yararlanılır.
 Bu madde kapsamında Fon tarafından işverene sağlanan, sigortalı hissesine karşılık
 gelen destek tutarının sigortalıya ödenmesi işverenden talep edilemez.
-
-37 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 2018 yılında 5510 sayılı Kanun kapsamına alınan işyerleri ile daha önce Kanun
 kapsamına alındığı halde 2017 yılında Sosyal Güvenlik Kurumuna aylık prim ve hizmet
 belgesi veya muhtasar ve prim hizmet beyannamesi vermeyen ve 2018 yılında ilk defa
@@ -1534,18 +1538,18 @@ Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlık tarafından belirl
 
 GEÇİCİ MADDE 21
 
-(Ek: 21/3/2018-7103/44 md.)38
+(Ek: 21/3/2018-7103/44 md.)39
 Bu Kanunun geçici 19 uncu ve geçici 20 nci maddeleri kapsamında işe alınanların
 ücretlerinin, ilgili yılda uygulanan asgarî ücretin aylık brüt tutarının prim ödeme gün sayısına
+
+39 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3248 sayılı Cumhurbaşkanı Kararı
+ile bu maddenin üçüncü fıkrasında yer alan 2020 yılının 2022 yılına kadar ve yedinci fıkrasında yer
+alan 31/12/2020 tarihinin 31/12/2022 tarihine kadar uzatılmasına karar verilmiştir.
 isabet eden tutarı üzerinden hesaplanan gelir vergisinin asgarî geçim indirimi uygulandıktan sonra
 kalan kısmı, verilecek muhtasar beyanname üzerinden tahakkuk eden vergiden terkin edilir.
 Bu madde kapsamında yapılan ücret ödemelerine ilişkin düzenlenen kâğıtlara ait
 damga vergisinin aylık brüt asgarî ücretin prim ödeme gün sayısına isabet eden kısmı beyan
 edilmez ve ödenmez.
-
-38 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3248 sayılı Cumhurbaşkanı Kararı
-ile bu maddenin üçüncü fıkrasında yer alan 2020 yılının 2022 yılına kadar ve yedinci fıkrasında yer
-alan 31/12/2020 tarihinin 31/12/2022 tarihine kadar uzatılmasına karar verilmiştir.
 Bu maddeyle sağlanan vergi teşvikleri 2020 yılı Aralık ayı aşılmamak üzere, teşvik
 kapsamına giren çalışanlar için 12 ay süreyle uygulanır. Ancak bu süre; işe giriş tarihi itibarıyla
 teşvik kapsamına giren; 18 yaşından büyük kadın, 18 yaşından büyük 25 yaşından küçük erkek
@@ -1584,14 +1588,7 @@ GEÇİCİ MADDE 22
 
 (Ek:25/3/2020-7226/17 md.)
 Ek 6 ncı madde hükümleri ile 5510 sayılı Kanundaki Esnaf Ahilik Sandığına ilişkin
-hükümler 1/1/2028 tarihine kadar uygulanmaz.394041
-
-39 11/11/2020 tarihli ve 7256 sayılı Kanunun 9 uncu maddesiyle bu fıkrada yer alan “1/1/2021”
-ibaresi “31/12/2023” şeklinde değiştirilmiştir.
-40 27/12/2023 tarihli ve 7491 sayılı Kanunun 84 üncü maddesi ile bu fıkrada yer alan “31/12/2023”
-ibaresi “31/12/2024” şeklinde değiştirilmiştir.
-41 25/12/2024 tarihli ve 7537 sayılı Kanunun 24 üncü maddesiyle, bu fıkrada yer alan “31/12/2024” ibaresi
-“1/1/2028” şeklinde değiştirilmiştir.
+hükümler 1/1/2028 tarihine kadar uygulanmaz.404142
 
 GEÇİCİ MADDE 23
 
@@ -1608,10 +1605,10 @@ Bu madde kapsamında kısa çalışma uygulamasından yararlanabilmek için, iş
 kısa çalışma uygulanan dönemde 4857 sayılı Kanunun 25 inci maddesinin birinci fıkrasının
 (II) numaralı bendinde yer alan sebepler hariç olmak kaydıyla işveren tarafından işçi
 çıkarılmaması gerekir. Bu madde kapsamında yapılan başvurular, uygunluk tespitleri hariç
-olmak üzere başvuru tarihinden itibaren 60 gün içinde sonuçlandırılır.42
+olmak üzere başvuru tarihinden itibaren 60 gün içinde sonuçlandırılır.43
 Bu madde kapsamında yapılan başvuru tarihini ve/veya kısa çalışma ödeneğinin
 süresini sektörel olarak ayrı ayrı veya bir bütün olarak 30/6/2021 tarihine kadar uzatmaya ve
-birinci fıkrada belirlenen günleri farklılaştırmaya Cumhurbaşkanı yetkilidir.4344
+birinci fıkrada belirlenen günleri farklılaştırmaya Cumhurbaşkanı yetkilidir.4445
 
 GEÇİCİ MADDE 24
 
@@ -1624,21 +1621,24 @@ kapsamında iş sözleşmesi feshedilen ve bu Kanunun diğer hükümlerine göre
 aylığı almamak kaydıyla ve 4857 sayılı Kanunun geçici 10 uncu maddesinde yer alan fesih
 yapılamayacak süreyi geçmemek üzere, bu süre içinde ücretsiz izinde bulundukları veya işsiz
 kaldıkları süre kadar, Fondan günlük 39,24 Türk lirası nakdi ücret desteği verilir. Yapılan
-ödemelerden damga vergisi hariç herhangi bir kesinti yapılamaz.45
+
+40 11/11/2020 tarihli ve 7256 sayılı Kanunun 9 uncu maddesiyle bu fıkrada yer alan “1/1/2021”
+ibaresi “31/12/2023” şeklinde değiştirilmiştir.
+41 27/12/2023 tarihli ve 7491 sayılı Kanunun 84 üncü maddesi ile bu fıkrada yer alan “31/12/2023”
+ibaresi “31/12/2024” şeklinde değiştirilmiştir.
+42 25/12/2024 tarihli ve 7537 sayılı Kanunun 24 üncü maddesiyle, bu fıkrada yer alan “31/12/2024” ibaresi
+“1/1/2028” şeklinde değiştirilmiştir.
+43 16/4/2020 tarihli ve 7244 sayılı Kanunun 6 ncı maddesiyle, bu fıkranın son cümlesine “başvurular,”
+ibaresinden sonra gelmek üzere “uygunluk tespitleri hariç olmak üzere” ibaresi eklenmiştir.
+44 23/7/2020 tarihli ve 7252 sayılı Kanunun 3 üncü maddesiyle, bu fıkraya “başvuru tarihini”
+ibaresinden sonra gelmek üzere “ve/veya kısa çalışma ödeneğinin süresini sektörel olarak ayrı ayrı
+veya bir bütün olarak” ibaresi eklenmiştir.
+45 11/11/2020 tarihli ve 7256 sayılı Kanunun 10 uncu maddesiyle bu fıkrada yer alan 31/12/2020”
+ibaresi “30/6/2021” şeklinde değiştirilmiştir.
+ödemelerden damga vergisi hariç herhangi bir kesinti yapılamaz.46
 (Ek ikinci fıkra:15/4/2021-7316/6 md.) Birinci fıkra ile geçici 27 nci maddenin
 birinci fıkrasının (b) bendi ve geçici 28 inci maddenin ikinci fıkrası kapsamında yer alan
 tutarlar 2021 yılı Nisan ayı ve sonrası için günlük 50 Türk lirası olarak uygulanır ve bu
-
-42 16/4/2020 tarihli ve 7244 sayılı Kanunun 6 ncı maddesiyle, bu fıkranın son cümlesine “başvurular,”
-ibaresinden sonra gelmek üzere “uygunluk tespitleri hariç olmak üzere” ibaresi eklenmiştir.
-43 23/7/2020 tarihli ve 7252 sayılı Kanunun 3 üncü maddesiyle, bu fıkraya “başvuru tarihini”
-ibaresinden sonra gelmek üzere “ve/veya kısa çalışma ödeneğinin süresini sektörel olarak ayrı ayrı
-veya bir bütün olarak” ibaresi eklenmiştir.
-44 11/11/2020 tarihli ve 7256 sayılı Kanunun 10 uncu maddesiyle bu fıkrada yer alan 31/12/2020”
-ibaresi “30/6/2021” şeklinde değiştirilmiştir.
-45 13/1/2021 tarihli ve 31363 sayılı Resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı
-ile bu fıkrada belirtilen destek tutarlarının, 2021 yılı Ocak döneminden itibaren geçerli olmak üzere
-asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
 kapsamda 30/4/2021 tarihinden sonra yapılan ödemelerden damga vergisi dâhil herhangi bir
 kesinti yapılamaz. NACE Rev.2 Ekonomik Faaliyet Sınıflamasına göre 56 kodunda faaliyet
 gösteren işyerleri ile 61.90.05, 85.51.03, 93.11.01, 93.12.07, 93.13.01, 93.19.05, 93.21.01,
@@ -1652,7 +1652,7 @@ işçinin fiilen çalıştırıldığının tespiti halinde işverene, bu şekil
 çalıştırıldığı her ay için ayrı ayrı olmak üzere fiilin işlendiği tarihteki 4857 sayılı Kanunun 39
 uncu maddesince belirlenen aylık brüt asgari ücret tutarında çalışma ve iş kurumu il
 müdürlüklerince idari para cezası uygulanır ve ödenen nakdi ücret desteği ödeme tarihinden
-itibaren işleyecek kanuni faizi ile birlikte işverenden tahsil edilir.46
+itibaren işleyecek kanuni faizi ile birlikte işverenden tahsil edilir.47
 Bu madde kapsamında nakdi ücret desteğinden yararlananlardan 5510 sayılı Kanuna
 göre genel sağlık sigortalısı veya genel sağlık sigortalısının bakmakla yükümlü olduğu kişi
 kapsamına girmeyenler, aynı Kanunun 60 ıncı maddesinin birinci fıkrasının (g) bendi
@@ -1676,14 +1676,17 @@ GEÇİCİ MADDE 26
 Geçici 23 üncü madde kapsamında, 1/7/2020 tarihinden önce kısa çalışma başvurusunda
 bulunmuş olan özel sektör işyerlerinde kısa çalışma ödeneğinden yararlanan sigortalıların;
 işyerindeki kısa çalışmanın sona ermesi ve aynı işyerinde haftalık normal çalışma sürelerine
+
+46 13/1/2021 tarihli ve 31363 sayılı Resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı
+ile bu fıkrada belirtilen destek tutarlarının, 2021 yılı Ocak döneminden itibaren geçerli olmak üzere
+asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
+47 15/4/2021 tarihli ve 7316 sayılı Kanunun 6 ncı maddesiyle, bu fıkrada yer alan “Birinci fıkra”
+ibaresi “Bu madde” şeklinde değiştirilmiştir.
 dönmeleri durumunda, 31/12/2020 tarihini geçmemek üzere kısa çalışmanın sona erdiği tarihi
 takip eden aydan itibaren üç ay süreyle, 5510 sayılı Kanunun 82 nci maddesi uyarınca belirlenen
 prime esas kazanç alt sınırı üzerinden hesaplanan sigortalı ve işveren hissesi primlerinin tamamı
 tutarında, her ay bu işverenlerin Sosyal Güvenlik Kurumuna ödeyecekleri tüm primlerden mahsup
-
-46 15/4/2021 tarihli ve 7316 sayılı Kanunun 6 ncı maddesiyle, bu fıkrada yer alan “Birinci fıkra”
-ibaresi “Bu madde” şeklinde değiştirilmiştir.
-edilmek suretiyle işverene prim desteği sağlanır ve destek tutarı Fondan karşılanır.47
+edilmek suretiyle işverene prim desteği sağlanır ve destek tutarı Fondan karşılanır.48
 Geçici 24 üncü madde kapsamında, 1/7/2020 tarihinden önce başvuruda bulunarak
 nakdi ücret desteğinden yararlandırılan sigortalının haftalık normal çalışma süresine dönmesi
 durumunda, işveren söz konusu sigortalı için birinci fıkra kapsamındaki destekten ilgili
@@ -1714,19 +1717,16 @@ Fondan bu madde kapsamında karşılanan tutarlar, gelir ve kurumlar vergisi
 uygulamalarında gelir, gider veya maliyet unsuru olarak dikkate alınmaz.
 Cumhurbaşkanı, birinci fıkrada yer alan üç aylık süreyi sektörel olarak ayrı ayrı veya bir
 bütün olarak altı aya kadar uzatmaya ve 31/12/2020 tarihini 30/6/2021 tarihine kadar uzatmaya
-yetkilidir.48
+
+48 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3246 sayılı Cumhurbaşkanı Kararı
+ile bu fıkrada yer alan üç aylık sürenin altı aya ve 31/12/2020 tarihinin 30/6/2021 tarihine kadar
+uzatılmasına karar verilmiştir.
+yetkilidir.49
 Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlık tarafından belirlenir.
 
 GEÇİCİ MADDE 27
 
 (Ek:11/11/2020-7256/12 md.)
-
-47 2/12/2020 tarihli ve 31322 sayılı Resmî Gazete’de yayımlanan 3246 sayılı Cumhurbaşkanı Kararı
-ile bu fıkrada yer alan üç aylık sürenin altı aya ve 31/12/2020 tarihinin 30/6/2021 tarihine kadar
-uzatılmasına karar verilmiştir.
-48 11/11/2020 tarihli ve 7256 sayılı Kanunun 11 inci maddesiyle bu fıkraya “altı aya kadar uzatmaya”
-ibaresinden sonra gelmek üzere “ve 31/12/2020 tarihini 30/6/2021 tarihine kadar uzatmaya” ibaresi
-eklenmiştir.
 1/10/2020 tarihi itibarıyla Sosyal Güvenlik Kurumuna bildirilen aylık prim ve hizmet
 belgelerinde veya muhtasar ve prim hizmet beyannamelerinde kayıtlı olanlar, sosyal güvenlik
 kuruluşlarından emeklilik veya yaşlılık aylığı almakta olanlar ile yabancılar hariç; 4857 sayılı
@@ -1739,7 +1739,7 @@ erenler ile hizmetleri Sosyal Güvenlik Kurumuna bildirilmeksizin bu maddenin y�
 girdiği tarih itibarıyla istihdam edilmeye devam edilmekte olanların, iş veya hizmet
 sözleşmelerinin sona erdiği ya da hâlihazırda çalışmakta oldukları en son özel sektör işverenine
 bu maddenin yürürlüğe girdiği tarihi takip eden 30 gün içerisinde başvuruda bulunmaları ve
-işveren tarafından; 49
+işveren tarafından; 50
 a) Fiilen çalıştırılmaları hâlinde, prim ödeme gün sayılarının 44,15 Türk lirası ile
 çarpımı sonucu bulunacak tutar 4857 sayılı Kanunun geçici 10 uncu maddesinde yer alan fesih
 yapılamayacak süreyi geçmemek üzere her ay bu işverenlerin Sosyal Güvenlik Kurumuna
@@ -1758,6 +1758,13 @@ olmak üzere fiilin işlendiği tarihteki 4857 sayılı Kanunun 39 uncu maddesin
 aylık brüt asgari ücret tutarında çalışma ve iş kurumu il müdürlüklerince idari para cezası
 uygulanır ve ödenen nakdi ücret desteği ödeme tarihinden itibaren işleyecek kanuni faizi ile
 birlikte işverenden tahsil edilir.
+
+49 11/11/2020 tarihli ve 7256 sayılı Kanunun 11 inci maddesiyle bu fıkraya “altı aya kadar uzatmaya”
+ibaresinden sonra gelmek üzere “ve 31/12/2020 tarihini 30/6/2021 tarihine kadar uzatmaya” ibaresi
+eklenmiştir.
+50 13/1/2021 tarihli ve 31363 sayılı Resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı
+ile bu fıkranın (a), (b) ve (c) bentlerinde belirtilen destek tutarlarının, 2021 yılı Ocak döneminden
+itibaren geçerli olmak üzere asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
 c) Başvurusunun kabul edilmediğini Kuruma bildirenler için hanesinde sosyal
 güvenlik kuruluşlarından gelir ya da aylık alan, kısa çalışma ödeneğinden ya da işsizlik
 ödeneğinden faydalanan veya 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (a)
@@ -1765,10 +1772,6 @@ bendi, (b) bendi ve (c) bendi kapsamında sigortalı olan veya 506 sayılı Kanu
 maddesi kapsamındaki sandıklara tabi olarak çalışan ile düzenli sosyal yardım alan
 bulunmamak şartlarını sağlayanlara 29/5/1986 tarihli ve 3294 sayılı Sosyal Yardımlaşma ve
 Dayanışmayı Teşvik Kanunu kapsamında yapılacak değerlendirme göz önüne alınarak 4857
-
-49 13/1/2021 tarihli ve 31363 sayılı Resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı
-ile bu fıkranın (a), (b) ve (c) bentlerinde belirtilen destek tutarlarının, 2021 yılı Ocak döneminden
-itibaren geçerli olmak üzere asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
 sayılı Kanunun geçici 10 uncu maddesinde yer alan fesih yapılamayacak süreyi geçmemek
 üzere Fondan hane başına günlük 34,34 Türk lirası destek verilir.
 Bu madde uyarınca destekten yararlananlar, geçici 28 inci maddede düzenlenen
@@ -1832,7 +1835,7 @@ hâlinde, prim ödeme gün sayısının 44,15 Türk lirası ile çarpımı sonuc
 sayılı Kanunun geçici 10 uncu maddesinde yer alan fesih yapılamayacak süreyi geçmemek üzere,
 her ay bu işverenlerin Sosyal Güvenlik Kurumuna ödeyecekleri tüm primlerden mahsup edilmek
 suretiyle işverene Fondan destek sağlanır. Bu maddeyle sağlanan destekten yararlananlar geçici
-27 nci maddede düzenlenen destekten yararlanamaz.50
+27 nci maddede düzenlenen destekten yararlanamaz.51
 Bu madde kapsamında işe başlatılıp 4857 sayılı Kanunun geçici 10 uncu maddesi
 uyarınca işveren tarafından ücretsiz izne ayrılan ve kısa çalışma ödeneğinden yararlanamayan
 sigortalılara 4857 sayılı Kanunun geçici 10 uncu maddesinde yer alan fesih yapılamayacak
@@ -1841,16 +1844,16 @@ günlük 39,24 Türk lirası nakdi ücret desteği verilir. Yapılan ödemelerde
 herhangi bir kesinti yapılamaz. Bu fıkra kapsamında nakdi ücret desteğinden yararlananlar
 5510 sayılı Kanunun 60 ıncı maddesinin birinci fıkrasının (g) bendi kapsamında genel sağlık
 sigortalısı sayılırlar ve genel sağlık sigortasına ilişkin primleri Fondan karşılanır. Bu fıkra
+
+51 13/1/2021 tarihli ve 31363 sayılı resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı ile
+bu fıkralarda belirtilen destek tutarlarının, 2021 yılı Ocak döneminden itibaren geçerli olmak üzere
+asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
 kapsamında nakdi ücret desteğinden yararlanan işçinin başvuruda bulunduğu işveren
 tarafından fiilen çalıştırıldığının tespiti hâlinde işverene, bu şekilde çalıştırılan her işçi ve
 çalıştırıldığı her ay için ayrı ayrı olmak üzere fiilin işlendiği tarihteki 4857 sayılı Kanunun 39
 uncu maddesince belirlenen aylık brüt asgari ücret tutarında çalışma ve iş kurumu il
 müdürlüklerince idari para cezası uygulanır ve ödenen nakdi ücret desteği ödeme tarihinden
-
-50 13/1/2021 tarihli ve 31363 sayılı resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı ile
-bu fıkralarda belirtilen destek tutarlarının, 2021 yılı Ocak döneminden itibaren geçerli olmak üzere
-asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
-itibaren işleyecek kanuni faizi ile birlikte işverenden tahsil edilir.51
+itibaren işleyecek kanuni faizi ile birlikte işverenden tahsil edilir.52
 Mevcut bir işletmenin kapatılarak değişik bir ad, unvan ya da bir iş birimi olarak
 açılması veya yönetim ve kontrolü elinde bulunduracak şekilde doğrudan veya dolaylı
 ortaklık ilişkisi bulunan şirketler arasında istihdamın kaydırılması, şahıs işletmelerinde
@@ -1882,6 +1885,10 @@ destekten yararlanılan süre boyunca, bu Kanun ile diğer kanunlarda diğer sig
 destek ve indirimlerinden yararlanamaz.
 Bakanlık, bu madde uyarınca verilecek desteklere ilişkin ödeme usul ve esaslarını
 belirlemeye ve bu maddenin uygulanmasına ilişkin ortaya çıkabilecek tereddütleri gidermeye
+
+52 13/1/2021 tarihli ve 31363 sayılı resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı ile
+bu fıkralarda belirtilen destek tutarlarının, 2021 yılı Ocak döneminden itibaren geçerli olmak üzere
+asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
 yetkilidir.
 
 GEÇİCİ MADDE 29
@@ -1889,10 +1896,6 @@ GEÇİCİ MADDE 29
 (Ek:11/11/2020-7256/14 md.)
 (İptal fıkra: Anayasa Mahkemesinin 1/6/2023 tarihli ve E.:2021/5; K.:2023/109
 sayılı Kararı ile)
-
-51 13/1/2021 tarihli ve 31363 sayılı resmî Gazete’de yayımlanan 3423 sayılı Cumhurbaşkanı Kararı ile
-bu fıkralarda belirtilen destek tutarlarının, 2021 yılı Ocak döneminden itibaren geçerli olmak üzere
-asgari ücret artış oranında (%21,56) artırılmasına karar verilmiştir.
 
 GEÇİCİ MADDE 30
 
@@ -2064,7 +2067,7 @@ tutarlar karşılığı, ilgili idare bütçelerine gerektiğinde Hazine yardım
 suretiyle ödenek eklemeye Cumhurbaşkanı yetkilidir. Bu madde kapsamında Fon kaynakları
 kullanılarak uygulanan destek programının uygulama esasları, Sanayi ve Teknoloji Bakanlığı
 ve Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı ile
-Bakanlık tarafından müştereken belirlenir.52
+Bakanlık tarafından müştereken belirlenir.53
 
 GEÇİCİ MADDE 36
 
@@ -2095,15 +2098,15 @@ birlikte işverenden tahsil edilir.
 2026 yılı Mayıs ila Aralık ayları/dönemleri için mahkeme kararıyla veya denetim ve
 kontrolle görevli memurlarca yapılan soruşturma ve incelemelerde; çalıştırdığı kişileri
 sigortalı olarak bildirmediği veya bildirilen sigortalıyı fiilen çalıştırmadığı tespit edilen
+
+53 24/7/2026 tarihli ve 7590 sayılı Kanunun 10 uncu maddesiyle bu fıkranın birinci cümlesinde yer alan
+“31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiş ve cümleye “2025” ibaresinden sonra gelmek üzere
+“, 2026 ve 2027” ibaresi eklenmiştir.
 işyerleri ile sigortalıların prime esas kazançlarını Sosyal Güvenlik Kurumuna bildirmediği
 veya eksik bildirdiği tespit edilen işyerlerinden Fondan karşılanan tutar, gecikme cezası ve
 gecikme zammıyla birlikte geri alınır ve bu işyerleri hakkında bu madde hükümleri
 uygulanmaz. Ancak, ilgili ayda 2026 yılı Mayıs ila Aralık aylarına/dönemlerine ait aylık brüt
 asgari ücretin onda birini geçmeyecek tutarda eksik prime esas kazanç bildirimi yapıldığının
-
-52 24/7/2026 tarihli ve 7590 sayılı Kanunun 10 uncu maddesiyle bu fıkranın birinci cümlesinde yer alan
-“31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiş ve cümleye “2025” ibaresinden sonra gelmek üzere
-“, 2026 ve 2027” ibaresi eklenmiştir.
 tespiti durumunda Sosyal Güvenlik Kurumunca yapılacak ihtar üzerine on beş günlük süre
 içinde söz konusu eksikliği gideren işyerleri hakkında bu madde hükümleri uygulanmaya
 devam eder. Bu maddenin uygulanmasında 5510 sayılı Kanunun ek 14 üncü maddesi

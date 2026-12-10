@@ -62,10 +62,10 @@ yatırımlardan elde edilen kazançlar.
 ilişkin giderler veya istisna kapsamındaki faaliyetlerden doğan zararlar, istisna dışı
 kazançlardan indirim konusu yapılamaz.
 
-İKİNCİ BÖLÜM60
+İKİNCİ BÖLÜM61
 Vergi Yükünün Hesaplanması, Asgari Tamamlayıcı Kurumlar Vergisi Matrahı,
 
-60 28/7/2024 tarihli ve 7524 sayılı Kanunun 40 ıncı maddesiyle bu bölüm başlığı ile birlikte ek
+61 28/7/2024 tarihli ve 7524 sayılı Kanunun 40 ıncı maddesiyle bu bölüm başlığı ile birlikte ek
 madde 4 eklenmiştir.
 Oranı ve Hesabı
 

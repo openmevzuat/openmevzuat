@@ -8,12 +8,12 @@
  :document/path
  "data/canonical/laws/4646-dogal-gaz-piyasasi-kanunu-elektrik-piyasasi-kanununda-degisiklik-yapilmasi-ve-dogal-gaz-piyasasi-hakkinda-kanun",
  :document/sha256
- "6327a4333415e7d674eb6b40734719836866bd6da63d7b5f903f291db5e2cea2",
+ "35c6fd730af0701a6a60b7c48ba09aa75a103783717b4a1fdeb196485afa5be5",
  :source/name "Mevzuat Bilgi Sistemi",
  :source/url "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4646.pdf",
- :source/fetched-at #inst "2026-07-16T02:32:08.190-00:00",
- :openmevzuat/baseline-date "2026-07-16",
- :openmevzuat/generated-at #inst "2026-07-16T02:09:52.122-00:00",
+ :source/fetched-at #inst "2026-12-10T20:24:59.831-00:00",
+ :openmevzuat/baseline-date "2026-12-10",
+ :openmevzuat/generated-at #inst "2026-12-10T20:24:45.067-00:00",
  :content/language "tr",
  :content/format :markdown,
  :content/granularity :article,
@@ -45,7 +45,7 @@
    :article/title nil,
    :article/path "articles/madde-004.md",
    :article/sha256
-   "810fbec5f5e8b63147e425fc83d0249dade80a472d58fe7ca8a22f7a29f7b0f0"}
+   "4a1df369fe043229319fa654d87c463ce0e6e2897dcda14845ec163bad96a7af"}
   {:article/id "law/4646/article/5",
    :article/type :normal,
    :article/no "5",
@@ -59,7 +59,7 @@
    :article/title "Lisans ve sertifikaların genel esasları",
    :article/path "articles/madde-006.md",
    :article/sha256
-   "8e8913ea9fba7a7c7a28b0b55233170d34ef921c2df272aa2a971f8668200854"}
+   "8dda67049b3ca08054db06f0c539f5e4a7b19ec210bd37981c0284c76716187b"}
   {:article/id "law/4646/article/7",
    :article/type :normal,
    :article/no "7",
@@ -74,14 +74,14 @@
    "Serbest tüketicinin belirlenmesi ve sisteme girişte istisnai haller",
    :article/path "articles/madde-008.md",
    :article/sha256
-   "6f2206d194a050d6c8584b2a5b5175f412de1d51dd756bdda424f6332bc54ccb"}
+   "81c8822d9880fcf7f009c8aacbbd56cffab6488e0f2626dee3dce531a99cf82f"}
   {:article/id "law/4646/article/9",
    :article/type :normal,
    :article/no "9",
    :article/title nil,
    :article/path "articles/madde-009.md",
    :article/sha256
-   "e04e97ac11d47bb648513039ed2283c0c7046a6d5866949140070c59b175f91d"}
+   "cd2d1e1e34f3e67b0c45d22825e9a9c1413f9e5f231a571bf9bc756fdc994328"}
   {:article/id "law/4646/article/10",
    :article/type :normal,
    :article/no "10",
@@ -159,7 +159,7 @@
    :article/title nil,
    :article/path "articles/gecici-madde-003.md",
    :article/sha256
-   "c4ebf93682f60f1a2d4bc8623ee79e24df0c79aacca088eaaffd017efeeadbd3"}
+   "11262d2520039ae17a85afffd5c8d4eef64d43f9488df6fb87a814181046df7f"}
   {:article/id "law/4646/article/4",
    :article/type :temporary,
    :article/no "4",
@@ -202,6 +202,13 @@
    :article/path "articles/gecici-madde-009.md",
    :article/sha256
    "1b3797f4f5449dc14d92131a1c1cd8ccdf2d402e98d96c607a09c4dd53cca9a6"}
+  {:article/id "law/4646/article/10",
+   :article/type :temporary,
+   :article/no "10",
+   :article/title nil,
+   :article/path "articles/gecici-madde-010.md",
+   :article/sha256
+   "a4c3d3d3a30b9de1cde9a7205e83fdcdbe9029a9200573b44182b95a08b4d8e8"}
   {:article/id "law/4646/article/21",
    :article/type :normal,
    :article/no "21",

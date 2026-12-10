@@ -5,12 +5,12 @@
  :document/slug "6446-elektrik-piyasasi-kanunu",
  :document/path "data/canonical/laws/6446-elektrik-piyasasi-kanunu",
  :document/sha256
- "afa49b85814f63c95edbaefffa5172b870766fe581dbf10ec8c0804427d48de4",
+ "8ac6a704fa5f5a30501e91bc8057105ff9af24bab1a944cb75a78c341bd38271",
  :source/name "Mevzuat Bilgi Sistemi",
  :source/url "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6446.pdf",
- :source/fetched-at #inst "2026-08-05T07:33:50.350-00:00",
- :openmevzuat/baseline-date "2026-08-05",
- :openmevzuat/generated-at #inst "2026-08-05T07:31:50.290-00:00",
+ :source/fetched-at #inst "2026-12-10T20:25:21.401-00:00",
+ :openmevzuat/baseline-date "2026-12-10",
+ :openmevzuat/generated-at #inst "2026-12-10T20:24:45.067-00:00",
  :content/language "tr",
  :content/format :markdown,
  :content/granularity :article,
@@ -63,14 +63,14 @@
    :article/title "Üretim faaliyeti",
    :article/path "articles/madde-007.md",
    :article/sha256
-   "11d23db01db0a12a47009bc9cc127ba5789b74f43a172ad528b10e3bfe15e597"}
+   "60f2e023384287d2e5a963b1b7bc6ab531f57a86e043d19fb58c1c41674b7a64"}
   {:article/id "law/6446/article/8",
    :article/type :normal,
    :article/no "8",
    :article/title "İletim faaliyeti",
    :article/path "articles/madde-008.md",
    :article/sha256
-   "6d50d4db0254f52192bcad1afefc237efa801724155febf44ba3a686cf3a61ab"}
+   "6a62967fa3af3286af14e2b3d2e87ee6a1cebfc5578b209738051eadf1e177a4"}
   {:article/id "law/6446/article/9",
    :article/type :normal,
    :article/no "9",
@@ -91,7 +91,7 @@
    :article/title "Piyasa işletim faaliyeti ve EPİAŞ’ın kuruluşu",
    :article/path "articles/madde-011.md",
    :article/sha256
-   "8bdb60214fcfb1324212a98dbf2a8639b929684929db7f4beeb652ff59171cb2"}
+   "07c49f7003414fb3fa1002a2e617468e9ab18742a0dfd0d9004118ec40ad9b7f"}
   {:article/id "law/6446/article/12",
    :article/type :normal,
    :article/no "12",
@@ -120,42 +120,42 @@
    :article/title "Lisanssız yürütülebilecek faaliyetler",
    :article/path "articles/madde-014.md",
    :article/sha256
-   "bff163badc05bd4ed48a5efe166ee060859fc9a3c44304e5b3c4162fa417bb14"}
+   "e0f81f78e26d67a3c4bd62bc058b46cc44b1036d4b05bcd2af8060cbc89f62e7"}
   {:article/id "law/6446/article/15",
    :article/type :normal,
    :article/no "15",
-   :article/title nil,
+   :article/title "Denetim",
    :article/path "articles/madde-015.md",
    :article/sha256
-   "1997f5a7aa8f193352f35e57af6e8bcd5114cea736831caa468b3dda5b26fcd0"}
+   "5a93ce178db662c6a760748c1c7d362a623b9f91dce7b4c84041415bfb0ce048"}
   {:article/id "law/6446/article/16",
    :article/type :normal,
    :article/no "16",
    :article/title nil,
    :article/path "articles/madde-016.md",
    :article/sha256
-   "8501a7cc40d826dbc783073dd453ef1f2aafe3380079b9863e210f28d78ec054"}
+   "f2ba0898bf1e4e55ab102d93d18b6f912327f547772e4f62a00aac60d5c70ba2"}
   {:article/id "law/6446/article/17",
    :article/type :normal,
    :article/no "17",
    :article/title nil,
    :article/path "articles/madde-017.md",
    :article/sha256
-   "089bc240db7b7094ee02f249dc9056c95fac1cbac9354e534ca237f1f58e8f7e"}
+   "e72e07a80c3d42436cfc3c158a6185f51bb59b704d7b1a22d045745361050ecb"}
   {:article/id "law/6446/article/18",
    :article/type :normal,
    :article/no "18",
    :article/title "Özelleştirme",
    :article/path "articles/madde-018.md",
    :article/sha256
-   "f6da89cc4419873228d25bd82da649c31be9839fd6e58b68d8c5e77a0aac0ee7"}
+   "0a6bba5b7ced9e9f0e6685fbac790bc438c8cc4dff95150694371aff4eeac070"}
   {:article/id "law/6446/article/19",
    :article/type :normal,
    :article/no "19",
    :article/title "Taşınmaz temini işlemleri",
    :article/path "articles/madde-019.md",
    :article/sha256
-   "400bdc4840f8d2af2b429a340744bc23bf37ed0a8f4e00bf81c099c3a8cc230c"}
+   "558d87f204b10286117eb54559541439deced6754d257c17c856e6b920e60b83"}
   {:article/id "law/6446/article/20",
    :article/type :normal,
    :article/no "20",
@@ -274,7 +274,7 @@
    :article/title "Şarj hizmeti",
    :article/path "articles/ek-madde-005.md",
    :article/sha256
-   "a895887530b519cc1e1cab88746c4abd36ebb40b2a002caa0a268cbe339a8dde"}
+   "d2c480d8d0384dbccb134978d5a881a389f07a9ca6e96724b99a3601ae92c5aa"}
   {:article/id "law/6446/article/6",
    :article/type :additional,
    :article/no "6",
@@ -295,14 +295,14 @@
    :article/title "Yap-işlet-devret sözleşmesi",
    :article/path "articles/gecici-madde-002.md",
    :article/sha256
-   "6617f255fd96864d09a0f73e07d2be01ebf6969de42c2f6513528b6fadcad88e"}
+   "4a65a02442943ab888d039bbc0082b141e0a057e94162757d59ec3cec29abc81"}
   {:article/id "law/6446/article/3",
    :article/type :temporary,
    :article/no "3",
-   :article/title "Vergi düzenlemeleri",
+   :article/title nil,
    :article/path "articles/gecici-madde-003.md",
    :article/sha256
-   "94f8df77368fe9f578581be133960c7aa3222789367baf6ba6d00b1173677687"}
+   "ef6c90ed4aa1e6efc098d571f8a0fd58c3399f012fbe8243d0270f476c4bf883"}
   {:article/id "law/6446/article/4",
    :article/type :temporary,
    :article/no "4",
@@ -310,21 +310,21 @@
    "Arz güvenliğinin sağlanmasına yönelik düzenlemeler2425",
    :article/path "articles/gecici-madde-004.md",
    :article/sha256
-   "8317b3505a2241f9f1e50983471445a025a3e39e1c8b36a4faedc2ff17a45332"}
+   "1255a23aea8cab3663db9102b2dae8ba277778459657c973fa2537ac932e5579"}
   {:article/id "law/6446/article/5",
    :article/type :temporary,
    :article/no "5",
    :article/title "Elektrik Enerjisi Fonu",
    :article/path "articles/gecici-madde-005.md",
    :article/sha256
-   "221075e217f3518602f563a944c4c0d67042849659a533a1b855c73affe2367a"}
+   "08cfe6ad019cb680c4ed746321ae37154db1dc1be586f25d98e5b9002ca660d8"}
   {:article/id "law/6446/article/6",
    :article/type :temporary,
    :article/no "6",
-   :article/title "Genel aydınlatma2930",
+   :article/title nil,
    :article/path "articles/gecici-madde-006.md",
    :article/sha256
-   "83b10e17346f9c524a7e4facdeee425ba47ef3bc425050dc782cc6b3d8847aa9"}
+   "26b65cffd217a85fa91a4825d6f6baba322a36b442b0400b237a1cff87201e05"}
   {:article/id "law/6446/article/7",
    :article/type :temporary,
    :article/no "7",
@@ -340,7 +340,7 @@
    "Üretim tesislerinin çevre mevzuatıyla uyumlu hâle getirilmesi",
    :article/path "articles/gecici-madde-008.md",
    :article/sha256
-   "6f6777be621c38fe8ccaddc4126072c2dcd0b44ec57702206aa43a5e5811d9a7"}
+   "d43339eb4ae1320814aa5f9ca5e2f7eb47de05dcaccbe967d62c8bdf39b2298f"}
   {:article/id "law/6446/article/9",
    :article/type :temporary,
    :article/no "9",

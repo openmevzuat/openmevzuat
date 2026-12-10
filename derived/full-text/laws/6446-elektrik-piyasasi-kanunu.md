@@ -429,7 +429,13 @@ verilmesine ilişkin usul ve esaslar Bakanlık tarafından çıkarılan yönetme
 tesisi kurmak amacıyla alınan lisanslar ve/veya bu lisanslar kapsamındaki tesisler için
 lisanslarında belirlenen sahaların dışına çıkılmaması ve TEİAŞ ve/veya ilgili dağıtım
 şirketinden alınan tadil kapsamındaki bağlantı görüşünün olumlu olması hâlinde kapasite
-artışı, modernizasyon, yenileme yatırımları ve tadilatlara izin verilir.
+artışı, modernizasyon, yenileme yatırımları ve tadilatlara izin verilir. (Ek
+cümleler:3/12/2026-7599/12 md.) Rüzgâr veya güneş enerjisine dayalı olan üretim lisansı
+sahipleri tarafından yapılan elektriksel kapasite artışlarında megavat başına alınacak bedeller,
+kaynak bazında Kurum tarafından belirlenen güncel birim yatırım tutarının yüzde ellisini
+aşmayacak şekilde arz güvenliğinin temini ilkeleri çerçevesinde TEİAŞ tarafından belirlenir.
+Belirlenen bedeller lisans tadilinden önce defaten TEİAŞ tarafından tahsil edilir. Tahsil edilen
+bedeller TEİAŞ’a gelir kaydedilir.
 (8) (Ek:14/2/2019-7164/43 md.) Birden çok kaynaklı elektrik üretim tesisleri ile
 üretim faaliyetinde bulunacak tüzel kişilerin ön lisans ve lisanslarının verilmesi, tadili, sona
 erdirilmesi, iptali, süreleri, süre uzatımı, yenilenmesi ve lisans kapsamındaki hak ve
@@ -476,17 +482,17 @@ ortamına uygun şekilde işletmek ve gerektiğinde iletim sisteminde ikame ve k
 yatırımı yapmak.
 b) Bu Kanun kapsamında yürüttüğü faaliyetlere ilişkin tarife tekliflerini Kurumun
 belirlediği ilke ve standartlar çerçevesinde hazırlamak ve Kurumun onayına sunmak.
+
+5 4/4/2023 tarihli ve 7451 sayılı Kanunun 18 inci maddesiyle bu fıkranın son cümlesinde yer alan son
+cümlesine “6 ncı maddesi” ibaresinden sonra gelmek üzere “ile 6/B maddesi” ibaresi eklenmiştir.
+6 25/11/2020 tarihli ve 7257 sayılı Kanunun 33 üncü maddesiyle ikinci fıkraya (ç) bendinden sonra
+gelmek üzere bent eklenmiş ve sonraki bentler buna göre teselsül ettirilmiştir.
 c) Şebeke, dengeleme ve uzlaştırma ve yan hizmetler hakkındaki yönetmeliklerin
 uygulanmasını gözetmek, bu amaçla gerekli incelemeleri yapmak, sonuçları hakkında
 Kuruma rapor sunmak ve gerekli tedbirlerin alınmasını talep etmek.
 ç) Yük dağıtımı ve frekans kontrolünü gerçekleştirmek, piyasa işletim lisansı
 kapsamında yan hizmetler piyasasını ve dengeleme güç piyasasını işletmek, gerçek zamanlı
 sistem güvenilirliğini izlemek, sistem güvenilirliğini ve elektrik enerjisinin öngörülen kalite
-
-5 4/4/2023 tarihli ve 7451 sayılı Kanunun 18 inci maddesiyle bu fıkranın son cümlesinde yer alan son
-cümlesine “6 ncı maddesi” ibaresinden sonra gelmek üzere “ile 6/B maddesi” ibaresi eklenmiştir.
-6 25/11/2020 tarihli ve 7257 sayılı Kanunun 33 üncü maddesiyle ikinci fıkraya (ç) bendinden sonra
-gelmek üzere bent eklenmiş ve sonraki bentler buna göre teselsül ettirilmiştir.
 koşullarında sunulmasını sağlamak üzere gerekli yan hizmetleri belirlemek ve bu hizmetleri
 ilgili yönetmelik hükümleri doğrultusunda sağlamak.
 d) (Ek:25/11/2020-7257/33 md.) İletim sisteminin normal işletme koşulları içerisinde
@@ -518,17 +524,17 @@ sözleşmesi ile bağlantı ve sistem kullanım anlaşmaları çerçevesinde ile
 bedelinden mahsup edilmek suretiyle geri ödenir. Geri ödeme süresi üretim ve tüketim
 tesisleri için en fazla beş yıldır. Bu konuya ilişkin usul ve esaslar Kurum tarafından çıkarılan
 yönetmelikle düzenlenir.7
-(6) TEİAŞ elektrik sistemi işletimine yönelik Kurulca düzenlenen usul ve esaslara
-uygun olarak bilgileri toplar, raporlar ve 10/11/2005 tarihli ve 5429 sayılı Türkiye İstatistik
-Kanunu hükümleri çerçevesinde yayımlar.
-(7) TEİAŞ iletim sisteminin işletilmesi için ihtiyaç duyulan telsiz sistemi de dâhil her
-türlü iletişim ve bilgi sistemleri altyapısını kurar ve işletir. Fiber optik kablo altyapısının bir
 
 7 25/11/2020 tarihli ve 7257 sayılı Kanunun 33 üncü maddesiyle bu fıkranın birinci cümlesinde yer
 alan “tesislerinin sisteme” ibaresi “tesislerinin iletim sistemine” şeklinde değiştirilmiş, ikinci
 cümlesine “çerçevesinde” ibaresinden sonra gelmek üzere “iletim sistem kullanım bedelinden mahsup
 edilmek suretiyle” ibaresi eklenmiş ve üçüncü cümlesinde yer alan “on” ibaresi “beş” şeklinde
 değiştirilmiştir.
+(6) TEİAŞ elektrik sistemi işletimine yönelik Kurulca düzenlenen usul ve esaslara
+uygun olarak bilgileri toplar, raporlar ve 10/11/2005 tarihli ve 5429 sayılı Türkiye İstatistik
+Kanunu hükümleri çerçevesinde yayımlar.
+(7) TEİAŞ iletim sisteminin işletilmesi için ihtiyaç duyulan telsiz sistemi de dâhil her
+türlü iletişim ve bilgi sistemleri altyapısını kurar ve işletir. Fiber optik kablo altyapısının bir
 kısmını, kendi faaliyetlerini aksatmayacak şekilde ilgili mevzuat çerçevesinde Kurum
 görüşleri doğrultusunda üçüncü kişilere kullandırabilir.
 (8) İletim şebekesi dışında, ulusal iletim sistemi için geçerli standartlara uygun olan ve
@@ -684,15 +690,15 @@ temsil edilir.8
 TEİAŞ tarafından bu Kanun kapsamında işletilen piyasalar dışındaki organize toptan elektrik
 piyasalarının işletim faaliyetini yürütür. EPİAŞ, TEİAŞ tarafından piyasa işletim lisansı
 kapsamında işletilen organize toptan elektrik piyasalarının mali uzlaştırma işlemleri ile
+
+8 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 birlikte gerekli diğer mali işlemleri de yürütür. Kurum ve Sermaye Piyasası Kurulunun
 görüşleri doğrultusunda EPİAŞ, Sermaye Piyasası Kanununun 65 inci maddesi kapsamındaki
 anlaşmaların tarafı olabilir.
 (6) EPİAŞ tarafından lisansı kapsamında işletilmekte olan veya piyasa faaliyetlerine
 ilişkin mali uzlaştırma ile mali işlemleri yürütülmekte olan organize toptan elektrik
 piyasalarında faaliyet gösteren tüzel kişiler, ilgili yönetmelik hükümlerine göre mali
-
-8 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 uzlaştırma işlemlerinin yürütülebilmesi için gerekli verileri TEİAŞ’a ve EPİAŞ’a vermekle
 yükümlüdür. Sağlanan verilerin gizli tutulması ve kamuoyu ile paylaşılmasıyla ilgili usul ve
 esaslar Kurum tarafından çıkarılan yönetmelikle düzenlenir.
@@ -844,19 +850,17 @@ sulama birlikleri tarafından işletilen bağlantı anlaşmasındaki sözleşme 
 kaydıyla kurulan yenilenebilir enerji üretim tesisleri
 (2) Cumhurbaşkanı, rekabetin gelişmesi, iletim ve dağıtım sistemlerinin teknik
 yeterliliği ve arz güvenliğinin temini ilkeleri çerçevesinde, lisanssız faaliyet yapabilecek
+
+9 5/3/2022 tarihli ve 7381 sayılı Kanunun 27 nci maddesiyle bu bende “Devlet Su İşleri Genel
+Müdürlüğüne” ibaresinden sonra gelmek üzere “veya sulama birliklerine” ibaresi, “Devlet Su İşleri
+Genel Müdürlüğü tarafından” ibaresinden sonra gelmek üzere “veya DSİ’nin izniyle sulama birlikleri
+tarafından” ibaresi eklenmiştir.
 yenilenebilir enerji kaynaklarına dayalı üretim tesislerinin kurulu güç üst sınırını kaynak
 bazında beş katına kadar artırmaya yetkilidir.10
 
 (3) Lisans alma yükümlülüğünden muaf olan yenilenebilir enerji kaynaklarından
 elektrik enerjisi üreten kişilerin ihtiyacının üzerinde ürettiği elektrik enerjisinin sisteme
 verilmesi hâlinde elektrik enerjisi son kaynak tedarik şirketince, 10/5/2005 tarihli ve 5346
-
-9 5/3/2022 tarihli ve 7381 sayılı Kanunun 27 nci maddesiyle bu bende “Devlet Su İşleri Genel
-Müdürlüğüne” ibaresinden sonra gelmek üzere “veya sulama birliklerine” ibaresi, “Devlet Su İşleri
-Genel Müdürlüğü tarafından” ibaresinden sonra gelmek üzere “veya DSİ’nin izniyle sulama birlikleri
-tarafından” ibaresi eklenmiştir.
-10 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 sayılı Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına
 İlişkin Kanun kapsamında belirlenen fiyatlardan alınır.11
 
@@ -890,18 +894,19 @@ tesisler için DSİ ile imzalanması gereken su kullanım hakkı anlaşmalarına
 üç ay içerisinde yapılır.
 ÜÇÜNCÜ BÖLÜM
 Denetim ve Yaptırımlar
-Denetim
 
-MADDE 15
+10 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
+11 25/11/2020 tarihli ve 7257 sayılı Kanunun 35 inci maddesiyle bu fıkrada yer alan “Kanunda kaynak
+türü bazında” ibaresi “Kanun kapsamında” şeklinde değiştirilmiştir.
+
+MADDE 15 — Denetim
 
 (1) (Değişik:25/11/2020-7257/36 md.) 11 inci maddenin onuncu
 fıkrası uyarınca Borsa İstanbul Anonim Şirketi tarafından işletilecek olan piyasalara ilişkin
 6362 sayılı Kanun hükümleri saklı olmak üzere, dağıtım şirketleri hariç elektrik piyasası
 faaliyetleri ile lisanssız faaliyet gösteren kişilerin bu Kanun kapsamındaki inceleme ve
 denetimi Kurum tarafından; elektrik dağıtım şirketlerinin denetimi ise Bakanlık tarafından
-
-11 25/11/2020 tarihli ve 7257 sayılı Kanunun 35 inci maddesiyle bu fıkrada yer alan “Kanunda kaynak
-türü bazında” ibaresi “Kanun kapsamında” şeklinde değiştirilmiştir.
 yapılır. Ancak Bakanlık, elektrik dağıtım şirketlerinin denetimini, Kurum da dahil olmak
 üzere bu konuda ihtisas sahibi olan kamu kurum ve kuruluşlarıyla birlikte yapabileceği gibi
 bu kurum ve kuruluşlara kısmen veya tamamen yetki devretmek suretiyle yaptırmaya da
@@ -934,12 +939,6 @@ b) Bu Kanun, ikincil mevzuat veya lisans hükümlerine, Kurul kararlarına ve ta
 aykırı hareket edildiğinin saptanması hâlinde, aykırılığın niteliğine göre aykırılığın otuz gün
 içinde giderilmesi veya tekrarlanmaması ihtar edilir ve yapılan yazılı ihtara rağmen aykırı
 durumlarını devam ettiren veya tekrar edenlere beş yüz bin Türk Lirası idari para cezası verilir.
-c) Bu Kanun, ikincil mevzuat veya lisans hükümlerine aykırılık yapılmış olduktan
-sonra niteliği itibarıyla düzeltme imkânı olmayacak şekilde aykırı davranılması durumunda
-ihtara gerek kalmaksızın beş yüz bin Türk Lirası idari para cezası verilir.
-ç) Lisans müracaatında veya lisans yürürlüğü sırasında, lisans verilmesinde aranan
-şartlar konusunda, gerçek dışı belge sunulması veya yanıltıcı bilgi verilmesi veya lisans
-verilmesini etkileyecek lisans şartlarındaki değişikliklerin Kurula bildirilmemesi hâlinde,
 
 12 10/9/2014 tarihli ve 6552 sayılı Kanunun 138 inci maddesiyle, bu fıkrada yer alan “Bakanlık,
 Kurum ve DSİ” ibareleri “Bakanlık ve Kurum” şeklinde değiştirilmiştir.
@@ -947,6 +946,12 @@ Kurum ve DSİ” ibareleri “Bakanlık ve Kurum” şeklinde değiştirilmişti
 olarak Kanunun sonundaki tabloya bakınız.
 14 2/7/2025 tarihli ve 7552 sayılı Kanunun 18 inci maddesiyle bu maddeye sekizinci fıkradan sonra
 gelmek üzere dokuzuncu fıkra eklenmiş ve sonraki fıkra buna göre teselsül ettirilmiştir.
+c) Bu Kanun, ikincil mevzuat veya lisans hükümlerine aykırılık yapılmış olduktan
+sonra niteliği itibarıyla düzeltme imkânı olmayacak şekilde aykırı davranılması durumunda
+ihtara gerek kalmaksızın beş yüz bin Türk Lirası idari para cezası verilir.
+ç) Lisans müracaatında veya lisans yürürlüğü sırasında, lisans verilmesinde aranan
+şartlar konusunda, gerçek dışı belge sunulması veya yanıltıcı bilgi verilmesi veya lisans
+verilmesini etkileyecek lisans şartlarındaki değişikliklerin Kurula bildirilmemesi hâlinde,
 sekiz yüz bin Türk Lirası idari para cezası verilir. Anılan gerçek dışı belge veya yanıltıcı bilgi
 veya lisans şartlarındaki değişikliğin düzeltilmesinin mümkün olmaması veya otuz gün içinde
 düzeltilmesi için yapılacak yazılı ihtara rağmen aykırı durumlarını devam ettirenlerin lisansı
@@ -1066,14 +1071,14 @@ tarife konusu faaliyetine ilişkin tüm maliyet ve hizmet bedelleri dışında p
 doğrudan ilişkili olmayan hiçbir unsur yer alamaz. İletim ek ücreti bu hükmün istisnasını oluşturur.
 (4) (Değişik: 4/6/2016-6719/21 md.) İlgili faaliyete ilişkin tüm maliyet ve hizmet
 bedellerini içeren Kurul onaylı tarifelerin hüküm ve şartları, bu tarifelere tabi olan tüm gerçek
+
+15 28/11/2017 tarihli ve 7061 sayılı Kanunun 112 nci maddesiyle yedinci fıkrasından sonra gelmek
+üzere sekizinci fıkra eklenmiş ve mevcut sekizinci fıkrası buna göre teselsül ettirilmiştir.
 ve tüzel kişileri bağlar. Bir gerçek veya tüzel kişinin tabi olduğu tarifede öngörülen
 ödemelerden herhangi birini yapmaması hâlinde, söz konusu hizmetin durdurulabilmesini de
 içeren usul ve esaslar Kurum tarafından çıkarılan yönetmelikle düzenlenir. Kurul tarafından
 tüketici özelliklerine göre abone grupları, bu abone grupları için elektrik enerjisi tüketim
 miktarına göre farklı veya yenilenebilir enerji kaynaklarının desteklenmesi amacıyla ayrı
-
-15 28/11/2017 tarihli ve 7061 sayılı Kanunun 112 nci maddesiyle yedinci fıkrasından sonra gelmek
-üzere sekizinci fıkra eklenmiş ve mevcut sekizinci fıkrası buna göre teselsül ettirilmiştir.
 tarifeler belirlenebilir. (Ek cümle:25/3/2020-7226/36 md.) Tüketiciler talep etmeleri halinde
 yenilenebilir enerji kaynaklarının desteklenmesi amacıyla belirlenen tarifelerden faydalanabilir.
 Kurulca düzenlemeye tabi tarifeler, doğrudan nihai tüketiciye veya nihai tüketiciye yansıtılmak
@@ -1106,11 +1111,6 @@ hazırlanacak olan dağıtım tarifeleri, elektrik enerjisinin dağıtım sistem
 yararlanan tüm gerçek ve tüzel kişilere eşit taraflar arasında ayrım gözetmeksizin uygulanacak
 hizmetlere ilişkin fiyatları, hükümleri ve şartları içerir. Dağıtım tarifeleri; dağıtım sistemi
 yatırım harcamaları, sistem işletim maliyeti, teknik ve teknik olmayan kayıp maliyeti, kesme-
-bağlama hizmet maliyeti, sayaç okuma maliyeti, reaktif enerji maliyeti gibi dağıtım faaliyetinin
-yürütülmesi kapsamındaki tüm maliyet ve hizmetleri karşılayacak bedellerden oluşur. Dağıtım
-şirketlerinin tarifelerine esas alınacak teknik ve teknik olmayan kayıplara ilişkin hedef oranlar
-bu kayıpları düşürmeyi teşvik edecek şekilde Kurul tarafından belirlenir. Kurulca belirlenen
-hedef oranlarını geçmemek kaydı ile teknik ve teknik olmayan kayıplara ilişkin maliyetler
 
 16 25/3/2020 tarihli ve 7226 sayılı Kanunun 36 ncı maddesiyle bu fıkranın üçüncü cümlesine
 “grupları” ibaresinden sonra gelmek üzere “veya yenilenebilir enerji kaynaklarının desteklenmesi
@@ -1118,6 +1118,11 @@ amacıyla ayrı tarifeler” ibaresi eklenmiştir.
 17 21/12/2021 tarihli ve 7346 sayılı Kanunun 31 inci maddesiyle bu fıkranın üçüncü cümlesine “abone
 grupları” ibaresinden sonra gelmek üzere “, bu abone grupları için elektrik enerjisi tüketim miktarına
 göre farklı” ibaresi eklenmiştir.
+bağlama hizmet maliyeti, sayaç okuma maliyeti, reaktif enerji maliyeti gibi dağıtım faaliyetinin
+yürütülmesi kapsamındaki tüm maliyet ve hizmetleri karşılayacak bedellerden oluşur. Dağıtım
+şirketlerinin tarifelerine esas alınacak teknik ve teknik olmayan kayıplara ilişkin hedef oranlar
+bu kayıpları düşürmeyi teşvik edecek şekilde Kurul tarafından belirlenir. Kurulca belirlenen
+hedef oranlarını geçmemek kaydı ile teknik ve teknik olmayan kayıplara ilişkin maliyetler
 dağıtım tarifelerinde yer alır ve tüketicilere yansıtılır. Teknik ve teknik olmayan kayıplara
 ilişkin hedef oranlarının tespiti ve değiştirilmesi ile oluşacak maliyetin tarifelerde yer alması ve
 tüketicilere yansıtılmasına ilişkin usul ve esaslar Kurul tarafından düzenlenir.
@@ -1152,14 +1157,14 @@ kurumun bütçesinden ödenir.18
 (8) Elektrik enerjisinin kalitesizliğinden veya kesintilerinden kaynaklanan zarar ve
 hasarların ilgililerinden tazminine ilişkin usul ve esaslar Kurum tarafından çıkarılan yönetmelikle
 düzenlenir.
+
+18 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “ilgili bakanlığın
+teklifi üzerine Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 (9) İletim veya dağıtım lisansı sahibi tüzel kişiler tarafından yapılacak altyapı
 çalışmaları, altyapı kazı ruhsat harcına tabi değildir. Ruhsat başvuruları dâhil olmak üzere
 altyapı çalışmalarında teminat sunulması koşulu aranmaz. Altyapı çalışmaları nedeniyle
 doğacak zemin tahrip bedellerinin belirlenmesine esas birim fiyatlar, Çevre ve Şehircilik
 Bakanlığınca yayımlanan birim fiyatları aşamaz. İletim ve dağıtım lisansı sahibi tüzel
-
-18 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “ilgili bakanlığın
-teklifi üzerine Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 kişilerce yapılan altyapı kazı ruhsat başvuruları ilgili kamu tüzel kişilerince ivedilikle
 sonuçlandırılır.
 (10) (Ek: 4/6/2016-6719/21 md.; İptal: Anayasa Mahkemesinin 28/12/2017 tarihli
@@ -1200,8 +1205,6 @@ devredebilir. Atama yetkileri de dâhil olmak üzere Hazine Müsteşarlığını
 Bakanın bu fıkra kapsamına giren işlemlere ilişkin 8/6/1984 tarihli ve 233 sayılı Kamu
 İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararnamede yer alan yetkileri saklıdır.19
 
-19 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Başbakana” ibaresi
-“Cumhurbaşkanına” şeklinde, “Başbakan” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 (4) Bu Kanun uyarınca yapılacak özelleştirme, satış ve hisse devriyle ilgili işlemler
 aşamasında, Hazine Müsteşarlığının taraf olduğu veya garantör olduğu iç ve dış ikraz
 anlaşmaları çerçevesinde, ilgili elektrik üretim ve iletim tesislerinin finansmanı amacıyla
@@ -1237,13 +1240,15 @@ MADDE 19 — Taşınmaz temini işlemleri
 olarak;
 a) Üretim faaliyetinde bulunan önlisans veya lisans sahibi özel hukuk tüzel kişilerinin
 önlisans veya lisansa konu faaliyetlerine ilişkin taşınmaz temini taleplerine yönelik işlemler,
+
+19 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu fıkrada yer alan “Başbakana” ibaresi
+“Cumhurbaşkanına” şeklinde, “Başbakan” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
+20 2/5/2024 tarihli ve 7501 sayılı Kanunun 12 nci maddesiyle bu maddeye dördüncü fıkradan sonra
+gelmek üzere fıkra eklenmiş ve sonraki fıkra buna göre teselsül ettirilmiştir.
 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu ve ilgili mevzuat hükümlerine göre
 Kurum tarafından yürütülür. Taşınmaz temini talepleri Kurum tarafından değerlendirilir ve
 uygun görülmesi halinde Kurul tarafından karar alınır. Bu kapsamda alınan kararlar, kamu
 yararı kararı yerine de geçer ve herhangi bir makamın onayına tabi değildir.
-
-20 2/5/2024 tarihli ve 7501 sayılı Kanunun 12 nci maddesiyle bu maddeye dördüncü fıkradan sonra
-gelmek üzere fıkra eklenmiş ve sonraki fıkra buna göre teselsül ettirilmiştir.
 b) Kamulaştırma ve/veya devir yoluyla elde edilen taşınmazların mülkiyeti ve/veya
 üzerindeki sınırlı ayni haklar üretim tesislerinin mülkiyetine sahip olan ilgili kamu kurum
 veya kuruluşu adına, bunların bulunmaması halinde ise Hazine adına tescil edilir. Hazine
@@ -1625,8 +1630,6 @@ dikkate alınarak istasyon kurma zorunluluğu da dâhil olmak üzere ticari ve t
 zorunluluklar dâhil özel şartlar belirleyebilir. Bu fıkra hükmü dairesinde ilgililerden tahsil
 edilen lisans işlemleri ile ilgili tüm bedeller Kuruma gelir kaydedilir.21
 
-21 4/4/2023 tarihli ve 7451 sayılı Kanunun 20 nci maddesiyle bu bende “bedeli,” ibaresinden sonra
-gelmek üzere “sona erdirilmesi, iptali,” ibaresi eklenmiştir.
 b) Şarj istasyonu kurma zorunluluğu getirilen hallerde, şarj ağı işletmecisi lisans sahibi
 özel hukuk tüzel kişilerinin lisanslarına konu şarj hizmeti faaliyetlerine ilişkin taşınmaz temini
 işlemlerini 19 uncu maddenin birinci, üçüncü ve beşinci fıkraları kapsamında yürütür.
@@ -1661,13 +1664,13 @@ kuruluşları personeli eliyle denetime tabi tutar.
 kişilikte yüzde on veya daha fazla paya sahip ortaklar ile lisans iptal tarihinden önceki bir yıl
 içerisinde görevden ayrılmış olanlar dâhil, yönetim kurulu başkan ve üyeleri, lisans iptalini
 takip eden üç yıl süreyle şarj ağı işletmeci lisansı alamaz, lisans başvurusunda bulunamaz,
+
+21 4/4/2023 tarihli ve 7451 sayılı Kanunun 20 nci maddesiyle bu bende “bedeli,” ibaresinden sonra
+gelmek üzere “sona erdirilmesi, iptali,” ibaresi eklenmiştir.
 lisans başvurusu yapan tüzel kişiliklerde doğrudan veya dolaylı pay sahibi olamaz, yönetim
 kurullarında görev alamaz.22
 (7) Bu maddenin uygulanmasına ilişkin usul ve esaslar, Bakanlık ile Sanayi ve
 Teknoloji Bakanlığının görüşü alınarak Kurum tarafından çıkarılan yönetmelikle düzenlenir.
-
-22 4/4/2023 tarihli ve 32159 sayılı Resmî Gazete’de yayımlanan değişiklikle bu fıkradan sonra gelmek
-üzere altıncı fıkra eklenmiş ve diğer fıkra buna göre teselsül ettirilmiştir.
 
 EK MADDE 6
 
@@ -1706,7 +1709,14 @@ teminen, sözleşme kapsamında yap-işlet-devret tesislerinin kurulması için 
 hakkı tesis edilmiş olan Hazine taşınmazları, üzerindeki tesislerin değeri dikkate alınmaksızın,
 rayiç bedeli üzerinden Maliye Bakanlığınca bu şirketlere doğrudan satılabilir.
 
-GEÇİCİ MADDE 3 — Vergi düzenlemeleri
+Vergi düzenlemeleri
+
+22 4/4/2023 tarihli ve 32159 sayılı Resmî Gazete’de yayımlanan değişiklikle bu fıkradan sonra gelmek
+üzere altıncı fıkra eklenmiş ve diğer fıkra buna göre teselsül ettirilmiştir.
+23 19/12/2025 tarihli ve 33112 sayılı Resmî Gazete’de yayımlanan 10707 sayılı Cumhurbaşkanı Kararı ile bu
+fıkrada yer alan süre 31/12/2030 tarihine kadar uzatılmıştır.
+
+GEÇİCİ MADDE 3
 
 (1) Elektrik dağıtım şirketleri ile elektrik üretim tesis ve/veya
 şirketlerinin özelleştirilmesi çalışmaları kapsamında; 31/12/2023 tarihine kadar yapılacak
@@ -1715,9 +1725,6 @@ kurumlar vergisinden müstesnadır. Bu madde kapsamında yapılacak işlemler ne
 oluşması hâlinde, bu zarar kurum kazancının tespitinde dikkate alınmaz. Yapılan bu bölünme
 işlemleri 13/6/2006 tarihli ve 5520 sayılı Kurumlar Vergisi Kanunu kapsamında yapılan
 bölünme işlemi olarak kabul edilir.
-
-23 19/12/2025 tarihli ve 33112 sayılı Resmî Gazete’de yayımlanan 10707 sayılı Cumhurbaşkanı Kararı ile bu
-fıkrada yer alan süre 31/12/2030 tarihine kadar uzatılmıştır.
 (2) Bu madde kapsamında yapılacak teslim ve hizmetler katma değer vergisinden
 müstesnadır. Söz konusu teslim ve hizmet ifalarıyla ilgili olarak yüklenilen vergiler, vergiye
 tabi işlemler nedeniyle hesaplanan katma değer vergisinden indirilir. İndirim yoluyla
@@ -1747,13 +1754,6 @@ olanlar hakkında Orman ve Su İşleri Bakanlığı veya Maliye Bakanlığı tar
 karşılığında izin verilir, kiralama yapılır, irtifak hakkı tesis edilir veya kullanma izni verilir.
 (3) İkinci fıkrada belirtilen amaçlarda kullanılacak olan taşınmazların 25/2/1998 tarihli
 ve 4342 sayılı Mera Kanunu kapsamında bulunan mera, yaylak, kışlak ile kamuya ait otlak ve
-çayır olması hâlinde, 4342 sayılı Kanun hükümleri uyarınca bu taşınmazlar, tahsis amacı
-değiştirilerek Hazine adına tescil edilir. Bu taşınmazlara ilişkin olarak, Maliye Bakanlığı
-tarafından bedeli karşılığında kiralama yapılır veya irtifak hakkı tesis edilir.
-(4) Bu Kanunun yayımı tarihinden itibaren 31/12/2030 tarihine kadar işletmeye
-girecek olan ve Bakanlık tarafından düzenlenen bir maden işletme ruhsatı ve izni kapsamında
-3213 sayılı Kanunun 2 nci maddesinin IV. Grup (b) bendinde yer alan madenlerin girdi olarak
-kullanıldığı elektrik üretim tesislerinden, ulaşım yollarından ve lisanslarında belirtilen sisteme
 
 24 24/12/2015 tarihli ve 29572 sayılı Resmi Gazete’de yayımlanan 14/12/2015 tarihli ve 2015/8317
 sayılı Bakanlar Kurulu Kararı Eki Kararın 2 nci maddesiyle, bu maddenin birinci fıkrasında yer alan
@@ -1761,6 +1761,13 @@ ilk defa işletmeye girecek üretim lisansı sahibi tüzel kişilere teşvik sa�
 31/12/2020 tarihine kadar uzatılmıştır.
 25 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu maddenin birinci ve dördüncü
 fıkralarında yer alan “Bakanlar Kurulu” ibareleri “Cumhurbaşkanı” şeklinde değiştirilmiştir.
+çayır olması hâlinde, 4342 sayılı Kanun hükümleri uyarınca bu taşınmazlar, tahsis amacı
+değiştirilerek Hazine adına tescil edilir. Bu taşınmazlara ilişkin olarak, Maliye Bakanlığı
+tarafından bedeli karşılığında kiralama yapılır veya irtifak hakkı tesis edilir.
+(4) Bu Kanunun yayımı tarihinden itibaren 31/12/2030 tarihine kadar işletmeye
+girecek olan ve Bakanlık tarafından düzenlenen bir maden işletme ruhsatı ve izni kapsamında
+3213 sayılı Kanunun 2 nci maddesinin IV. Grup (b) bendinde yer alan madenlerin girdi olarak
+kullanıldığı elektrik üretim tesislerinden, ulaşım yollarından ve lisanslarında belirtilen sisteme
 bağlantı noktasına kadarki TEİAŞ ve dağıtım şirketlerine devredilecek olanlar da dâhil enerji
 nakil hatlarından, lisans tarihinden itibaren on beş yıl boyunca izin, kira, irtifak hakkı ve
 kullanma izni bedellerine yüzde seksen beş indirim uygulanır. Bunlardan Orman Köylüleri
@@ -1783,11 +1790,7 @@ Anlaşmaları gereğince, Fon tarafından sağlanan ve sağlanacak olan ve şirk
 tarifelerine yansıtılmak suretiyle, şirketlere ilave kaynak sağlanarak, Fona geri ödenmesi
 öngörülen kredilerin geri ödenmesinde faiz uygulanmaz.
 
-GEÇİCİ MADDE 6 — Genel aydınlatma2930
-
-(1) 31/12/2030 tarihine kadar, genel aydınlatma kapsamında
-aydınlatılan yerlerde gerçekleşen aydınlatma giderleri Bakanlık bütçesine konulacak ödenekten
-ve ilgili belediyeler ile il özel idarelerinin genel bütçe vergi gelirleri payından karşılanır.
+Genel aydınlatma2930
 
 26 28/7/2017 tarihli ve 30137 sayılı Resmi Gazete’de yayımlanan 5/6/2017 tarihli ve 2017/10451 sayılı
 Bakanlar Kurulu Kararı Eki Karar ile bu fıkrada yer alan süreler 31/12/2025 tarihine kadar uzatılmıştır.
@@ -1803,13 +1806,12 @@ ibaresi “31/12/2030” şeklinde ve “on yıl” ibaresi “on beş yıl” �
 29 1/11/2014 tarihi itibarıyla geçerli olmak üzere bu maddenin birinci fıkrasında yer alan kesinti
 oranları için 3/10/2014 tarihli ve 29138 sayılı Resmî Gazete’de yayımlanan 8/9/2014 tarihli ve
 2014/6784 sayılı Bakanlar Kurulu Kararına bakınız.
-30 24/12/2015 tarihli ve 29572 sayılı Resmi Gazete’de yayımlanan 14/12/2015 tarihli ve 2015/8317 sayılı
-Bakanlar Kurulu Kararı Eki Kararın 1 inci maddesinin 3 üncü fıkrasıyla, bu maddenin birinci fıkrasında
-yer alan genel aydınlatma giderlerinin Enerji ve Tabii Kaynaklar Bakanlığı bütçesine konulacak
-ödenekten ve ilgili belediyeler ile il özel idarelerinin genel bütçe vergi gelirleri payından karşılanmasına
-ilişkin süre 31/12/2017 tarihine kadar uzatılmış olup; daha sonra 30/12/2017 tarihli ve 30286 (3.
-Mükerrer) sayılı Resmi Gazete’de yayımlanan 25/12/2017 tarihli ve 2017/11162 sayılı Bakanlar Kurulu
-Kararı Eki Kararın 1 inci maddesiyle, ‘‘31/12/2017’’ ibaresi ‘‘31/12/2020’’ olarak değiştirilmiştir.
+
+GEÇİCİ MADDE 6
+
+(1) 31/12/2030 tarihine kadar, genel aydınlatma kapsamında
+aydınlatılan yerlerde gerçekleşen aydınlatma giderleri Bakanlık bütçesine konulacak ödenekten
+ve ilgili belediyeler ile il özel idarelerinin genel bütçe vergi gelirleri payından karşılanır.
 Cumhurbaşkanı bu süreyi beş yıla kadar uzatmaya yetkilidir. Belediyelerin genel bütçe vergi
 gelirleri payından yapılacak kesinti, büyükşehir belediyeleri ve mücavir alanlarındaki
 belediyelerde aydınlatma giderlerinin yüzde otuzu, diğer belediyelerde yüzde on beşi olarak
@@ -1835,13 +1837,14 @@ bir ay içinde ödenmesi ilgili dağıtım şirketinden istenir. Bu süre içeri
 yapılmaması hâlinde söz konusu ödeme tutarı dağıtım şirketinin cari dönem alacaklarından
 mahsup edilir. Bu suretle de tahsil edilemeyen alacaklar Bakanlığın bildirimi üzerine vergi
 daireleri tarafından 6183 sayılı Kanun hükümlerine göre takip ve tahsil edilir. Fazla ödemeler
-nedeniyle yapılan tahsilatların yüzde sekseni genel bütçeye gelir kaydedilir, geriye kalan
-yüzde yirmilik kısmı ise ilgili mahalli idarelere aktarılır.(Ek cümle:4/4/2023-7451/21 md.)
-TEDAŞ’ın bu fıkra kapsamındaki denetim işlemleri için yapacağı her türlü masraf Bakanlık
-bütçesine konulan ödenekten karşılanır. Bu fıkranın uygulanmasına ilişkin tereddütleri
-gidermeye ve gerektiğinde usul ve esas belirlemeye Hazine ve Maliye Bakanlığının uygun
-görüşü üzerine Bakanlık yetkilidir.35
 
+30 24/12/2015 tarihli ve 29572 sayılı Resmi Gazete’de yayımlanan 14/12/2015 tarihli ve 2015/8317 sayılı
+Bakanlar Kurulu Kararı Eki Kararın 1 inci maddesinin 3 üncü fıkrasıyla, bu maddenin birinci fıkrasında
+yer alan genel aydınlatma giderlerinin Enerji ve Tabii Kaynaklar Bakanlığı bütçesine konulacak
+ödenekten ve ilgili belediyeler ile il özel idarelerinin genel bütçe vergi gelirleri payından karşılanmasına
+ilişkin süre 31/12/2017 tarihine kadar uzatılmış olup; daha sonra 30/12/2017 tarihli ve 30286 (3.
+Mükerrer) sayılı Resmi Gazete’de yayımlanan 25/12/2017 tarihli ve 2017/11162 sayılı Bakanlar Kurulu
+Kararı Eki Kararın 1 inci maddesiyle, ‘‘31/12/2017’’ ibaresi ‘‘31/12/2020’’ olarak değiştirilmiştir.
 31 28/11/2017 tarihli 7061 sayılı Kanunun 113 üncü maddesiyle bu maddenin birinci fıkrasının ikinci cümlesinde
 yer alan “iki yıla kadar” ibaresi “beş yıla kadar” şeklinde değiştirilmiştir.
 32 2/7/2018 tarihli ve 703 sayılı KHK’nin 9 uncu maddesiyle, bu maddenin birinci fıkrasında yer alan
@@ -1852,8 +1855,13 @@ yer alan “iki yıla kadar” ibaresi “beş yıla kadar” şeklinde değişt
 “31/12/2025” ibaresi “31/12/2030” şeklinde, üçüncü cümlesinde yer alan “yüzde onu” ibaresi “yüzde otuzu”
 şeklinde, “yüzde beşi” ibaresi “yüzde on beşi” şeklinde ve dördüncü cümlesinde yer alan “yüzde onu” ibaresi
 “yüzde otuzu” şeklinde değiştirilmiştir.
-35 4/4/2023 tarihli ve 7451 sayılı Kanunun 21 inci maddesiyle bu fıkranın son cümlesinde yer alan “Maliye
-Bakanlığının” ibaresi “Hazine ve Maliye Bakanlığının” şeklinde değiştirilmiştir.
+nedeniyle yapılan tahsilatların yüzde sekseni genel bütçeye gelir kaydedilir, geriye kalan
+yüzde yirmilik kısmı ise ilgili mahalli idarelere aktarılır.(Ek cümle:4/4/2023-7451/21 md.)
+TEDAŞ’ın bu fıkra kapsamındaki denetim işlemleri için yapacağı her türlü masraf Bakanlık
+bütçesine konulan ödenekten karşılanır. Bu fıkranın uygulanmasına ilişkin tereddütleri
+gidermeye ve gerektiğinde usul ve esas belirlemeye Hazine ve Maliye Bakanlığının uygun
+görüşü üzerine Bakanlık yetkilidir.35
+
 (5) Bakanlık birinci fıkra kapsamındaki ödemelere ilişkin gerekli düzenlemeleri bu
 Kanunun yürürlüğe girdiği tarihten itibaren üç ay içerisinde yapar. Bu süre zarfında, genel
 aydınlatma tüketim giderlerinin ödenmesine ilişkin iş ve işlemler, 4628 sayılı Kanunun bu
@@ -1887,6 +1895,9 @@ EÜAŞ veya bağlı ortaklık, iştirak, işletme ve işletme birimleri ile varl
 sayılı Kanun kapsamında oluşturulacak kamu üretim şirketlerine ve kamu üretim şirketlerine
 ait üretim tesislerine, bunlardan bu maddede yapılan değişikliğin yürürlüğe girdiği tarihten
 önce özelleştirilmiş olanlarla, yürürlük tarihinden sonra özelleştirilecek olanlar için de geçerli
+
+35 4/4/2023 tarihli ve 7451 sayılı Kanunun 21 inci maddesiyle bu fıkranın son cümlesinde yer alan “Maliye
+Bakanlığının” ibaresi “Hazine ve Maliye Bakanlığının” şeklinde değiştirilmiştir.
 olmak üzere, çevre mevzuatına uyumuna yönelik yatırımların gerçekleştirilmesi ve çevre
 mevzuatı açısından gerekli izinlerin tamamlanması amacıyla 31/12/2019 tarihine kadar süre
 tanınır. Bu süre zarfında ve önceki dönemlere ilişkin olarak bu gerekçeyle, EÜAŞ veya bağlı

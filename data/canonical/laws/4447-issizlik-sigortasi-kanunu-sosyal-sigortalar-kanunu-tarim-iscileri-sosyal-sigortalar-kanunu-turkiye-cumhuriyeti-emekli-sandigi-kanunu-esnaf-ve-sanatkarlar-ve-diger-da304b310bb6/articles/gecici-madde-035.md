@@ -13,4 +13,4 @@ tutarlar karşılığı, ilgili idare bütçelerine gerektiğinde Hazine yardım
 suretiyle ödenek eklemeye Cumhurbaşkanı yetkilidir. Bu madde kapsamında Fon kaynakları
 kullanılarak uygulanan destek programının uygulama esasları, Sanayi ve Teknoloji Bakanlığı
 ve Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı ile
-Bakanlık tarafından müştereken belirlenir.52
+Bakanlık tarafından müştereken belirlenir.53

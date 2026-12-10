@@ -1,0 +1,78 @@
+{:snapshot/date "2026-12-10",
+ :snapshot/generated-at #inst "2026-12-10T20:24:45.067-00:00",
+ :generator/name "openmevzuat",
+ :generator/version "0.1.0",
+ :documents
+ [{:document/id "law/2803",
+   :document/title "JANDARMA TEŞKİLAT, GÖREV VE YETKİLERİ KANUNU",
+   :document/path
+   "data/canonical/laws/2803-jandarma-teskilat-gorev-ve-yetkileri-kanunu",
+   :metadata/path
+   "data/metadata/laws/2803-jandarma-teskilat-gorev-ve-yetkileri-kanunu.edn",
+   :document/sha256
+   "936101c7d015ae154d912069320e949f48038ed59a2bd502c74569aa3b3d6038"}
+  {:document/id "law/3308",
+   :document/title "MESLEKİ EĞİTİM KANUNU",
+   :document/path "data/canonical/laws/3308-mesleki-egitim-kanunu",
+   :metadata/path "data/metadata/laws/3308-mesleki-egitim-kanunu.edn",
+   :document/sha256
+   "8f2cd28a16ba47a84051fba0910450c026074dcab35bdd6ebae23a94c5bc233d"}
+  {:document/id "law/4447",
+   :document/title
+   "İŞSİZLİK SİGORTASI KANUNU ( SOSYAL SİGORTALAR KANUNU, TARIM İŞÇİLERİ SOSYAL SİGORTALAR KANUNU, TÜRKİYE CUMHURİYETİ EMEKLİ SANDIĞI KANUNU, ESNAF VE SANATKARLAR VE DİĞER BAĞIMSIZ ÇALIŞANLAR SOSYAL SİGORTALAR KURUMU KANUNU, TARIMDA KENDİ ADINA VE HESABINA ÇALIŞANLAR SOSYAL SİGORTALAR KANUNU İLE İŞ KANUNUNUN BİR MADDESİNİN DEĞİŞTİRİLMESİ VE BU KANUNLARA EK VE GEÇİCİ MADDELER EKLENMESİ, İŞSİZLİK SİGORTASI KURULMASI, ÇALIŞANLARIN TASARRUFA TEŞVİK EDİL- MESİ VE BU TASARRUFLARIN DEĞERLENDİRİLMESİNE DAİR KANUNUN İKİ MADDESİNİN YÜRÜRLÜKTEN KALDIRILMASI İLE GENEL KADRO VE USULÜ HAKKINDA KANUN HÜKMÜNDE KARARNAMENİN EKİ CETVELLERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN)",
+   :document/path
+   "data/canonical/laws/4447-issizlik-sigortasi-kanunu-sosyal-sigortalar-kanunu-tarim-iscileri-sosyal-sigortalar-kanunu-turkiye-cumhuriyeti-emekli-sandigi-kanunu-esnaf-ve-sanatkarlar-ve-diger-da304b310bb6",
+   :metadata/path
+   "data/metadata/laws/4447-issizlik-sigortasi-kanunu-sosyal-sigortalar-kanunu-tarim-iscileri-sosyal-sigortalar-kanunu-turkiye-cumhuriyeti-emekli-sandigi-kanunu-esnaf-ve-sanatkarlar-ve-diger-da304b310bb6.edn",
+   :document/sha256
+   "ea13db342706d471151bb7e65d6727d9817ac349aa3e7abd555b85e9a57f4e24"}
+  {:document/id "law/4646",
+   :document/title
+   "DOĞAL GAZ PİYASASI KANUNU (ELEKTRİK PİYASASI KANUNUNDA DEĞİŞİKLİK YAPILMASI VE DOĞAL GAZ PİYASASI HAKKINDA KANUN)",
+   :document/path
+   "data/canonical/laws/4646-dogal-gaz-piyasasi-kanunu-elektrik-piyasasi-kanununda-degisiklik-yapilmasi-ve-dogal-gaz-piyasasi-hakkinda-kanun",
+   :metadata/path
+   "data/metadata/laws/4646-dogal-gaz-piyasasi-kanunu-elektrik-piyasasi-kanununda-degisiklik-yapilmasi-ve-dogal-gaz-piyasasi-hakkinda-kanun.edn",
+   :document/sha256
+   "35c6fd730af0701a6a60b7c48ba09aa75a103783717b4a1fdeb196485afa5be5"}
+  {:document/id "law/4652",
+   :document/title "Polis Yüksek Öğretim Kanunu",
+   :document/path
+   "data/canonical/laws/4652-polis-yuksek-ogretim-kanunu",
+   :metadata/path
+   "data/metadata/laws/4652-polis-yuksek-ogretim-kanunu.edn",
+   :document/sha256
+   "937d9e7d97f4586ba0946ef5066ecfdf854199bd8b153c63316c56ac7244e386"}
+  {:document/id "law/5346",
+   :document/title
+   "YENİLENEBİLİR ENERJİ KAYNAKLARININ ELEKTRİK ENERJİSİ ÜRETİMİ AMAÇLI KULLANIMINA İLİŞKİN KANUN",
+   :document/path
+   "data/canonical/laws/5346-yenilenebilir-enerji-kaynaklarinin-elektrik-enerjisi-uretimi-amacli-kullanimina-iliskin-kanun",
+   :metadata/path
+   "data/metadata/laws/5346-yenilenebilir-enerji-kaynaklarinin-elektrik-enerjisi-uretimi-amacli-kullanimina-iliskin-kanun.edn",
+   :document/sha256
+   "71a7a72831dc13e367a30806d363402f17b4eb0b70e513c9ba3e3ffb82130506"}
+  {:document/id "law/5510",
+   :document/title
+   "SOSYAL SİGORTALAR VE GENEL SAĞLIK SİGORTASI KANUNU",
+   :document/path
+   "data/canonical/laws/5510-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanunu",
+   :metadata/path
+   "data/metadata/laws/5510-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanunu.edn",
+   :document/sha256
+   "54329d463108fd710acce63d268206b13c335762d5f08fc9f83090e2eb7e6b5c"}
+  {:document/id "law/5520",
+   :document/title "KURUMLAR VERGİSİ KANUNU",
+   :document/path "data/canonical/laws/5520-kurumlar-vergisi-kanunu",
+   :metadata/path
+   "data/metadata/laws/5520-kurumlar-vergisi-kanunu.edn",
+   :document/sha256
+   "080717147405fa2017f1724b4487ace056fb71f3f09ce759471d66d5cc5cf6bc"}
+  {:document/id "law/6446",
+   :document/title "ELEKTRİK PİYASASI KANUNU",
+   :document/path "data/canonical/laws/6446-elektrik-piyasasi-kanunu",
+   :metadata/path
+   "data/metadata/laws/6446-elektrik-piyasasi-kanunu.edn",
+   :document/sha256
+   "8ac6a704fa5f5a30501e91bc8057105ff9af24bab1a944cb75a78c341bd38271"}],
+ :snapshot/scope :incremental}

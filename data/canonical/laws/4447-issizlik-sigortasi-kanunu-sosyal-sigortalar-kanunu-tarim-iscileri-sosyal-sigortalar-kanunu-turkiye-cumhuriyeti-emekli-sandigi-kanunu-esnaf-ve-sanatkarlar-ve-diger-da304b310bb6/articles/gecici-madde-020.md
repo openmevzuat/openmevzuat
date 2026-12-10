@@ -25,7 +25,7 @@ Bu maddeyle sağlanan prim ve ücret desteği 2018 yılı Aralık ayı/dönemini
 üzere, sigortalının işe alındığı ayı takip eden ilk aydan başlamak üzere her ikinci ay için uygulanır.
 Bu madde kapsamına giren işyerleri en fazla iki sigortalı için destekten yararlanır.
 İşyerlerinde destekten yararlanılacak azami sigortalı sayısını değiştirmeye ve destekten
-yararlanılacak toplam sigortalı sayısını belirlemeye Cumhurbaşkanı yetkilidir.37
+yararlanılacak toplam sigortalı sayısını belirlemeye Cumhurbaşkanı yetkilidir.38
 İşyeri ile ilgili aylık prim ve hizmet belgelerinin veya muhtasar ve prim hizmet
 beyannamelerinin yasal süresi içerisinde verilmemesi, primlerin yasal süresinde ödenmemesi ve
 Sosyal Güvenlik Kurumuna prim, idari para cezası ve bunlara ilişkin gecikme cezası ve
@@ -34,14 +34,14 @@ Ancak Sosyal Güvenlik Kurumuna olan prim, idari para cezası ve bunlara ilişki
 cezası ve gecikme zammı borçlarını 6183 sayılı Kanunun 48 inci maddesine göre tecil ettiren ve
 taksitlendiren veya ilgili diğer kanunlar uyarınca yapılandıran işverenler bu taksitlendirme veya
 yapılandırma devam ettiği sürece bu madde hükmünden yararlandırılır.
+
+38 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
+ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 Bu madde kapsamında destekten yararlanılmış olan sigortalının işten ayrılıp yeniden
 işe başlaması halinde, bu maddede belirtilen şartların sağlanması kaydıyla 2018 yılı Aralık
 ayı/dönemini geçmemek üzere söz konusu sigortalıdan dolayı bu destekten yararlanılır.
 Bu madde kapsamında Fon tarafından işverene sağlanan, sigortalı hissesine karşılık
 gelen destek tutarının sigortalıya ödenmesi işverenden talep edilemez.
-
-37 2/7/2018 tarihli ve 700 sayılı KHK’nin 125 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu”
-ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 2018 yılında 5510 sayılı Kanun kapsamına alınan işyerleri ile daha önce Kanun
 kapsamına alındığı halde 2017 yılında Sosyal Güvenlik Kurumuna aylık prim ve hizmet
 belgesi veya muhtasar ve prim hizmet beyannamesi vermeyen ve 2018 yılında ilk defa
